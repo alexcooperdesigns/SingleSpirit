@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>03 Filter sheet · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .behind { position: absolute; inset: 0; border: 0; width: 390px; height: 844px; pointer-events: none; }
+  .rail-fade { margin-right: -20px; -webkit-mask-image: linear-gradient(90deg,#000 85%,transparent); mask-image: linear-gradient(90deg,#000 85%,transparent); }
+  .sheet { top: 64px; display: flex; flex-direction: column; }
+  .sh-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 8px 4px 20px; }
+  .sh-body { flex: 1; overflow: hidden; padding: 4px 20px 0; }
+  .grp { padding: 12px 0 14px; border-bottom: 1px solid var(--line); }
+  .grp:last-child { border-bottom: 0; }
+  .grp h3 { font-size: 16px; line-height: 22px; font-weight: 600; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+  .grp h3 small { font-size: 13px; font-weight: 500; color: var(--ink-3); }
+  .chip .n { font-weight: 500; opacity: .72; font-variant-numeric: tabular-nums; }
+  .chip.is-selected .n { opacity: .8; }
+  .help { display: flex; gap: 6px; margin-top: 10px; font-size: 13px; line-height: 18px; color: var(--ink-2); }
+  .help .i { width: 16px; height: 16px; color: var(--gold-800); margin-top: 1px; }
+  .tog { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; }
+  .tog b { display: block; font-size: 16px; font-weight: 500; line-height: 22px; }
+  .tog span { display: block; font-size: 13px; line-height: 18px; color: var(--ink-3); }
+  .sh-foot { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; padding: 12px 16px 34px; background: var(--ivory-0); box-shadow: 0 -1px 0 var(--line), 0 -12px 20px -16px rgba(63,7,22,.25); }
+</style>
+</head>
+<body>
+<div class="screen">
+  <iframe class="behind" src="02-explore.html" title="Explore (behind sheet)" aria-hidden="true" tabindex="-1"></iframe>
+  <div class="scrim"></div>
+
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="fh">
+    <div class="grabber"></div>
+    <div class="sh-head">
+      <h2 id="fh" class="display-28">Filters</h2>
+      <button class="icon-btn" aria-label="Close filters"><i data-i="x"></i></button>
+    </div>
+    <div class="sh-body">
+      <div class="grp">
+        <h3>Area</h3>
+        <div class="chip-row rail-fade">
+          <button class="chip">All SoCal <span class="n">547</span></button>
+          <button class="chip is-selected" aria-pressed="true"><i data-i="check"></i>Orange County <span class="n">219</span></button>
+          <button class="chip">Los Angeles <span class="n">86</span></button>
+          <button class="chip">Inland Empire <span class="n">107</span></button>
+          <button class="chip">San Diego <span class="n">135</span></button>
+        </div>
+      </div>
+      <div class="grp">
+        <h3>Category <small>2 selected</small></h3>
+        <div class="chip-wrap">
+          <button class="chip is-selected" aria-pressed="true"><i data-i="check"></i>Restaurants</button>
+          <button class="chip is-selected" aria-pressed="true"><i data-i="check"></i>Views</button>
+          <button class="chip">Parks</button>
+          <button class="chip">Beaches</button>
+          <button class="chip">Culture</button>
+          <button class="chip">Museums</button>
+          <button class="chip">Art</button>
+          <button class="chip" aria-label="Show 3 more categories"><i data-i="plus"></i>3 more</button>
+        </div>
+      </div>
+      <div class="grp">
+        <h3>Spend</h3>
+        <div class="segmented" role="radiogroup" aria-label="Spend">
+          <button class="is-selected" role="radio" aria-checked="true">Any</button><button role="radio">Free</button><button role="radio">$</button><button role="radio">$$</button><button role="radio">$$$</button>
+        </div>
+        <p class="help"><i data-i="info"></i><span>341 of 547 places have no price on file yet.</span></p>
+      </div>
+      <div class="grp">
+        <h3>Rating</h3>
+        <div class="segmented" role="radiogroup" aria-label="Minimum rating">
+          <button class="is-selected" role="radio" aria-checked="true">Any</button><button role="radio">4.0+</button><button role="radio">4.5+</button>
+        </div>
+        <p class="help"><i data-i="info"></i><span>116 of 547 places have a rating on file.</span></p>
+      </div>
+      <div class="grp">
+        <div class="tog"><div><b>Include places with no price</b><span>Keeps unknown prices in results</span></div><span class="toggle on" role="switch" aria-checked="true"></span></div>
+      </div>
+    </div>
+    <div class="sh-foot">
+      <button class="btn btn-tertiary">Reset</button>
+      <button class="btn btn-primary btn-block">Show 67 places</button>
+    </div>
+  </section>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

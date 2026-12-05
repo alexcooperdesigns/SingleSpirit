@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>06 Shared plan preview · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hdr { padding: 47px 16px 84px; text-align: center; overflow: hidden; }
+  .crest-hero { width: 110px; height: 88px; margin: 4px auto 0; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
+  .crest-hero img { width: 100%; height: 100%; display: block; }
+  .hdr .wordmark { font-size: 34px; margin-top: -2px; }
+  .hdr .heart-rule { width: 180px; margin: 6px auto 10px; }
+  .hdr h1 { font-family: var(--f-display); font-weight: 600; font-size: 28px; line-height: 32px; color: var(--ivory); }
+  .hdr h1 em { color: var(--gold-300); font-weight: 500; }
+  .hdr p { font-size: 15px; line-height: 20px; color: rgba(248,243,232,.82); margin-top: 6px; }
+  .plan { margin: -64px 16px 168px; position: relative; z-index: 3; padding: 18px 16px 16px; }
+  .plan-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .s-list { margin-top: 14px; }
+  .s-row { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center; padding: 10px 0; }
+  .s-row + .s-row { border-top: 1px solid var(--line); }
+  .s-thumb { width: 56px; height: 56px; border-radius: 14px; position: relative; }
+  .s-thumb .n { position: absolute; left: 4px; top: 4px; z-index: 3; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--ivory-0); color: var(--burgundy); font-size: 11px; font-weight: 700; }
+  .s-row .t { font-size: 13px; line-height: 18px; font-weight: 700; color: var(--burgundy); font-variant-numeric: tabular-nums; }
+  .s-row b { display: block; font-size: 16px; line-height: 22px; font-weight: 600; }
+  .s-row .m { font-size: 13px; line-height: 18px; color: var(--ink-2); }
+  .buffer { display: flex; gap: 6px; align-items: center; font-size: 12px; line-height: 16px; color: var(--ink-3); padding: 2px 0 6px 68px; }
+  .buffer .i { width: 14px; height: 14px; color: var(--gold-800); }
+  .actionbar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 40; padding: 12px 16px 34px; background: var(--ivory-0); box-shadow: 0 -1px 0 var(--line), 0 -12px 24px -16px rgba(63,7,22,.3); }
+  .react h2 { font-size: 16px; line-height: 22px; font-weight: 600; text-align: center; margin-bottom: 10px; }
+  .acts { display: grid; grid-template-columns: 1fr 1.25fr; gap: 10px; align-items: center; }
+  .acts .btn { width: 100%; padding: 0 10px; }
+  .acts .btn-sm { height: 52px; }
+  .local-cap { display: flex; align-items: flex-start; justify-content: center; gap: 8px; text-align: left; font-size: 13px; line-height: 18px; color: var(--ink-2); margin: 0 0 10px; }
+  .local-cap .i { width: 16px; height: 16px; color: var(--gold-800); margin-top: 1px; }
+  .fine { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; line-height: 18px; color: var(--ink-2); padding: 16px 20px 150px; }
+  .fine .i { width: 16px; height: 16px; color: var(--gold-800); margin-top: 1px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb class="on-dark"></div>
+  <div class="content edge">
+    <section class="royal hdr">
+      <div class="crest-hero" data-crest aria-hidden="true"></div>
+      <div class="wordmark" aria-label="Date Creator">Date Creator</div>
+      <div class="heart-rule"><i data-i="heart"></i></div>
+      <h1>Jordan planned a <em>date</em> for you</h1>
+      <p>Sat, Dec 12 · 5:00–8:00 PM · Laguna Beach</p>
+    </section>
+
+    <article class="card plan" aria-label="Shared plan: Laguna evening">
+      <div class="plan-top">
+        <div>
+          <h2 class="display-28">Laguna evening</h2>
+          <div class="meta">
+            <span class="badge badge-neutral">3 stops · 3 hr</span>
+            <span class="badge badge-neutral">Free + 2 prices unknown</span>
+          </div>
+        </div>
+      </div>
+      <div class="s-list">
+        <div class="s-row"><div class="s-thumb ph ph--dusk"><span class="n">1</span></div><div><div class="t">5:00 PM</div><b>Heisler Park</b><div class="m">Views · Free · 45 min</div></div></div>
+        <div class="buffer"><i data-i="hourglass"></i>30 min buffer · drive time unknown</div>
+        <div class="s-row" style="border-top:0"><div class="s-thumb ph ph--wine"><span class="n">2</span></div><div><div class="t">6:15 PM</div><b>The Cliff Restaurant</b><div class="m">Restaurant · Price unknown · 45 min</div></div></div>
+        <div class="buffer"><i data-i="hourglass"></i>15 min buffer · drive time unknown</div>
+        <div class="s-row" style="border-top:0"><div class="s-thumb ph ph--rose"><span class="n">3</span></div><div><div class="t">7:15 PM</div><b>Gelato Paradiso</b><div class="m">Third space · Price unknown · 45 min</div></div></div>
+      </div>
+    </article>
+  </div>
+  <section class="react actionbar" aria-label="What to do with this plan">
+    <p class="local-cap"><i data-i="info"></i><span>Hours aren’t confirmed yet, so check before you go.<br>Saving keeps a copy on this device only.</span></p>
+    <div class="acts">
+      <button class="btn btn-secondary btn-sm"><i data-i="edit" class="i-18"></i>Open in Build</button>
+      <button class="btn btn-primary"><i data-i="bookmark"></i>Save to my dates</button>
+    </div>
+  </section>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

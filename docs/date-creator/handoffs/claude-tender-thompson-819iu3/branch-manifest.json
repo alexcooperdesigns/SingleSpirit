@@ -1,0 +1,118 @@
+{
+ "protocol": "DC-INTEGRATION-01 rev 1",
+ "stage": "A",
+ "role": "branch contributor",
+ "branch": "claude/tender-thompson-819iu3",
+ "readiness": "reconciled",
+ "base": {
+  "branch": "date-creator",
+  "sha": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+  "index_html_blob": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3"
+ },
+ "original_merge_base": "c2e129770fb49669d14c528fd9744c0a6ca75739",
+ "commits": [
+  {
+   "sha": "01b15b1ef04c220c9bf05f6a2baca63182b4a8e3",
+   "kind": "docs",
+   "summary": "venue social-proof audit, 547 rows"
+  },
+  {
+   "sha": "9536a8f9addc4b701178fc6811eb7190c56e31c5",
+   "kind": "merge",
+   "summary": "merge date-creator 0d95f54 (baseline unchanged)"
+  },
+  {
+   "sha": "(this handoff commit; exact SHA posted to Notion 11)",
+   "kind": "docs",
+   "summary": "handoff package + link-kind fields + verifier"
+  }
+ ],
+ "runtime_files_changed": [],
+ "files": [
+  "docs/date-creator/venue-audit/2026-12-05/README.md",
+  "docs/date-creator/venue-audit/2026-12-05/venue_social_proof.json",
+  "docs/date-creator/venue-audit/2026-12-05/venue_social_proof.csv",
+  "docs/date-creator/venue-audit/2026-12-05/verify_audit.js",
+  "docs/date-creator/handoffs/claude-tender-thompson-819iu3/HANDOFF.md",
+  "docs/date-creator/handoffs/claude-tender-thompson-819iu3/DIFF_SUMMARY.md",
+  "docs/date-creator/handoffs/claude-tender-thompson-819iu3/TEST_EVIDENCE.md",
+  "docs/date-creator/handoffs/claude-tender-thompson-819iu3/branch-manifest.json",
+  "docs/date-creator/handoffs/claude-tender-thompson-819iu3/triage_queue.json"
+ ],
+ "decisions": {
+  "evidence_json": "ready_evidence_only",
+  "readme": "ready_evidence_only",
+  "verifier": "ready_qa_fixture",
+  "triage_queue": "ready_evidence_only",
+  "suggested_data_corrections": "deferred_S2",
+  "rating_import_to_app": "deferred_S2_blocked_on_owner_and_QA"
+ },
+ "data_manifest": {
+  "rows": 547,
+  "unique_ids": 547,
+  "regions": {
+   "OC": 219,
+   "LA": 86,
+   "IE": 107,
+   "SD": 135
+  },
+  "evidence_level": {
+   "review": 391,
+   "press": 66,
+   "fallback": 88,
+   "none": 2
+  },
+  "evidence_level_strict": {
+   "review": 366,
+   "review_unlinked": 25,
+   "press": 66,
+   "fallback": 88,
+   "none": 2
+  },
+  "strict_reviews_via_aggregator_mirror": 213,
+  "status_flag": {
+   "ok": 399,
+   "other": 47,
+   "area_not_venue": 35,
+   "identity_unclear": 31,
+   "mobile_unverified": 30,
+   "moved": 3,
+   "closed": 2
+  },
+  "provenance": [
+   "web search snippets 2026-12-05 (links not opened)",
+   "in-app ratings map (116) at 0d95f54",
+   "private Notion research DBs (224 rows; public URLs only)"
+  ],
+  "evidence_status": "raw_search_snapshot_unverified",
+  "checked_date": "2026-12-05"
+ },
+ "acceptance_evidence": {
+  "verify_audit.js": "12/12 PASS",
+  "index_html_blob_identical": true,
+  "link_liveness": "BLOCKED (sandbox proxy)"
+ },
+ "conflicts": [],
+ "dependencies": [
+  "S2 review-snapshot schema (rating,count,source,link,link_kind,checked,status)"
+ ],
+ "risks": [
+  "mirror-site ratings may differ from origin platform",
+  "snapshot ages quickly",
+  "branch/identity ambiguity for 31 rows",
+  "possible closures not confirmed"
+ ],
+ "owner_decisions_needed": [
+  "use snapshots as display data after spot-verification vs require origin re-read",
+  "allow mirror-sourced figures",
+  "district-level proof for 35 area entries"
+ ],
+ "discovered_workstreams": [
+  {
+   "branch": "claude/wizardly-meitner-klr6o9",
+   "sha": "a91e112feae325dae22ab875608618a753401407",
+   "note": "Signature S3 MVP plan pack + localStorage concept; based on main; diff vs date-creator deletes index.html; integrate docs selectively only"
+  }
+ ],
+ "open_prs_at_reconciliation": 0
+}

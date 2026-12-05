@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>04 Venue detail · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hero-ph { height: 304px; }
+  .topbtns { position: absolute; top: 51px; left: 12px; right: 12px; display: flex; justify-content: space-between; z-index: 5; }
+  .topbtns .grp { display: flex; gap: 8px; }
+  .credit { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-bottom: 36px; }
+  .count { flex: none; padding: 3px 8px; border-radius: 999px; background: rgba(20,2,8,.5); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .panel { position: relative; margin-top: -28px; z-index: 4; background: var(--ivory-100); border-radius: 28px 28px 0 0; padding: 22px 16px 132px; }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .rate { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; padding: 14px 16px; margin-top: 18px; }
+  .big { font-variant-numeric: lining-nums; font-family: var(--f-display); font-weight: 700; font-size: 44px; line-height: 1; color: var(--burgundy-900); text-align: center; }
+  .stars { display: flex; gap: 1px; margin-top: 4px; }
+  .stars .i { width: 14px; height: 14px; stroke-width: 1.5; color: var(--gold-600); fill: var(--champagne); }
+  .rate-lines { font-size: 14px; line-height: 20px; color: var(--ink-2); border-left: 1px solid var(--line); padding-left: 16px; }
+  .rate-lines b { color: var(--ink-1); font-weight: 600; }
+  .src { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; font-size: 13px; color: var(--burgundy); font-weight: 600; min-height: 24px; }
+  .src .i { width: 14px; height: 14px; stroke-width: 2.2; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+  .note { font-size: 13px; line-height: 18px; color: var(--ink-3); margin-top: 8px; display: flex; gap: 6px; }
+  .note .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .info { margin-top: 20px; padding: 4px 16px; }
+  .info .row { padding: 10px 0; }
+  .info .row + .row { border-top: 1px solid var(--line); }
+  .info .row b { display: block; font-size: 16px; line-height: 22px; font-weight: 600; }
+  .info .row div span { display: block; font-size: 14px; line-height: 20px; color: var(--ink-2); }
+  .unk { color: var(--warn-700) !important; font-weight: 600; }
+  h2.sub { font-family: var(--f-display); font-weight: 700; font-size: 22px; line-height: 28px; color: var(--burgundy-900); margin: 24px 0 10px; }
+  .tag { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; background: var(--blush-100); color: var(--burgundy-800); font-size: 14px; font-weight: 500; box-shadow: inset 0 0 0 1px rgba(154,74,91,.16); }
+  .tag .i { width: 16px; height: 16px; }
+  .pairs { padding: 4px 16px; }
+  .pairs .row { padding: 8px 0; }
+  .pairs .row + .row { border-top: 1px solid var(--line); }
+  .thumb { width: 48px; height: 48px; border-radius: 12px; flex: none; }
+  .pairs b { display: block; font-size: 16px; line-height: 22px; font-weight: 600; }
+  .pairs span { font-size: 14px; color: var(--ink-2); }
+  .bottombar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 12px; padding: 12px 16px 34px; background: var(--ivory-0); box-shadow: 0 -1px 0 var(--line), 0 -10px 24px -14px rgba(63,7,22,.25); }
+  .bottombar .lead { flex: 1; min-width: 0; }
+  .bottombar .lead b { display: block; font-size: 16px; line-height: 22px; font-weight: 600; }
+  .bottombar .lead span { font-size: 13px; color: var(--ink-2); }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb class="on-dark"></div>
+  <div class="content edge">
+    <div class="ph ph--dusk hero-ph">
+      <span class="ph-mark" style="top:46%"><i data-i="image"></i>Photo</span>
+      <div class="ph-credit credit"><span>Photo: Author / Wikimedia Commons, CC BY-SA</span><span class="count">1 / 2</span></div>
+    </div>
+    <div class="topbtns">
+      <button class="icon-btn glass" aria-label="Back to Explore"><i data-i="chevL"></i></button>
+      <div class="grp">
+        <button class="icon-btn glass" aria-label="Share Nick’s Laguna Beach"><i data-i="share"></i></button>
+        <button class="icon-btn glass is-on" aria-pressed="true" aria-label="Saved. Remove from saved"><i data-i="heart" class="i-fill"></i></button>
+      </div>
+    </div>
+
+    <!-- Venue X020 from app data: name, city, category, rating snapshot [4.8, 3916, OpenTable, url, service 4.8, Dec 5].
+         Empty addr, no hours, no website, no parking/accessibility fields -> honest unknown states. -->
+    <section class="panel">
+      <div class="eyebrow">Restaurant · Laguna Beach</div>
+      <h1 class="display-34" style="margin-top:4px">Nick’s Laguna Beach</h1>
+      <div class="badges">
+        <span class="badge badge-unchecked"><i data-i="alert"></i>Not yet checked</span>
+        <span class="badge badge-neutral">Price unknown</span>
+      </div>
+
+      <div class="card-flat rate">
+        <div><div class="big">4.8</div><div class="stars" aria-hidden="true"><i data-i="star"></i><i data-i="star"></i><i data-i="star"></i><i data-i="star"></i><i data-i="star"></i></div></div>
+        <div class="rate-lines">
+          <div><b>3,916 reviews</b> on OpenTable</div>
+          <div>Service <b>4.8</b> · OpenTable</div>
+          <div>Rating checked Dec 5, 2026</div>
+          <a class="src">View source<i data-i="external"></i></a>
+        </div>
+      </div>
+
+      <div class="two">
+        <button class="btn btn-secondary btn-sm"><i data-i="map"></i>Map</button>
+        <button class="btn btn-secondary btn-sm" disabled aria-describedby="nows"><i data-i="globe"></i>Website</button>
+      </div>
+      <p class="note" id="nows"><i data-i="info"></i>No official website on file yet. Map searches by name and city.</p>
+
+      <div class="card-flat info">
+        <div class="row"><span class="row-icon"><i data-i="clock"></i></span><div><b>Hours</b><span class="unk">Hours not confirmed</span><span>Check with the venue before you go</span></div></div>
+        <div class="row"><span class="row-icon"><i data-i="pin"></i></span><div><b>Address</b><span class="unk">Address not on file</span><span>Laguna Beach, CA</span></div></div>
+        <div class="row"><span class="row-icon"><i data-i="parking"></i></span><div><b>Parking</b><span class="unk">Parking info not available</span></div></div>
+        <div class="row"><span class="row-icon"><i data-i="access"></i></span><div><b>Accessibility</b><span class="unk">Accessibility not confirmed</span></div></div>
+      </div>
+
+      <h2 class="sub">Good for</h2>
+      <div class="chip-wrap">
+        <span class="tag"><i data-i="utensils"></i>Food &amp; drink</span>
+        <span class="tag"><i data-i="sunset"></i>Pairs with coastal views</span>
+      </div>
+
+      <h2 class="sub">Pairs well with</h2>
+      <div class="card-flat pairs">
+        <div class="row"><span class="thumb ph ph--rose"></span><div style="flex:1"><b>Heisler Park</b><span>Views · Free · 45 min</span></div><i data-i="chevR" class="subtle"></i></div>
+        <div class="row"><span class="thumb ph ph--wine"></span><div style="flex:1"><b>The Cliff Restaurant</b><span>Restaurant · Price unknown</span></div><i data-i="chevR" class="subtle"></i></div>
+      </div>
+    </section>
+  </div>
+  <div class="bottombar">
+    <div class="lead"><b>2 ready-made pairings</b><span>Both in Laguna Beach</span></div>
+    <button class="btn btn-primary" style="padding:0 28px"><i data-i="route"></i>Pair it</button>
+  </div>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

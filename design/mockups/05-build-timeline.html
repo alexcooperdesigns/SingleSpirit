@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>05 Build timeline · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .head { padding: 8px 16px 0; }
+  .titlerow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 2px; }
+  .params { display: flex; gap: 8px; margin-top: 12px; }
+  .params .chip { padding: 0 12px; }
+  .hint { display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 18px; color: var(--ink-3); padding: 14px 16px 10px; }
+  .hint .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .tl { padding: 0 16px; }
+  .item { display: grid; grid-template-columns: 28px 1fr; column-gap: 10px; align-items: center; }
+  .node { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--burgundy); color: var(--ivory); font-size: 13px; font-weight: 700; box-shadow: 0 0 0 3px var(--ivory-100), 0 0 0 4.5px var(--gold-300); }
+  .node.lock { background: var(--gold-100); color: var(--gold-800); box-shadow: 0 0 0 3px var(--ivory-100), 0 0 0 4.5px var(--gold-500); }
+  .when { text-align: right; padding-top: 14px; }
+  .when b { display: block; font-size: 14px; line-height: 18px; font-weight: 700; color: var(--burgundy); font-variant-numeric: tabular-nums; }
+  .when span { display: block; font-size: 12px; line-height: 16px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .stopcard { display: flex; align-items: center; gap: 4px; padding: 8px 4px 8px 6px; border-radius: 16px; background: var(--ivory-0); box-shadow: var(--e-2), inset 0 0 0 1px var(--line); min-height: 76px; }
+  .stopcard.locked { box-shadow: var(--e-2), inset 0 0 0 1.5px var(--gold-500); background: linear-gradient(180deg, #FFFDF8, #FBF5EA); }
+  .grip { width: 22px; height: 44px; display: grid; place-items: center; color: var(--ink-3); flex: none; }
+  .grip .i { stroke-width: 3; }
+  .sc-main { flex: 1; min-width: 0; padding: 2px 0; }
+  .sc-main .num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--burgundy); color: var(--ivory); font-size: 12px; font-weight: 700; margin-right: 6px; vertical-align: 1px; }
+  .sc-main b { font-size: 16px; line-height: 22px; font-weight: 600; }
+  .sc-main .tm { font-size: 13px; line-height: 18px; font-weight: 700; color: var(--burgundy); font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+  .sc-main .tm span { font-weight: 500; color: var(--ink-3); }
+  .sc-main .m { font-size: 13px; line-height: 18px; white-space: nowrap; color: var(--ink-2); margin-top: 2px; }
+  .lockbtn.is-on { background: var(--gold-100); color: var(--gold-800); box-shadow: inset 0 0 0 1px rgba(169,134,75,.35); }
+  .lockbtn { color: var(--ink-3); }
+  .gaprow { display: grid; grid-template-columns: 28px 1fr; column-gap: 10px; height: 48px; }
+  .gaprow .rail { position: relative; }
+  .gaprow .rail::before { content: ""; position: absolute; left: 13px; top: 2px; bottom: 2px; border-left: 1.5px dashed var(--gold-600); }
+  .gappill { display: inline-flex; align-items: center; gap: 6px; align-self: center; justify-self: start; height: 44px; padding: 0 6px 0 12px; border-radius: 999px; font-size: 13px; color: var(--ink-2); background: transparent; border: 0; }
+  .gappill .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .gappill b { color: var(--ink-1); font-weight: 600; }
+  .gappill .ed { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--ivory-200); color: var(--burgundy); margin-left: 2px; }
+  .gappill .ed .i { color: var(--burgundy); }
+  .addstop { margin: 14px 0 0 38px; height: 52px; border-radius: 14px; border: 1.5px dashed rgba(107,13,36,.4); display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--burgundy); font-weight: 600; font-size: 16px; background: rgba(255,253,248,.5); }
+  .summary { position: absolute; left: 0; right: 0; bottom: 84px; z-index: 39; display: flex; align-items: center; gap: 12px; padding: 12px 16px 14px; background: var(--ivory-0); box-shadow: 0 -1px 0 var(--line), 0 -12px 24px -16px rgba(63,7,22,.3); }
+  .sum-stats { flex: 1; display: grid; grid-template-columns: auto auto; column-gap: 16px; }
+  .sum-stats div { display: flex; flex-direction: column; }
+  .sum-stats .k { font-size: 12px; line-height: 16px; color: var(--ink-3); font-weight: 500; }
+  .sum-stats .v { font-size: 16px; line-height: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .sum-stats .s { font-size: 12px; line-height: 16px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb></div>
+  <div class="content">
+    <div class="head">
+      <div class="eyebrow">Your plan · 3 stops</div>
+      <div class="titlerow">
+        <h1 class="display-34">Laguna evening</h1>
+        <button class="icon-btn filled" aria-label="Rename plan"><i data-i="edit" class="i-20"></i></button>
+      </div>
+      <div class="params">
+        <button class="chip"><i data-i="calendar"></i>Sat, Dec 12</button>
+        <button class="chip"><i data-i="clock"></i>5:00 PM</button>
+        <button class="chip"><i data-i="car"></i>Driving</button>
+      </div>
+    </div>
+
+    <p class="hint"><i data-i="info"></i>Drag to reorder, or use the <i data-i="more" class="i-16" style="color:var(--ink-2)"></i> menu to move a stop.</p>
+
+    <div class="tl" role="list" aria-label="Stops in order">
+      <!-- OC14 Heisler Park: Views, Free, 45 min -->
+      <div class="item" role="listitem">
+        <span class="node lock" aria-hidden="true"><i data-i="lock" class="i-16"></i></span>
+        <div class="stopcard locked">
+          <span class="grip" aria-hidden="true"><i data-i="grip"></i></span>
+          <div class="sc-main"><div class="tm">5:00 – 5:45 PM <span>· 45 min</span></div><b>Heisler Park</b><div class="m">Views · Free</div></div>
+          <button class="icon-btn lockbtn is-on" aria-pressed="true" aria-label="Unlock Heisler Park. Locked stops stay when you shuffle"><i data-i="lock" class="i-20"></i></button>
+          <button class="icon-btn" aria-label="More options for Heisler Park"><i data-i="more"></i></button>
+        </div>
+      </div>
+      <div class="gaprow"><div class="rail"></div><button class="gappill" aria-label="Edit 30 minute buffer"><i data-i="hourglass"></i><span><b>30 min</b> buffer · drive time unknown</span><span class="ed"><i data-i="edit"></i></span></button></div>
+
+      <!-- X143 The Cliff Restaurant: Restaurants, band Unknown, 45 min -->
+      <div class="item" role="listitem">
+        <span class="node" aria-hidden="true">2</span>
+        <div class="stopcard">
+          <span class="grip" aria-hidden="true"><i data-i="grip"></i></span>
+          <div class="sc-main"><div class="tm">6:15 – 7:00 PM <span>· 45 min</span></div><b>The Cliff Restaurant</b><div class="m">Restaurant · Price unknown</div></div>
+          <button class="icon-btn lockbtn" aria-pressed="false" aria-label="Lock The Cliff Restaurant"><i data-i="unlock" class="i-20"></i></button>
+          <button class="icon-btn" aria-label="More options for The Cliff Restaurant"><i data-i="more"></i></button>
+        </div>
+      </div>
+      <div class="gaprow"><div class="rail"></div><button class="gappill" aria-label="Edit 15 minute buffer"><i data-i="hourglass"></i><span><b>15 min</b> buffer · drive time unknown</span><span class="ed"><i data-i="edit"></i></span></button></div>
+
+      <!-- X142 Gelato Paradiso: Third spaces, band Unknown, 45 min -->
+      <div class="item" role="listitem">
+        <span class="node" aria-hidden="true">3</span>
+        <div class="stopcard">
+          <span class="grip" aria-hidden="true"><i data-i="grip"></i></span>
+          <div class="sc-main"><div class="tm">7:15 – 8:00 PM <span>· 45 min</span></div><b>Gelato Paradiso</b><div class="m">Third space · Price unknown</div></div>
+          <button class="icon-btn lockbtn" aria-pressed="false" aria-label="Lock Gelato Paradiso"><i data-i="unlock" class="i-20"></i></button>
+          <button class="icon-btn" aria-label="More options for Gelato Paradiso"><i data-i="more"></i></button>
+        </div>
+      </div>
+
+      <button class="addstop" style="width:calc(100% - 38px)"><i data-i="plusCircle" class="i-20"></i>Add a stop</button>
+    </div>
+  </div>
+
+  <div class="summary" aria-label="Plan summary">
+    <div class="sum-stats">
+      <div><span class="k">Total time</span><span class="v">3 hr</span><span class="s">5:00–8:00 PM</span></div>
+      <div><span class="k">Cost</span><span class="v">Free</span><span class="s">+ 2 prices unknown</span></div>
+    </div>
+    <button class="btn btn-primary" style="padding:0 26px">Save date</button>
+  </div>
+  <nav data-tabbar="build"></nav>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

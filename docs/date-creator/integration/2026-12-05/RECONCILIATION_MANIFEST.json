@@ -1,0 +1,100 @@
+{
+  "protocol": "DC-INTEGRATION-01 rev 1",
+  "stage": "B — combined draft PR (integration candidate, not a release)",
+  "role": "integration controller",
+  "snapshot_frozen_utc": "2026-12-05T20:10:00Z",
+  "repository": "alexcooperdesigns/SingleSpirit (public)",
+  "base": {
+    "branch": "date-creator",
+    "sha": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+    "index_html_blob": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3",
+    "rollback_previous_signature": "0bca9a6f4e4bd5d72f75ff8c18dcafef5eee5c4d"
+  },
+  "integration_branch": "claude/gracious-gates-9qd89g",
+  "integration_branch_note": "The protocol proposes integration/date-creator-reconciled-20261205; this controller session may push only to its own branch, so that branch is used. It was rebuilt from date-creator 0d95f548.",
+  "runtime_changed": false,
+  "index_html_blob_at_head": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3",
+  "diff_vs_base": "additions only; 0 modified, 0 deleted",
+  "workstreams": [
+    {
+      "branch": "date-creator",
+      "head": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+      "disposition": "baseline — preserved unchanged",
+      "notion_handoff": "n/a"
+    },
+    {
+      "branch": "claude/tender-thompson-819iu3",
+      "session_title": "Location reviews and testimonials audit",
+      "head": "7914fb8b32dc0664883319599272fa52f8b657bc",
+      "merge_base_with_base": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+      "method": "git merge --no-ff (branch already contains date-creator; original SHAs preserved)",
+      "paths": ["docs/date-creator/venue-audit/2026-12-05/**", "docs/date-creator/handoffs/claude-tender-thompson-819iu3/**"],
+      "disposition": "integrated — evidence only (raw search snapshot, unverified)",
+      "notion_handoff": "reconciled"
+    },
+    {
+      "branch": "claude/sleepy-franklin-j8gabx",
+      "session_title": "App visibility",
+      "head": "16eb502e44f4a92340f47de50da217b93f7300d5",
+      "merge_base_with_base": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+      "method": "git merge --no-ff (based on date-creator; original SHAs preserved)",
+      "paths": ["design/**", "docs/date-creator/handoffs/claude-sleepy-franklin-j8gabx/**"],
+      "disposition": "integrated — design reference + test evidence; not wired to the app",
+      "notion_handoff": "MISSING at snapshot — owner directed the controller to proceed (2026-12-05). Session was still running; any commit after 16eb502 is not in this PR.",
+      "licence_check": "fonts are OFL with licence files; no external image URLs; screenshots are of the branch's own mockups; brand board image not included"
+    },
+    {
+      "branch": "claude/wizardly-meitner-klr6o9",
+      "session_title": "Date Creator SoCal product direction",
+      "head": "44c4395e2853973f180e82a727e8fd078436fa4c",
+      "merge_base_with_base": "c2e129770fb49669d14c528fd9744c0a6ca75739 (cut from main)",
+      "method": "cherry-pick 2cdeaf80 → a91e112f → 44c4395e (new SHAs 0bdb8f7, 777207a, b3a3be6); never merged because of main ancestry",
+      "paths": ["docs/date-creator/mvp/**"],
+      "disposition": "integrated — canonical MVP v3 'Signature S3' plan; concept HTML and plans A/B/C are evidence only",
+      "notion_handoff": "reconciled"
+    },
+    {
+      "branch": "claude/funny-johnson-pvubgs",
+      "session_title": "God prompt for date creator app",
+      "head": "32fad130629047a1dd65ab7bb3e7e69de657ba52",
+      "merge_base_with_base": "c2e129770fb49669d14c528fd9744c0a6ca75739 (cut from main)",
+      "method": "path checkout of the branch's own added docs into one commit (da16609); app files never taken",
+      "paths": ["docs/date-creator/prompts/**", "docs/date-creator/s3-design/*.md", "docs/date-creator/handoffs/funny-johnson/**"],
+      "excluded": ["docs/date-creator/s3-design/brand-board-reference.png — owner decision D-FJ1 = NO (2026-12-05)"],
+      "disposition": "integrated — historical/evidence only (bannered 'do not execute'); SUCCESS.md §2 visual rubric adopted as backlog V01",
+      "notion_handoff": "reconciled"
+    },
+    {
+      "branch": "date-creator-snacks-2026-12-04",
+      "session_title": "none (orphan)",
+      "head": "0c0973a7f082b51ede7c476f985b1870793bbbd7",
+      "method": "not integrated",
+      "disposition": "excluded — already present. Record IESN01 'Punto Culichi Snacks' is field-identical in base and branch (JSON md5 match); 'Mexican snacks' category and snackPlaces() exist in base. The branch is 11 behind and would revert later work.",
+      "open_item": "97 Notion snack rows vs 89 reported in-app: reconcile by ID in S2 (backlog D08)",
+      "notion_handoff": "none (no owning session); controller recorded"
+    },
+    {
+      "branch": "main",
+      "head": "c2e129770fb49669d14c528fd9744c0a6ca75739",
+      "disposition": "excluded — unrelated default README branch"
+    }
+  ],
+  "open_prs_at_snapshot": 0,
+  "integration_commits": [
+    "42af825 merge tender-thompson",
+    "e6288fc merge sleepy-franklin",
+    "0bdb8f7 cherry-pick 2cdeaf8",
+    "777207a cherry-pick a91e112",
+    "b3a3be6 cherry-pick 44c4395",
+    "da16609 funny-johnson docs (no PNG)",
+    "this commit: integration records"
+  ],
+  "frozen_counts_baseline": {
+    "places": 547,
+    "places_by_region": {"OC": 219, "LA": 86, "IE": 107, "SD": 135},
+    "pairs": 525,
+    "routes": 118,
+    "trends": 19,
+    "note": "index.html is byte-identical to base, so counts are unchanged by construction"
+  }
+}
