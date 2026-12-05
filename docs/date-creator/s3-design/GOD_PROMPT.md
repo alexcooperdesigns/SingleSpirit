@@ -1,5 +1,8 @@
 # Date Creator — God Prompt · Release S3 "Royal Romance Premium" (UX/UI, motion, graphics, photography)
 
+> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the integration protocol DC-INTEGRATION-01 and the reconciled MVP v3 plan (`docs/date-creator/mvp/` on `claude/wizardly-meitner-klr6o9`). Conflicts are listed in `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
+
+
 > **How to use:** paste everything below the line into a fresh Claude Code session with `alexcooperdesigns/SingleSpirit` attached (Notion connector optional). It is self-contained.
 > **Companion docs (same folder):** `PRD.md` · `MRD.md` · `TASKS.md` · `SUCCESS.md` · `LOOKALIKES.md` · `UPDATE_LOG.md` · `brand-board-reference.png`.
 > **Written against:** 2026-12-05 · `date-creator` HEAD `0d95f5489aafb3fe0dad1835f152de9b61553e93` · rollback `0bca9a6f4e4bd5d72f75ff8c18dcafef5eee5c4d`.

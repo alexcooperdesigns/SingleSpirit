@@ -1,5 +1,8 @@
 # Date Creator — God Prompt (mainline advance · Release S2 "Signature Verified")
 
+> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the integration protocol DC-INTEGRATION-01 and the reconciled MVP v3 plan (`docs/date-creator/mvp/` on `claude/wizardly-meitner-klr6o9`). Conflicts are listed in `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
+
+
 > Paste everything below the line into a fresh Claude Code session that has `alexcooperdesigns/SingleSpirit` attached and the Notion connector enabled.
 > Snapshot this prompt was written against: 2026-12-05 · `date-creator` HEAD `0d95f5489aafb3fe0dad1835f152de9b61553e93` (current-location routing) · rollback `0bca9a6f4e4bd5d72f75ff8c18dcafef5eee5c4d` (Signature).
 
