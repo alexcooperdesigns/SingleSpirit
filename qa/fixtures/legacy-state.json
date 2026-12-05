@@ -1,0 +1,14 @@
+{
+  "_comment": "Synthetic legacy save for regression tests. Shape follows dateCreatorSoCal.v1 before videos/packing/trends/timing fields existed. Includes a retired ID (OC02), an unknown ID (ZZ01) and an out-of-range rating, which the app must tolerate.",
+  "favorites": ["OC01", "OC02", "LA01", "ZZ01"],
+  "ratings": { "OC01": 5, "LA01": 9 },
+  "saved": [
+    { "id": "1733400000000abcde", "title": "Spectrum evening", "ids": ["OC01", "OC03"], "notes": "Bring a jacket", "memory": "", "rating": 4, "created": "2025-12-01T03:00:00.000Z" },
+    { "id": "1733400000001fghij", "ids": ["SD01", "ZZ01", "SD02"] }
+  ],
+  "plan": ["IE01", "IE02"],
+  "notes": { "OC01": "Ask for the patio" },
+  "readable": false,
+  "region": "SD",
+  "mode": "driving"
+}

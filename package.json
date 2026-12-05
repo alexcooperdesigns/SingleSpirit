@@ -1,0 +1,18 @@
+{
+  "name": "date-creator-qa",
+  "private": true,
+  "description": "QA tooling for the Date Creator single-file app (index.html). The app itself has no build step.",
+  "type": "module",
+  "scripts": {
+    "qa:syntax": "node qa/extract.mjs",
+    "qa:integrity": "node qa/integrity.mjs",
+    "qa:smoke": "node qa/smoke.mjs",
+    "qa:routes": "node qa/routes.mjs",
+    "qa:a11y": "node qa/a11y.mjs",
+    "qa": "node qa/extract.mjs && node qa/integrity.mjs && node qa/smoke.mjs && node qa/routes.mjs && node qa/a11y.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.63.0"
+  }
+}

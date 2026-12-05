@@ -1,0 +1,10 @@
+{
+  "_comment": "Damaged save: wrong types for list/object fields. The app must still render and repair what it can.",
+  "favorites": "OC01",
+  "ratings": null,
+  "saved": [null, { "id": "x y", "title": 7, "ids": "OC01" }, { "id": "okid", "title": "Kept", "ids": ["LA01"] }],
+  "plan": null,
+  "notes": [],
+  "region": "Mars",
+  "mode": "teleport"
+}

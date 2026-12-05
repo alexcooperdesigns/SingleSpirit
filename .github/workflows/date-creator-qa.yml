@@ -1,0 +1,41 @@
+name: Date Creator QA
+
+on:
+  pull_request:
+    branches: [date-creator]
+  push:
+    branches: [date-creator]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Syntax (T02)
+        run: npm run qa:syntax
+      - name: Catalog integrity (T03)
+        run: npm run qa:integrity
+      - name: Browser smoke (T04, T06, T07, T20, T41)
+        run: npm run qa:smoke
+      - name: Apple Maps routes (T28a)
+        run: npm run qa:routes
+      - name: Accessibility, no regression (T05)
+        run: npm run qa:a11y
+      - name: Upload QA results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-results
+          path: qa/.out/
+          retention-days: 30
