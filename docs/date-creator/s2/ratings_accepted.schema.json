@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "docs/date-creator/s2/ratings_accepted.schema.json",
+  "title": "Date Creator: accepted rating / service / food / hygiene / area-proof observation (PROPOSAL, S2 R01-R03)",
+  "description": "Layer 2 of the three-layer model in RATINGS_MODEL.md. One record = one source read by a named verifier on a known date. Raw audit strings (layer 1) are never copied in as numbers: every value here was re-read at source_url. App fields (layer 3) are generated only from records where display_eligible is true. PROPOSAL ONLY: no records exist yet.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "observation_id", "venue_id", "scope", "observation_type",
+    "read_from_kind", "source_url", "date_read", "date_checked", "verifier",
+    "confidence", "identity_match", "raw_evidence_ref", "terms_check", "display_eligible"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "observation_id": { "type": "string", "pattern": "^OBS-[A-Z][A-Z0-9]{0,6}-[0-9]{8}-[a-z0-9-]{1,40}$", "description": "OBS-<venue_id>-<YYYYMMDD date_read>-<short source slug>, e.g. OBS-X020-20261210-opentable" },
+    "venue_id": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{0,6}$", "description": "Stable app ID (OC01, OCB1, IESN01, X096, YX126, S0 ...). Never reassigned." },
+    "scope": { "enum": ["venue", "area"], "description": "'area' for the 35 area entries (OD-5/R03): proof covers a district, never one venue." },
+    "area_label": { "type": ["string", "null"], "description": "Required when scope = area: the district/area the source describes, as named by the source." },
+    "observation_type": { "enum": ["platform_rating", "hygiene_inspection", "area_proof"] },
+    "identity_match": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name_seen", "address_seen", "matches_app_entry"],
+      "properties": {
+        "name_seen": { "type": "string", "description": "Business/area name exactly as shown on the source." },
+        "address_seen": { "type": ["string", "null"], "description": "Address/branch exactly as shown; null if the source shows none." },
+        "matches_app_entry": { "enum": ["yes", "no", "unclear"], "description": "Only 'yes' can be display_eligible." },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "platform": { "type": ["string", "null"], "description": "Original platform whose users produced the score (OpenTable, Yelp, Google, Tripadvisor, Restaurantji, Birdeye ...). null for hygiene_inspection and area_proof. 'unknown' is not allowed: if the mirror does not name the original platform, the record is not display_eligible." },
+    "read_from_kind": { "enum": ["original_platform", "mirror", "official_agency", "official_site", "press"], "description": "Where the figure was actually read. 'mirror' = an aggregator relaying another platform's score (MapQuest, Wanderlog, Airial, Atly ...)." },
+    "via_site": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "type": "string", "description": "Display name used in the 'via <site>' label (OD-4)." },
+        "url": { "type": "string", "pattern": "^https://" }
+      },
+      "description": "Required when read_from_kind = mirror; null otherwise."
+    },
+    "overall": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["value", "scale_min", "scale_max"],
+      "properties": {
+        "value": { "type": "number" },
+        "scale_min": { "type": "number" },
+        "scale_max": { "type": "number" },
+        "as_displayed": { "type": "string", "description": "Verbatim text, e.g. '4.8' or '4.8 out of 5'." }
+      }
+    },
+    "review_count": { "type": ["integer", "null"], "minimum": 0 },
+    "review_count_qualifier": { "enum": ["exact", "rounded_by_source", "not_shown", null], "description": "rounded_by_source when the source itself shows e.g. '1K+'. Never estimate." },
+    "service": { "$ref": "#/$defs/dedicatedSubscore", "description": "Dedicated service score only (OD-3). Never derived from overall." },
+    "food_quality": { "$ref": "#/$defs/dedicatedSubscore", "description": "Dedicated food score only. Never derived from overall." },
+    "hygiene": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["agency", "jurisdiction", "inspection_date", "result_format", "record_url"],
+      "properties": {
+        "agency": { "type": "string", "description": "Official county/city environmental health agency that issued the record." },
+        "jurisdiction": { "type": "string", "description": "County or city health jurisdiction (e.g. a city with its own health department)." },
+        "facility_name_on_record": { "type": "string" },
+        "facility_address_on_record": { "type": "string" },
+        "inspection_date": { "type": "string", "format": "date" },
+        "result_format": { "enum": ["letter_grade", "numeric_score", "placard", "pass_fail", "other"], "description": "Store the agency's own format. Do not convert between counties." },
+        "grade": { "type": ["string", "null"] },
+        "score": { "type": ["number", "null"] },
+        "score_max": { "type": ["number", "null"] },
+        "result_text": { "type": ["string", "null"], "description": "Verbatim result/placard wording." },
+        "record_url": { "type": "string", "pattern": "^https://" }
+      },
+      "description": "Only from official inspection records (OD-4, risk K2). Required when observation_type = hygiene_inspection; null otherwise."
+    },
+    "area_proof": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["statement", "source_kind"],
+      "properties": {
+        "statement": { "type": "string", "description": "Short verbatim quote showing the area exists/is public as described." },
+        "source_kind": { "enum": ["city", "business_improvement_district", "visitor_bureau", "park_or_agency", "press", "platform_area_page"] }
+      }
+    },
+    "source_url": { "type": "string", "pattern": "^https://", "description": "The exact page read. A Google Maps search URL, a press story or an official site is not a review source." },
+    "source_title": { "type": ["string", "null"] },
+    "quote": { "type": ["string", "null"], "description": "Verbatim snippet containing the figures as read." },
+    "date_read": { "type": "string", "format": "date", "description": "Date the source page was opened and read (shown to users as the snapshot date)." },
+    "date_checked": { "type": "string", "format": "date", "description": "Date this accepted record was reviewed (QA/second person or second pass). Must be >= date_read." },
+    "verifier": { "type": "string", "pattern": "^(EX|RS|QA|OW)(:[A-Za-z0-9_-]{1,40})?$", "description": "Role plus optional pseudonymous handle. No personal names or emails (public repo)." },
+    "method": { "enum": ["manual_browser", "networked_agent"] },
+    "confidence": { "enum": ["high", "medium", "low"], "description": "high = original platform/agency page, exact branch, figures visible. medium = mirror naming the original platform, or branch inferred from address. low = anything else (not display_eligible)." },
+    "raw_evidence_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "row_id"],
+      "properties": {
+        "file": { "type": "string", "description": "e.g. docs/date-creator/venue-audit/2026-12-05/venue_social_proof.json, or 'index.html revs' for an existing in-app snapshot." },
+        "row_id": { "type": "string" },
+        "fields": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "terms_check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["not_checked", "allows_display_with_attribution", "link_only", "forbids"], "description": "Risk K1, per source site. Only allows_display_with_attribution can be shown." },
+        "checked_date": { "type": ["string", "null"], "format": "date" },
+        "terms_url": { "type": ["string", "null"], "pattern": "^https://" },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "stale_after": { "type": ["string", "null"], "format": "date", "description": "Re-read due date (PRD proposes 90 days after date_read)." },
+    "supersedes": { "type": ["string", "null"], "description": "observation_id this record replaces." },
+    "display_eligible": { "type": "boolean", "description": "Computed by the import script, not by hand (see rules in RATINGS_MODEL.md section 4)." }
+  },
+  "$defs": {
+    "dedicatedSubscore": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["value", "scale_min", "scale_max", "label_on_source", "dedicated_on_source"],
+      "properties": {
+        "value": { "type": "number" },
+        "scale_min": { "type": "number" },
+        "scale_max": { "type": "number" },
+        "label_on_source": { "type": "string", "description": "The source's own label, e.g. 'Service', 'Food'." },
+        "dedicated_on_source": { "const": true, "description": "Must be a separately displayed sub-score on the source. Never computed from overall stars or review text." }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "read_from_kind": { "const": "mirror" } } },
+      "then": { "required": ["via_site"], "properties": { "via_site": { "type": "object" } } }
+    },
+    {
+      "if": { "properties": { "observation_type": { "const": "hygiene_inspection" } } },
+      "then": {
+        "required": ["hygiene"],
+        "properties": {
+          "hygiene": { "type": "object" },
+          "read_from_kind": { "const": "official_agency" },
+          "overall": { "type": "null" },
+          "service": { "type": "null" },
+          "food_quality": { "type": "null" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "observation_type": { "const": "platform_rating" } } },
+      "then": {
+        "required": ["platform", "overall"],
+        "properties": {
+          "platform": { "type": "string" },
+          "overall": { "type": "object" },
+          "read_from_kind": { "enum": ["original_platform", "mirror"] }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "observation_type": { "const": "area_proof" } } },
+      "then": { "required": ["area_proof"], "properties": { "area_proof": { "type": "object" }, "scope": { "const": "area" } } }
+    },
+    {
+      "if": { "properties": { "scope": { "const": "area" } } },
+      "then": { "required": ["area_label"], "properties": { "area_label": { "type": "string" } } }
+    },
+    {
+      "if": { "properties": { "display_eligible": { "const": true } } },
+      "then": {
+        "properties": {
+          "confidence": { "enum": ["high", "medium"] },
+          "identity_match": { "properties": { "matches_app_entry": { "const": "yes" } } },
+          "terms_check": { "properties": { "status": { "const": "allows_display_with_attribution" } } },
+          "platform": { "not": { "const": "unknown" } }
+        }
+      }
+    }
+  ]
+}
