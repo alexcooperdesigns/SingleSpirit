@@ -15,10 +15,11 @@ One reconciled plan to take Date Creator from prototype to a premium, trustworth
 | `PRD.md` | Requirements with acceptance criteria and target tap counts |
 | `MRD.md` | Market, segments, competitors, positioning, pilot go-to-market (sourced, hypotheses labelled) |
 | `SUCCESS.md` | North star, launch criteria, pilot metrics, anti-goals |
-| `TASKS.md` | 48 tasks by milestone, priority, size, dependency and acceptance |
+| `TASKS.md` | 49 tasks by milestone, priority, size, dependency and acceptance |
 | `LOOKALIKES.md` | Products and patterns to learn from |
 | `PHOTOS.md` | Licence terms, candidate photos (category stock + real Commons venue photos), policy, pipeline |
 | `UPDATE_LOG.md` | Session log and template |
+| `ux/` | UX-flow audit of the live app: defects, tap counts, nav/motion/dark spec, contrast table |
 | `handoff/` | Stage A branch handoff: HANDOFF, DIFF_SUMMARY, TEST_EVIDENCE, branch-manifest.json |
 | `design/tokens.css` | Drop-in design tokens and components (light + dark) |
 | `design/mvp-concept.src.html` | Concept source; `design/mvp-concept.html` is the built, self-contained file |

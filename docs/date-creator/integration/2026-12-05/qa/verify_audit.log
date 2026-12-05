@@ -1,0 +1,14 @@
+PASS  app catalog has 547 places  [547]
+PASS  audit has 547 rows  [547]
+PASS  audit ids unique
+PASS  every app id present in audit
+PASS  no audit id outside app
+PASS  name and region match app for every id
+PASS  region counts OC219 LA86 IE107 SD135  [{"OC":219,"LA":86,"IE":107,"SD":135}]
+PASS  csv has header + 547 rows
+PASS  evidence levels are known values  [{"review":391,"fallback":88,"press":66,"none":2}]
+PASS  no Notion workspace URLs
+PASS  no email addresses
+PASS  all links are https
+
+12/12 passed

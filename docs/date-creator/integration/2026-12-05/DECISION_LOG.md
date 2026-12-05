@@ -39,3 +39,13 @@ These come from the founder non-negotiables and do not undo the decisions above;
 | DN-3 | sleepy-franklin proposes moving Beach and Trends under Home and Explore (tab IA). The founder rule is to keep every current feature reachable. | Allowed only if both stay directly reachable in one tap; decide in S3. |
 | DN-4 | sleepy-franklin's Home card says "Your date idea · This afternoon"; MVP R8 says "Picked for you / Your date, ready to go" with no time claims. | Use R8 wording; the time-of-day label is allowed only as a neutral label, never "open now". |
 | DN-5 | Build Kit F13 onboarding (sleepy mockup 08) is not in the MVP. | P2, after the pilot; the preferences sheet (T30) covers the need. |
+
+## Revision 2 (PR #2, closing QA conditions)
+
+- **PR #1 merged** as `2fb7f51` under the owner's conditional approval: QA reported ACCEPTED on the unchanged reviewed head `3f534c78`.
+- **sleepy-franklin handoff** now exists in the repo, so OD-1's "missing handoff" no longer applies. Its owner questions map as follows:
+  1. Canonical planning set: answered. MVP v3 (`docs/date-creator/mvp/`) is canonical; Build Kit v2 and the S3 package map in through `BACKLOG.md`.
+  2. Photo sources: covered by MVP D3 (pending, default: no paid keys; Commons/Openverse, hand-picked and credited).
+  3. **DN-6 (new):** approve the ornament/app-icon direction in `design/ornaments/` before any app use. Default: reference only; no app use until approved.
+  4. **DN-7 (new):** keep about 19 MB of design preview PNGs in the public repo? Default: keep. They are the owner's own renders with no third-party media; they can move out later without code impact.
+- **QA findings:** QC-02 Home search defect added as T41 (S2 P0). QC-03 banners applied.

@@ -1,0 +1,35 @@
+{
+  "protocol": "DC-INTEGRATION-01",
+  "role": "branch-contributor",
+  "gate": "A",
+  "branch": "claude/sleepy-franklin-j8gabx",
+  "base": {"ref": "date-creator", "sha": "0d95f5489aafb3fe0dad1835f152de9b61553e93", "index_html_blob": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3"},
+  "merge_base": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+  "behind_base": 0,
+  "commits": [
+    {"sha": "0412d7a", "type": "evidence", "summary": "Baseline headless Chromium review script and output"},
+    {"sha": "16eb502e44f4a92340f47de50da217b93f7300d5", "type": "design-asset", "summary": "v2 screen mockups (10 screens + design system)"},
+    {"sha": "a34110ee0c201cf0c83040d3ac0dcbe11e377d0f", "type": "design-asset", "summary": "Ornate graphics library (146 SVGs)"},
+    {"sha": "HEAD", "type": "handoff", "summary": "Gate A handoff docs (this file)"}
+  ],
+  "runtime_changed": false,
+  "paths_added": ["design/", "docs/date-creator/handoffs/claude-sleepy-franklin-j8gabx/"],
+  "paths_modified": [],
+  "decisions": {
+    "baseline_review": "evidence-only",
+    "design_mockups": "ready-to-integrate (design asset, not wired into app)",
+    "ornaments": "ready-to-integrate (design asset, not wired into app)",
+    "build_kit_v2": "proposal (private workspace, not in repo)"
+  },
+  "requirement_conflicts_resolved": [
+    "paid unlimited regenerations: rejected",
+    "Tonight's date: time-aware 'Your date idea'",
+    "share-by-link: read-only, no partner reaction delivery"
+  ],
+  "file_conflicts": [],
+  "evidence": {"test_report": "TEST_EVIDENCE.md", "raw": "evidence/review-tour-output.json", "tools": "node v22.23.5, playwright 1.63.0, headless chromium", "real_device": "not tested"},
+  "discovered_branches": [{"branch": "claude/wizardly-meitner-klr6o9", "head": "a91e112feae325dae22ab875608618a753401407", "merge_base": "c2e129770fb49669d14c528fd9744c0a6ca75739", "ahead": 2, "behind": 13, "note": "planning docs + one concept code commit; based on main"}],
+  "risks": ["~7 MB design previews in repo", "vector gold vs raster crest mismatch", "DC monogram legibility under 64px", "headless-only visual checks"],
+  "owner_decisions_needed": ["canonical planning set", "photo sources and API keys", "approve ornament/app-icon direction", "keep PNG previews in repo"],
+  "readiness": "reconciled"
+}

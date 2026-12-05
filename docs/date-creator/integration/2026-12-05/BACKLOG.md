@@ -2,6 +2,7 @@
 
 One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date-creator/mvp/TASKS.md`, full acceptance criteria there) plus the new IDs below. Every Build Kit v2 task (Notion "F · Task list", F1–F35), the S2 QA prompt, the S3 design package and the venue-audit triage map to one canonical ID.
 
+**Revision 2 (PR #2):** adds T41 (S2 P0) and raises T26 to P0, per QA QC-02 and the UX audit.
 **Status:** every task is *Not started*, except F33, which is already in the baseline. Execution waits for stage D: QA acceptance of this PR and owner authorisation.
 **Roles:** EX = execution lead (one writer owns `index.html` at a time); RS = research/data task branch; QA = independent reviewer; OW = owner.
 
@@ -19,6 +20,7 @@ One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date
 | **Q01** | CI workflow (GitHub Actions) running T02–T05 on PRs into `date-creator` | P0 | EX | T05 | F3 (was missing from MVP) |
 | T16 | Honest place panel + evidence badges; QA1 11 venues by stable ID | P0 | EX | T08* | MVP, F11, F24 |
 | T20 | Stable pair key + legacy tolerance | P0 | EX | T03 | MVP |
+| **T41** | **Fix Home search** (`homeSearch` handler resolves to the input element, throws, query lost). Live defect on the baseline | P0 | EX | T04 | QA QC-02, MVP UX audit (`mvp/ux/flow_audit.md`) |
 | T28a | Apple Maps URL tests, 1/2/3/8 stops in Build, Saved, share text (`route()` unchanged) | P0 | QA | T04 | MVP T28 (Apple part), protocol |
 | D00 | Verification tranche 0, "Hero 15" | P0 | RS | T03 | MVP, F25 |
 | D01 | Tranche 1: 100 pair endpoints by exposure | P0 | RS | D00 | MVP, F25 |
@@ -47,13 +49,13 @@ One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date
 | T14 | Image rights gate (`SHOW_UNCLEARED_PHOTOS=false`) | P0 | MVP |
 | T15 | Food-subject rule | P0 | MVP |
 | T17 | Credits screen | P1 | MVP, F31 |
-| T18–T19 | Routing params, Back/Escape rules, no dead ends | P0 | MVP |
+| T18–T19 | Routing params, Back/Escape rules (sheets in history, named back links), no dead ends | P0 | MVP, UX audit |
 | T21 | `recommend()` behind a flag; current ranking stays the baseline | P0 | MVP, F9 |
 | T22 | Home hero "Picked for you" | P0 | MVP, F9 |
 | T23 | Lock & swap | P0 | MVP, F14 |
 | T24 | Bounded "Show another" (no cap; exhaustion notice) | P0 | MVP |
 | T25 | Multi-step Undo | P0 | MVP |
-| T26 | Home honours region | P1 | MVP |
+| T26 | Home honours region; Surprise me opens a plan summary (raised to P0 by the UX audit) | P0 | MVP |
 | T27 | Build timeline + sticky bar | P0 | MVP, F12 |
 | T28b | Google Maps secondary hand-off | P1 | MVP T28 |
 | T29 | Filters bottom sheet + chips (Explore, Dates; Build if needed) | P1 | MVP, F10 |
@@ -106,5 +108,6 @@ One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date
 
 - **S2 QA prompt** (`prompts/S2_QA_GOD_PROMPT.md`, historical): its checks map to T02–T05, T28a, T40 and D05/D06.
 - **S3 package** (`s3-design/`, historical; superseded by MVP v3): the funny-johnson handoff maps its tasks to F IDs, and so to this list through §5. Conflicts C1–C7 are resolved in favour of the founder decisions and MVP v3.
-- **sleepy-franklin mockups** (`design/`): visual reference for T08–T30. They are not acceptance criteria.
+- **sleepy-franklin mockups and ornament library** (`design/mockups`, `design/ornaments`): visual reference for T08–T37. They are not acceptance criteria. Ornament/app-icon direction needs owner approval before any app use.
+- **UX-flow audit** (`mvp/ux/`, from `cead48f`): its defects are folded into T08, T19, T26, T29 and T41 in `mvp/TASKS.md`.
 - **Venue audit triage** (`handoffs/claude-tender-thompson-819iu3/triage_queue.json`, 134 venues P0–P3): the D06 work queue; P0 safety and closure items come before any recommendation change.

@@ -5,6 +5,31 @@ Evidence levels: **source** (read in code) · **headless** (Playwright/Chromium 
 
 ---
 
+## 2026-12-05 — UX-flow audit of the live app
+
+**Type:** docs only. No app change.
+
+### Done
+- Added `ux/`: flow audit, nav/motion/dark spec and contrast table, from a sub-agent that drove the app at 390×844 (52 screenshots, kept outside Git).
+- Fed the defects into `TASKS.md` (49 rows). New: T41 Home search fix (S2, P0). Widened: T19 Back closes sheets/dialogs first; T26 Surprise me honours region (now P0); T29 separate filter state per view; T08 control borders ≥ 3:1.
+- Fixed the same contrast failure in this plan's own tokens: new `--line-control` (3.84:1 light, 4.16:1 dark) for inputs, selects and chips. Rebuilt the concept and re-ran its checks (0 errors, 0 overflow, 0 targets < 44px, Back/Escape pass).
+- Added today's tap-count baseline to `PRD.md` §6.
+
+### Observed (headless)
+| Defect | Severity |
+|---|---|
+| Home search throws `homeSearch is not a function` and reloads with the query lost (**reproduced separately**) | P0 |
+| Back with place detail open changes the page underneath and leaves the dialog open | P0 |
+| Surprise me ignores region (cold: 54–67 of 200 in OC; with a plan: 0 of 200) and opens the editor | P0 |
+| No swap-one-stop flow; Remove has no undo; title goes stale | P0 |
+| No params or deep links; hidden shared filter state; 17 px back crumbs; 13 primaries on Build; content just below the fold | P1 |
+| Input borders 1.59:1 (needs 3:1); no dark mode | P2 |
+
+### Not done / not verified
+Real back gestures, Maps and share hand-offs, screen readers, real images and fonts.
+
+---
+
 ## 2026-12-05 — Stage A handoff (control protocol DC-INTEGRATION-01)
 
 **Type:** docs only. No app change, no PR, no merge.

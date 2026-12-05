@@ -1,0 +1,1322 @@
+[
+ {
+  "cat": "dividers",
+  "files": [
+   {
+    "file": "dividers/divider-heart-gold.svg",
+    "variant": "gold",
+    "name": "divider-heart",
+    "w": 600,
+    "h": 60,
+    "title": "Heart-centred divider"
+   },
+   {
+    "file": "dividers/divider-heart-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "divider-heart",
+    "w": 600,
+    "h": 60,
+    "title": "Heart-centred divider"
+   },
+   {
+    "file": "dividers/divider-heart-burgundy.svg",
+    "variant": "burgundy",
+    "name": "divider-heart",
+    "w": 600,
+    "h": 60,
+    "title": "Heart-centred divider"
+   },
+   {
+    "file": "dividers/divider-heart-ivory.svg",
+    "variant": "ivory",
+    "name": "divider-heart",
+    "w": 600,
+    "h": 60,
+    "title": "Heart-centred divider"
+   }
+  ]
+ },
+ {
+  "cat": "dividers",
+  "files": [
+   {
+    "file": "dividers/divider-dot-heart-gold.svg",
+    "variant": "gold",
+    "name": "divider-dot-heart",
+    "w": 600,
+    "h": 48,
+    "title": "Minimal dot–heart–dot divider"
+   },
+   {
+    "file": "dividers/divider-dot-heart-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "divider-dot-heart",
+    "w": 600,
+    "h": 48,
+    "title": "Minimal dot–heart–dot divider"
+   },
+   {
+    "file": "dividers/divider-dot-heart-burgundy.svg",
+    "variant": "burgundy",
+    "name": "divider-dot-heart",
+    "w": 600,
+    "h": 48,
+    "title": "Minimal dot–heart–dot divider"
+   },
+   {
+    "file": "dividers/divider-dot-heart-ivory.svg",
+    "variant": "ivory",
+    "name": "divider-dot-heart",
+    "w": 600,
+    "h": 48,
+    "title": "Minimal dot–heart–dot divider"
+   }
+  ]
+ },
+ {
+  "cat": "dividers",
+  "files": [
+   {
+    "file": "dividers/divider-crown-gold.svg",
+    "variant": "gold",
+    "name": "divider-crown",
+    "w": 600,
+    "h": 64,
+    "title": "Crown-centred divider"
+   },
+   {
+    "file": "dividers/divider-crown-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "divider-crown",
+    "w": 600,
+    "h": 64,
+    "title": "Crown-centred divider"
+   },
+   {
+    "file": "dividers/divider-crown-burgundy.svg",
+    "variant": "burgundy",
+    "name": "divider-crown",
+    "w": 600,
+    "h": 64,
+    "title": "Crown-centred divider"
+   },
+   {
+    "file": "dividers/divider-crown-ivory.svg",
+    "variant": "ivory",
+    "name": "divider-crown",
+    "w": 600,
+    "h": 64,
+    "title": "Crown-centred divider"
+   }
+  ]
+ },
+ {
+  "cat": "dividers",
+  "files": [
+   {
+    "file": "dividers/divider-filigree-gold.svg",
+    "variant": "gold",
+    "name": "divider-filigree",
+    "w": 600,
+    "h": 80,
+    "title": "Filigree scroll divider with ruby"
+   },
+   {
+    "file": "dividers/divider-filigree-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "divider-filigree",
+    "w": 600,
+    "h": 80,
+    "title": "Filigree scroll divider with ruby"
+   },
+   {
+    "file": "dividers/divider-filigree-burgundy.svg",
+    "variant": "burgundy",
+    "name": "divider-filigree",
+    "w": 600,
+    "h": 80,
+    "title": "Filigree scroll divider with ruby"
+   },
+   {
+    "file": "dividers/divider-filigree-ivory.svg",
+    "variant": "ivory",
+    "name": "divider-filigree",
+    "w": 600,
+    "h": 80,
+    "title": "Filigree scroll divider with ruby"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/crown-gold.svg",
+    "variant": "gold",
+    "name": "crown",
+    "w": 120,
+    "h": 82,
+    "title": "Royal crown"
+   },
+   {
+    "file": "crest-parts/crown-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "crown",
+    "w": 120,
+    "h": 82,
+    "title": "Royal crown"
+   },
+   {
+    "file": "crest-parts/crown-burgundy.svg",
+    "variant": "burgundy",
+    "name": "crown",
+    "w": 120,
+    "h": 82,
+    "title": "Royal crown"
+   },
+   {
+    "file": "crest-parts/crown-ivory.svg",
+    "variant": "ivory",
+    "name": "crown",
+    "w": 120,
+    "h": 82,
+    "title": "Royal crown"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/heart-frame-gold.svg",
+    "variant": "gold",
+    "name": "heart-frame",
+    "w": 400,
+    "h": 380,
+    "title": "Ornate gold heart frame with open centre"
+   },
+   {
+    "file": "crest-parts/heart-frame-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "heart-frame",
+    "w": 400,
+    "h": 380,
+    "title": "Ornate gold heart frame with open centre"
+   },
+   {
+    "file": "crest-parts/heart-frame-burgundy.svg",
+    "variant": "burgundy",
+    "name": "heart-frame",
+    "w": 400,
+    "h": 380,
+    "title": "Ornate gold heart frame with open centre"
+   },
+   {
+    "file": "crest-parts/heart-frame-ivory.svg",
+    "variant": "ivory",
+    "name": "heart-frame",
+    "w": 400,
+    "h": 380,
+    "title": "Ornate gold heart frame with open centre"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/crowned-heart-gold.svg",
+    "variant": "gold",
+    "name": "crowned-heart",
+    "w": 400,
+    "h": 400,
+    "title": "Crowned ornate heart frame"
+   },
+   {
+    "file": "crest-parts/crowned-heart-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "crowned-heart",
+    "w": 400,
+    "h": 400,
+    "title": "Crowned ornate heart frame"
+   },
+   {
+    "file": "crest-parts/crowned-heart-burgundy.svg",
+    "variant": "burgundy",
+    "name": "crowned-heart",
+    "w": 400,
+    "h": 400,
+    "title": "Crowned ornate heart frame"
+   },
+   {
+    "file": "crest-parts/crowned-heart-ivory.svg",
+    "variant": "ivory",
+    "name": "crowned-heart",
+    "w": 400,
+    "h": 400,
+    "title": "Crowned ornate heart frame"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/jewel-lozenge-gold.svg",
+    "variant": "gold",
+    "name": "jewel-lozenge",
+    "w": 48,
+    "h": 64,
+    "title": "Ruby lozenge jewel accent"
+   },
+   {
+    "file": "crest-parts/jewel-lozenge-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "jewel-lozenge",
+    "w": 48,
+    "h": 64,
+    "title": "Ruby lozenge jewel accent"
+   },
+   {
+    "file": "crest-parts/jewel-lozenge-burgundy.svg",
+    "variant": "burgundy",
+    "name": "jewel-lozenge",
+    "w": 48,
+    "h": 64,
+    "title": "Ruby lozenge jewel accent"
+   },
+   {
+    "file": "crest-parts/jewel-lozenge-ivory.svg",
+    "variant": "ivory",
+    "name": "jewel-lozenge",
+    "w": 48,
+    "h": 64,
+    "title": "Ruby lozenge jewel accent"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/jewel-round-gold.svg",
+    "variant": "gold",
+    "name": "jewel-round",
+    "w": 48,
+    "h": 48,
+    "title": "Round ruby cabochon accent"
+   },
+   {
+    "file": "crest-parts/jewel-round-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "jewel-round",
+    "w": 48,
+    "h": 48,
+    "title": "Round ruby cabochon accent"
+   },
+   {
+    "file": "crest-parts/jewel-round-burgundy.svg",
+    "variant": "burgundy",
+    "name": "jewel-round",
+    "w": 48,
+    "h": 48,
+    "title": "Round ruby cabochon accent"
+   },
+   {
+    "file": "crest-parts/jewel-round-ivory.svg",
+    "variant": "ivory",
+    "name": "jewel-round",
+    "w": 48,
+    "h": 48,
+    "title": "Round ruby cabochon accent"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/flourish-right-gold.svg",
+    "variant": "gold",
+    "name": "flourish-right",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (right of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-right-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "flourish-right",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (right of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-right-burgundy.svg",
+    "variant": "burgundy",
+    "name": "flourish-right",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (right of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-right-ivory.svg",
+    "variant": "ivory",
+    "name": "flourish-right",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (right of wordmark)"
+   }
+  ]
+ },
+ {
+  "cat": "crest-parts",
+  "files": [
+   {
+    "file": "crest-parts/flourish-left-gold.svg",
+    "variant": "gold",
+    "name": "flourish-left",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (left of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-left-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "flourish-left",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (left of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-left-burgundy.svg",
+    "variant": "burgundy",
+    "name": "flourish-left",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (left of wordmark)"
+   },
+   {
+    "file": "crest-parts/flourish-left-ivory.svg",
+    "variant": "ivory",
+    "name": "flourish-left",
+    "w": 240,
+    "h": 72,
+    "title": "Swirl flourish (left of wordmark)"
+   }
+  ]
+ },
+ {
+  "cat": "laurel",
+  "files": [
+   {
+    "file": "laurel/laurel-wreath-gold.svg",
+    "variant": "gold",
+    "name": "laurel-wreath",
+    "w": 320,
+    "h": 206,
+    "title": "Laurel wreath, open at top"
+   },
+   {
+    "file": "laurel/laurel-wreath-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "laurel-wreath",
+    "w": 320,
+    "h": 206,
+    "title": "Laurel wreath, open at top"
+   },
+   {
+    "file": "laurel/laurel-wreath-burgundy.svg",
+    "variant": "burgundy",
+    "name": "laurel-wreath",
+    "w": 320,
+    "h": 206,
+    "title": "Laurel wreath, open at top"
+   },
+   {
+    "file": "laurel/laurel-wreath-ivory.svg",
+    "variant": "ivory",
+    "name": "laurel-wreath",
+    "w": 320,
+    "h": 206,
+    "title": "Laurel wreath, open at top"
+   }
+  ]
+ },
+ {
+  "cat": "laurel",
+  "files": [
+   {
+    "file": "laurel/laurel-branches-gold.svg",
+    "variant": "gold",
+    "name": "laurel-branches",
+    "w": 400,
+    "h": 140,
+    "title": "Laurel branch pair"
+   },
+   {
+    "file": "laurel/laurel-branches-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "laurel-branches",
+    "w": 400,
+    "h": 140,
+    "title": "Laurel branch pair"
+   },
+   {
+    "file": "laurel/laurel-branches-burgundy.svg",
+    "variant": "burgundy",
+    "name": "laurel-branches",
+    "w": 400,
+    "h": 140,
+    "title": "Laurel branch pair"
+   },
+   {
+    "file": "laurel/laurel-branches-ivory.svg",
+    "variant": "ivory",
+    "name": "laurel-branches",
+    "w": 400,
+    "h": 140,
+    "title": "Laurel branch pair"
+   }
+  ]
+ },
+ {
+  "cat": "corners",
+  "files": [
+   {
+    "file": "corners/corner-filigree-gold.svg",
+    "variant": "gold",
+    "name": "corner-filigree",
+    "w": 160,
+    "h": 160,
+    "title": "Filigree corner ornament (top-left; mirror for others)"
+   },
+   {
+    "file": "corners/corner-filigree-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "corner-filigree",
+    "w": 160,
+    "h": 160,
+    "title": "Filigree corner ornament (top-left; mirror for others)"
+   },
+   {
+    "file": "corners/corner-filigree-burgundy.svg",
+    "variant": "burgundy",
+    "name": "corner-filigree",
+    "w": 160,
+    "h": 160,
+    "title": "Filigree corner ornament (top-left; mirror for others)"
+   },
+   {
+    "file": "corners/corner-filigree-ivory.svg",
+    "variant": "ivory",
+    "name": "corner-filigree",
+    "w": 160,
+    "h": 160,
+    "title": "Filigree corner ornament (top-left; mirror for others)"
+   }
+  ]
+ },
+ {
+  "cat": "corners",
+  "files": [
+   {
+    "file": "corners/frame-card-gold.svg",
+    "variant": "gold",
+    "name": "frame-card",
+    "w": 360,
+    "h": 520,
+    "title": "Ornate card frame with crown and heart cartouche"
+   },
+   {
+    "file": "corners/frame-card-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "frame-card",
+    "w": 360,
+    "h": 520,
+    "title": "Ornate card frame with crown and heart cartouche"
+   },
+   {
+    "file": "corners/frame-card-burgundy.svg",
+    "variant": "burgundy",
+    "name": "frame-card",
+    "w": 360,
+    "h": 520,
+    "title": "Ornate card frame with crown and heart cartouche"
+   },
+   {
+    "file": "corners/frame-card-ivory.svg",
+    "variant": "ivory",
+    "name": "frame-card",
+    "w": 360,
+    "h": 520,
+    "title": "Ornate card frame with crown and heart cartouche"
+   }
+  ]
+ },
+ {
+  "cat": "corners",
+  "files": [
+   {
+    "file": "corners/frame-9slice-gold.svg",
+    "variant": "gold",
+    "name": "frame-9slice",
+    "w": 240,
+    "h": 240,
+    "title": "Filigree frame for CSS border-image (slice 80)"
+   },
+   {
+    "file": "corners/frame-9slice-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "frame-9slice",
+    "w": 240,
+    "h": 240,
+    "title": "Filigree frame for CSS border-image (slice 80)"
+   },
+   {
+    "file": "corners/frame-9slice-burgundy.svg",
+    "variant": "burgundy",
+    "name": "frame-9slice",
+    "w": 240,
+    "h": 240,
+    "title": "Filigree frame for CSS border-image (slice 80)"
+   },
+   {
+    "file": "corners/frame-9slice-ivory.svg",
+    "variant": "ivory",
+    "name": "frame-9slice",
+    "w": 240,
+    "h": 240,
+    "title": "Filigree frame for CSS border-image (slice 80)"
+   }
+  ]
+ },
+ {
+  "cat": "icons",
+  "files": [
+   {
+    "file": "icons/24/love-connection.svg",
+    "name": "love-connection",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Love & connection",
+    "brand": true
+   },
+   {
+    "file": "icons/24/adventure.svg",
+    "name": "adventure",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Adventure & discovery",
+    "brand": true
+   },
+   {
+    "file": "icons/24/food-drink.svg",
+    "name": "food-drink",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Food & experiences",
+    "brand": true
+   },
+   {
+    "file": "icons/24/plan-together.svg",
+    "name": "plan-together",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Plan together",
+    "brand": true
+   },
+   {
+    "file": "icons/24/create-memories.svg",
+    "name": "create-memories",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Create memories",
+    "brand": true
+   },
+   {
+    "file": "icons/24/home.svg",
+    "name": "home",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Home",
+    "brand": false
+   },
+   {
+    "file": "icons/24/explore.svg",
+    "name": "explore",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Explore",
+    "brand": false
+   },
+   {
+    "file": "icons/24/search.svg",
+    "name": "search",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Search",
+    "brand": false
+   },
+   {
+    "file": "icons/24/saved.svg",
+    "name": "saved",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Saved",
+    "brand": false
+   },
+   {
+    "file": "icons/24/build.svg",
+    "name": "build",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Build a date",
+    "brand": false
+   },
+   {
+    "file": "icons/24/dates.svg",
+    "name": "dates",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Dates",
+    "brand": false
+   },
+   {
+    "file": "icons/24/profile.svg",
+    "name": "profile",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Profile",
+    "brand": false
+   },
+   {
+    "file": "icons/24/map-pin.svg",
+    "name": "map-pin",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Location",
+    "brand": false
+   },
+   {
+    "file": "icons/24/clock.svg",
+    "name": "clock",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Time",
+    "brand": false
+   },
+   {
+    "file": "icons/24/parking.svg",
+    "name": "parking",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Parking",
+    "brand": false
+   },
+   {
+    "file": "icons/24/lock.svg",
+    "name": "lock",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Locked",
+    "brand": false
+   },
+   {
+    "file": "icons/24/shuffle.svg",
+    "name": "shuffle",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Shuffle",
+    "brand": false
+   },
+   {
+    "file": "icons/24/share.svg",
+    "name": "share",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Share",
+    "brand": false
+   },
+   {
+    "file": "icons/24/filter.svg",
+    "name": "filter",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Filter",
+    "brand": false
+   },
+   {
+    "file": "icons/24/star.svg",
+    "name": "star",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Rating",
+    "brand": false
+   },
+   {
+    "file": "icons/24/calendar.svg",
+    "name": "calendar",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Calendar",
+    "brand": false
+   },
+   {
+    "file": "icons/24/weather.svg",
+    "name": "weather",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Weather",
+    "brand": false
+   },
+   {
+    "file": "icons/24/close.svg",
+    "name": "close",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Close",
+    "brand": false
+   },
+   {
+    "file": "icons/24/chevron.svg",
+    "name": "chevron",
+    "variant": "24",
+    "w": 24,
+    "h": 24,
+    "title": "Next",
+    "brand": false
+   },
+   {
+    "file": "icons/48/love-connection.svg",
+    "name": "love-connection",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Love & connection",
+    "brand": true
+   },
+   {
+    "file": "icons/48/adventure.svg",
+    "name": "adventure",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Adventure & discovery",
+    "brand": true
+   },
+   {
+    "file": "icons/48/food-drink.svg",
+    "name": "food-drink",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Food & experiences",
+    "brand": true
+   },
+   {
+    "file": "icons/48/plan-together.svg",
+    "name": "plan-together",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Plan together",
+    "brand": true
+   },
+   {
+    "file": "icons/48/create-memories.svg",
+    "name": "create-memories",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Create memories",
+    "brand": true
+   },
+   {
+    "file": "icons/48/home.svg",
+    "name": "home",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Home",
+    "brand": false
+   },
+   {
+    "file": "icons/48/explore.svg",
+    "name": "explore",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Explore",
+    "brand": false
+   },
+   {
+    "file": "icons/48/search.svg",
+    "name": "search",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Search",
+    "brand": false
+   },
+   {
+    "file": "icons/48/saved.svg",
+    "name": "saved",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Saved",
+    "brand": false
+   },
+   {
+    "file": "icons/48/build.svg",
+    "name": "build",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Build a date",
+    "brand": false
+   },
+   {
+    "file": "icons/48/dates.svg",
+    "name": "dates",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Dates",
+    "brand": false
+   },
+   {
+    "file": "icons/48/profile.svg",
+    "name": "profile",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Profile",
+    "brand": false
+   },
+   {
+    "file": "icons/48/map-pin.svg",
+    "name": "map-pin",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Location",
+    "brand": false
+   },
+   {
+    "file": "icons/48/clock.svg",
+    "name": "clock",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Time",
+    "brand": false
+   },
+   {
+    "file": "icons/48/parking.svg",
+    "name": "parking",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Parking",
+    "brand": false
+   },
+   {
+    "file": "icons/48/lock.svg",
+    "name": "lock",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Locked",
+    "brand": false
+   },
+   {
+    "file": "icons/48/shuffle.svg",
+    "name": "shuffle",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Shuffle",
+    "brand": false
+   },
+   {
+    "file": "icons/48/share.svg",
+    "name": "share",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Share",
+    "brand": false
+   },
+   {
+    "file": "icons/48/filter.svg",
+    "name": "filter",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Filter",
+    "brand": false
+   },
+   {
+    "file": "icons/48/star.svg",
+    "name": "star",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Rating",
+    "brand": false
+   },
+   {
+    "file": "icons/48/calendar.svg",
+    "name": "calendar",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Calendar",
+    "brand": false
+   },
+   {
+    "file": "icons/48/weather.svg",
+    "name": "weather",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Weather",
+    "brand": false
+   },
+   {
+    "file": "icons/48/close.svg",
+    "name": "close",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Close",
+    "brand": false
+   },
+   {
+    "file": "icons/48/chevron.svg",
+    "name": "chevron",
+    "variant": "48",
+    "w": 48,
+    "h": 48,
+    "title": "Next",
+    "brand": false
+   }
+  ]
+ },
+ {
+  "cat": "patterns",
+  "files": [
+   {
+    "file": "patterns/damask-gold-on-burgundy.svg",
+    "name": "damask",
+    "variant": "gold 9%",
+    "w": 120,
+    "h": 160,
+    "title": "Damask tile, gold at 9% for burgundy surfaces"
+   },
+   {
+    "file": "patterns/damask-solid.svg",
+    "name": "damask",
+    "variant": "solid",
+    "w": 120,
+    "h": 160,
+    "title": "Damask tile, solid gold (set opacity in CSS)"
+   },
+   {
+    "file": "patterns/linen-ivory.svg",
+    "name": "linen",
+    "variant": "ivory",
+    "w": 96,
+    "h": 96,
+    "title": "Ivory linen paper texture"
+   }
+  ]
+ },
+ {
+  "cat": "badges",
+  "files": [
+   {
+    "file": "badges/badge-your-date-idea-burgundy.svg",
+    "name": "your-date-idea",
+    "variant": "burgundy",
+    "w": 225,
+    "h": 40,
+    "title": "Your date idea badge"
+   },
+   {
+    "file": "badges/badge-your-date-idea-ivory.svg",
+    "name": "your-date-idea",
+    "variant": "ivory",
+    "w": 225,
+    "h": 40,
+    "title": "Your date idea badge"
+   },
+   {
+    "file": "badges/badge-date-idea-burgundy.svg",
+    "name": "date-idea",
+    "variant": "burgundy",
+    "w": 176,
+    "h": 40,
+    "title": "Date idea badge"
+   },
+   {
+    "file": "badges/badge-date-idea-ivory.svg",
+    "name": "date-idea",
+    "variant": "ivory",
+    "w": 176,
+    "h": 40,
+    "title": "Date idea badge"
+   },
+   {
+    "file": "badges/badge-curated-burgundy.svg",
+    "name": "curated",
+    "variant": "burgundy",
+    "w": 157,
+    "h": 40,
+    "title": "Curated badge"
+   },
+   {
+    "file": "badges/badge-curated-ivory.svg",
+    "name": "curated",
+    "variant": "ivory",
+    "w": 157,
+    "h": 40,
+    "title": "Curated badge"
+   },
+   {
+    "file": "badges/badge-checked-burgundy.svg",
+    "name": "checked",
+    "variant": "burgundy",
+    "w": 157,
+    "h": 40,
+    "title": "Checked badge"
+   },
+   {
+    "file": "badges/badge-checked-ivory.svg",
+    "name": "checked",
+    "variant": "ivory",
+    "w": 157,
+    "h": 40,
+    "title": "Checked badge"
+   },
+   {
+    "file": "badges/badge-new-burgundy.svg",
+    "name": "new",
+    "variant": "burgundy",
+    "w": 101,
+    "h": 40,
+    "title": "New badge"
+   },
+   {
+    "file": "badges/badge-new-ivory.svg",
+    "name": "new",
+    "variant": "ivory",
+    "w": 101,
+    "h": 40,
+    "title": "New badge"
+   },
+   {
+    "file": "badges/badge-this-morning-burgundy.svg",
+    "name": "this-morning",
+    "variant": "burgundy",
+    "w": 190,
+    "h": 40,
+    "title": "This morning badge"
+   },
+   {
+    "file": "badges/badge-this-morning-ivory.svg",
+    "name": "this-morning",
+    "variant": "ivory",
+    "w": 190,
+    "h": 40,
+    "title": "This morning badge"
+   },
+   {
+    "file": "badges/badge-this-afternoon-burgundy.svg",
+    "name": "this-afternoon",
+    "variant": "burgundy",
+    "w": 209,
+    "h": 40,
+    "title": "This afternoon badge"
+   },
+   {
+    "file": "badges/badge-this-afternoon-ivory.svg",
+    "name": "this-afternoon",
+    "variant": "ivory",
+    "w": 209,
+    "h": 40,
+    "title": "This afternoon badge"
+   },
+   {
+    "file": "badges/badge-tonight-burgundy.svg",
+    "name": "tonight",
+    "variant": "burgundy",
+    "w": 157,
+    "h": 40,
+    "title": "Tonight badge"
+   },
+   {
+    "file": "badges/badge-tonight-ivory.svg",
+    "name": "tonight",
+    "variant": "ivory",
+    "w": 157,
+    "h": 40,
+    "title": "Tonight badge"
+   },
+   {
+    "file": "badges/badge-this-weekend-burgundy.svg",
+    "name": "this-weekend",
+    "variant": "burgundy",
+    "w": 190,
+    "h": 40,
+    "title": "This weekend badge"
+   },
+   {
+    "file": "badges/badge-this-weekend-ivory.svg",
+    "name": "this-weekend",
+    "variant": "ivory",
+    "w": 190,
+    "h": 40,
+    "title": "This weekend badge"
+   }
+  ]
+ },
+ {
+  "cat": "app-icons",
+  "files": [
+   {
+    "file": "app-icons/app-icon-crowned-heart.svg",
+    "name": "crowned-heart",
+    "variant": "rounded",
+    "w": 1024,
+    "h": 1024,
+    "title": "App icon, crowned heart"
+   },
+   {
+    "file": "app-icons/app-icon-monogram.svg",
+    "name": "monogram",
+    "variant": "rounded",
+    "w": 1024,
+    "h": 1024,
+    "title": "Alternate app icon, DC monogram"
+   },
+   {
+    "file": "app-icons/app-icon-crowned-heart-square.svg",
+    "name": "crowned-heart",
+    "variant": "square",
+    "w": 1024,
+    "h": 1024,
+    "title": "App icon, crowned heart"
+   },
+   {
+    "file": "app-icons/app-icon-monogram-square.svg",
+    "name": "monogram",
+    "variant": "square",
+    "w": 1024,
+    "h": 1024,
+    "title": "Alternate app icon, DC monogram"
+   }
+  ]
+ },
+ {
+  "cat": "monogram",
+  "files": [
+   {
+    "file": "monogram/monogram-dc-gold.svg",
+    "variant": "gold",
+    "name": "monogram-dc",
+    "w": 300,
+    "h": 300,
+    "title": "DC script monogram with crown and laurel"
+   },
+   {
+    "file": "monogram/monogram-dc-gold-flat.svg",
+    "variant": "gold-flat",
+    "name": "monogram-dc",
+    "w": 300,
+    "h": 300,
+    "title": "DC script monogram with crown and laurel"
+   },
+   {
+    "file": "monogram/monogram-dc-burgundy.svg",
+    "variant": "burgundy",
+    "name": "monogram-dc",
+    "w": 300,
+    "h": 300,
+    "title": "DC script monogram with crown and laurel"
+   },
+   {
+    "file": "monogram/monogram-dc-ivory.svg",
+    "variant": "ivory",
+    "name": "monogram-dc",
+    "w": 300,
+    "h": 300,
+    "title": "DC script monogram with crown and laurel"
+   }
+  ]
+ },
+ {
+  "cat": "monogram",
+  "files": [
+   {
+    "file": "monogram/monogram-dc-duo-gold.svg",
+    "variant": "gold",
+    "name": "monogram-dc-duo",
+    "w": 300,
+    "h": 300,
+    "title": "DC monogram, burgundy script with gold crown and laurel"
+   }
+  ]
+ },
+ {
+  "cat": "monogram",
+  "files": [
+   {
+    "file": "monogram/wax-seal-burgundy.svg",
+    "variant": "seal",
+    "name": "wax-seal-burgundy",
+    "w": 260,
+    "h": 260,
+    "title": "DC wax seal (burgundy wax)"
+   }
+  ]
+ },
+ {
+  "cat": "monogram",
+  "files": [
+   {
+    "file": "monogram/wax-seal-gold.svg",
+    "variant": "seal",
+    "name": "wax-seal-gold",
+    "w": 260,
+    "h": 260,
+    "title": "DC wax seal (gold wax)"
+   }
+  ]
+ }
+]
