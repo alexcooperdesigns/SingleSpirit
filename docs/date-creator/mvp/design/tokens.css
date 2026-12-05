@@ -1,0 +1,341 @@
+/* =====================================================================
+   DATE CREATOR — DESIGN SYSTEM (MVP "Signature S3")
+   Drop-in token + component layer for the single-file app.
+   Paste at the TOP of the app's <style>; existing rules keep working,
+   then migrate components to these classes one screen at a time.
+   Contrast ratios computed with the WCAG 2.x formula (see bottom of file).
+   ===================================================================== */
+
+:root {
+  /* ---- Brand (approved Option 1 Royal Romance) ---- */
+  --burgundy: #6B0D24;
+  --champagne: #D8B781;
+  --ivory: #F8F3E8;
+  --blush: #E7C2C7;
+  --charcoal: #2B2B2B;
+
+  /* ---- Derived scales ---- */
+  --burgundy-950: #2E0410;
+  --burgundy-900: #3F0716;
+  --burgundy-800: #55091D;
+  --burgundy-700: #6B0D24;   /* = brand */
+  --burgundy-600: #861A35;
+  --burgundy-500: #A3324F;
+  --burgundy-100: #F3DDE2;
+  --gold-700: #8A6A33;       /* gold for TEXT on ivory (AA 4.53:1 — large/bold or eyebrow use; prefer on #FFFDF9 4.9:1) */
+  --gold-500: #B8955A;
+  --gold-400: #D8B781;       /* = brand champagne, ornament + large display only */
+  --gold-200: #EEDDBB;
+  --gold-100: #F6ECD8;
+  --blush-200: #F2DCDF;
+  --blush-400: #E7C2C7;      /* = brand */
+
+  /* ---- Semantic ---- */
+  --ink: #2B2B2B;
+  --ink-muted: #5E5552;      /* 6.55:1 on ivory */
+  --ink-on-dark: #F8F3E8;
+  --ink-on-dark-muted: #E9D9C9;
+  --surface: #F8F3E8;
+  --surface-raised: #FFFDF9;
+  --surface-sunken: #F1E8DA;
+  --surface-dark: var(--burgundy-800);
+  --line: #E6D8C4;
+  --line-strong: #CDB89A;
+  --focus: #D8B781;
+  --success: #2F6B4F;
+  --warning: #8A5A00;
+  --danger: #A01E2E;
+
+  /* ---- Gradients ---- */
+  --grad-royal: radial-gradient(120% 90% at 50% 0%, #8E1E3C 0%, #6B0D24 42%, #3F0716 100%);
+  --grad-gold-foil: linear-gradient(115deg, #B8955A 0%, #EAD3A2 28%, #FFF4DA 42%, #D8B781 58%, #A9844B 100%);
+  --grad-scrim: linear-gradient(180deg, rgba(46,4,16,0) 35%, rgba(46,4,16,.55) 70%, rgba(46,4,16,.88) 100%);
+  --grad-sunset: linear-gradient(180deg, #F2C7A5 0%, #E7A0A6 45%, #8E1E3C 100%);
+
+  /* ---- Type ---- */
+  --font-script: "Great Vibes", "Snell Roundhand", "Apple Chancery", cursive;              /* wordmark ONLY */
+  --font-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;     /* headings */
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* everything functional */
+
+  --fs-display: clamp(2.125rem, 1.6rem + 2.4vw, 3rem);   /* 34–48 */
+  --fs-h1: clamp(1.75rem, 1.5rem + 1.2vw, 2.25rem);      /* 28–36 */
+  --fs-h2: 1.375rem;   /* 22 */
+  --fs-h3: 1.125rem;   /* 18 */
+  --fs-body: 1rem;     /* 16 — never smaller for body */
+  --fs-label: .875rem; /* 14 */
+  --fs-caption: .75rem;/* 12 — captions/credits only */
+  --lh-tight: 1.15;
+  --lh-body: 1.5;
+  --tracking-eyebrow: .18em;
+
+  /* ---- Space (4pt) ---- */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-12: 48px;
+
+  /* ---- Radius ---- */
+  --r-sm: 10px; --r-md: 14px; --r-lg: 22px; --r-xl: 28px; --r-pill: 999px;
+
+  /* ---- Elevation: 5 levels, burgundy-tinted, never pure black ---- */
+  --e-1: 0 1px 2px rgba(63,7,22,.08), 0 1px 1px rgba(63,7,22,.04);
+  --e-2: 0 4px 12px rgba(63,7,22,.10), 0 2px 4px rgba(63,7,22,.06);
+  --e-3: 0 12px 28px rgba(63,7,22,.16), 0 4px 10px rgba(63,7,22,.08);
+  --e-4: 0 24px 56px rgba(46,4,16,.26), 0 8px 18px rgba(46,4,16,.12);
+  --e-5: 0 40px 80px rgba(46,4,16,.32), 0 12px 24px rgba(46,4,16,.16);
+  --e-gold-hairline: inset 0 0 0 1px rgba(216,183,129,.55);
+
+  /* ---- Motion ---- */
+  --dur-1: 120ms; --dur-2: 200ms; --dur-3: 320ms; --dur-4: 520ms;
+  --ease-out: cubic-bezier(.2,.8,.2,1);
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --ease-spring: cubic-bezier(.34,1.56,.64,1);
+
+  /* ---- Layout ---- */
+  --tap: 44px;
+  --btn-h: 52px;
+  --btn-h-sm: 44px;
+  --chip-h: 36px;     /* visual; hit area padded to 44 */
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
+
+/* ---- Dark theme "Midnight Royal" (prefers-color-scheme or html[data-theme="dark"]) ----
+   Computed ratios (WCAG 2.x): ivory on #170910 17.5 · ink-muted #CDBFB4 on #170910 10.8 · champagne on #170910 10.2
+   ivory on raised #221018 16.4 · champagne on raised 9.5 · blush on raised 11.2
+   ✗ burgundy-500 #A3324F on dark surfaces 2.4–3.0: NEVER text in dark; use champagne/blush for accents. */
+html[data-theme="dark"] {
+  --surface: #170910; --surface-raised: #221018; --surface-sunken: #12060C; --surface-dark: #12060C;
+  --line: rgba(216,183,129,.22); --line-strong: rgba(216,183,129,.40);
+  --ink: #F8F3E8; --ink-muted: #CDBFB4;
+  --burgundy-100: #3A1220; --blush-200: #3E1624; --gold-100: #2A1519; --gold-700: #D8B781;
+  --e-1: 0 1px 2px rgba(0,0,0,.40); --e-2: 0 6px 16px rgba(0,0,0,.45); --e-3: 0 14px 32px rgba(0,0,0,.55);
+  --e-4: 0 28px 64px rgba(0,0,0,.60); --e-5: 0 44px 90px rgba(0,0,0,.65);
+  color-scheme: dark;
+}
+
+/* Motion levels: OS preference or in-app setting (html[data-motion="off"|"subtle"]) */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; --dur-4: 0ms; }
+}
+html[data-motion="off"] { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; --dur-4: 0ms; }
+html[data-motion="subtle"] { --dur-3: 200ms; --dur-4: 280ms; }
+
+/* =====================================================================
+   BUTTONS — one system, five ranks. ONE primary (or gold) per screen.
+   States: default · hover · pressed · focus-visible · disabled · loading
+   ===================================================================== */
+.btn {
+  --_bg: transparent; --_fg: var(--burgundy); --_bd: transparent; --_sh: none;
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: var(--btn-h); padding: 0 var(--s-6);
+  border-radius: var(--r-md); border: 1.5px solid var(--_bd);
+  background: var(--_bg); color: var(--_fg); box-shadow: var(--_sh);
+  font: 600 1rem/1 var(--font-ui); letter-spacing: .01em; text-decoration: none;
+  cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+  transition: transform var(--dur-1) var(--ease-out), box-shadow var(--dur-2) var(--ease-out),
+              background-color var(--dur-2) var(--ease-out), color var(--dur-2), border-color var(--dur-2);
+}
+.btn svg { width: 20px; height: 20px; flex: none; }
+.btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.btn:active:not([disabled]):not([aria-busy="true"]) { transform: scale(.97); }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; box-shadow: none; }
+.btn--block { width: 100%; }
+.btn--sm { min-height: var(--btn-h-sm); padding: 0 var(--s-4); font-size: .9375rem; }
+
+/* 1. Primary — burgundy, ivory label, gold hairline */
+.btn--primary { --_bg: var(--burgundy); --_fg: var(--ivory); --_sh: var(--e-2), var(--e-gold-hairline); }
+.btn--primary:hover { --_bg: var(--burgundy-600); --_sh: var(--e-3), var(--e-gold-hairline); }
+.btn--primary:active { --_bg: var(--burgundy-800); }
+
+/* 2. Gold CTA — the hero action ("Plan this date", "Save date") */
+.btn--gold { --_bg: var(--champagne); --_fg: var(--burgundy-900); --_sh: var(--e-2), inset 0 1px 0 rgba(255,255,255,.55);
+  background-image: var(--grad-gold-foil); background-size: 220% 100%; background-position: 0 0; }
+.btn--gold:hover { background-position: 100% 0; --_sh: var(--e-3), inset 0 1px 0 rgba(255,255,255,.6);
+  transition: background-position var(--dur-4) var(--ease-out), box-shadow var(--dur-2); }
+/* foil sheen sweep (decorative; removed for reduced motion) */
+.btn--gold::after { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.55) 48%, transparent 66%);
+  transform: translateX(-120%); }
+.btn--gold:hover::after { transform: translateX(120%); transition: transform 900ms var(--ease-out); }
+
+/* 3. Secondary — ivory, burgundy outline */
+.btn--secondary { --_bg: var(--surface-raised); --_fg: var(--burgundy); --_bd: var(--burgundy); }
+.btn--secondary:hover { --_bg: var(--burgundy-100); }
+
+/* 4. Secondary on dark surfaces */
+.btn--glass { --_bg: rgba(248,243,232,.12); --_fg: var(--ivory); --_bd: rgba(216,183,129,.6);
+  -webkit-backdrop-filter: blur(10px) saturate(1.3); backdrop-filter: blur(10px) saturate(1.3); }
+.btn--glass:hover { --_bg: rgba(248,243,232,.2); }
+
+/* 5. Tertiary — text button */
+.btn--text { --_fg: var(--burgundy); min-height: var(--tap); padding: 0 var(--s-2); }
+.btn--text:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Icon button — 44×44 min, always aria-label */
+.icon-btn { display: inline-grid; place-items: center; width: var(--tap); height: var(--tap);
+  border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface-raised);
+  color: var(--burgundy); cursor: pointer; transition: transform var(--dur-1) var(--ease-out), background var(--dur-2); }
+.icon-btn svg { width: 20px; height: 20px; }
+.icon-btn:hover { background: var(--burgundy-100); }
+.icon-btn:active { transform: scale(.92); }
+.icon-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.icon-btn[aria-pressed="true"] { background: var(--burgundy); color: var(--ivory); border-color: var(--burgundy); }
+.icon-btn--on-photo { background: rgba(46,4,16,.45); color: var(--ivory); border-color: rgba(248,243,232,.35);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+
+/* Loading state — keeps label width, swaps in spinner */
+.btn[aria-busy="true"] { color: transparent; pointer-events: none; }
+.btn[aria-busy="true"]::before { content: ""; position: absolute; width: 20px; height: 20px; border-radius: 50%;
+  border: 2px solid currentColor; border-color: var(--_fg) transparent var(--_fg) transparent; color: var(--_fg);
+  animation: dc-spin 800ms linear infinite; }
+@keyframes dc-spin { to { transform: rotate(360deg); } }
+
+/* =====================================================================
+   CHIPS (filters / preferences) — visual 36px, hit area 44px
+   ===================================================================== */
+.chip { position: relative; display: inline-flex; align-items: center; gap: 6px; height: var(--chip-h);
+  padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line-strong);
+  background: var(--surface-raised); color: var(--ink); font: 500 var(--fs-label)/1 var(--font-ui);
+  cursor: pointer; white-space: nowrap; transition: background var(--dur-2), border-color var(--dur-2), color var(--dur-2); }
+.chip::before { content: ""; position: absolute; inset: -4px 0; } /* expands hit area to 44px */
+.chip:hover { border-color: var(--burgundy); }
+.chip[aria-pressed="true"], .chip[aria-checked="true"] { background: var(--blush-200); border-color: var(--burgundy); color: var(--burgundy-800); }
+.chip:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.chip[aria-pressed="true"]::after, .chip[aria-checked="true"]::after { content: ""; order: -1; width: 14px; height: 14px;
+  background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat; }
+.chip-row { display: flex; gap: var(--s-2); overflow-x: auto; scrollbar-width: none; padding: 4px var(--s-4);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent, #000 16px, #000 calc(100% - 24px), transparent); }
+.chip-row::-webkit-scrollbar { display: none; }
+
+/* =====================================================================
+   BADGES — honesty first. Evidence state is ALWAYS text, never colour alone.
+   ===================================================================== */
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: var(--r-pill);
+  font: 600 var(--fs-caption)/1.2 var(--font-ui); letter-spacing: .02em; }
+.badge--checked   { background: #E3F0E8; color: var(--success); }  /* "Source checked Dec 2026" */
+.badge--partial   { background: #FBEFD6; color: var(--warning); }  /* "Partly checked" */
+.badge--unchecked { background: var(--surface-sunken); color: var(--ink-muted); } /* "Not yet checked" */
+.badge--stock     { background: rgba(46,4,16,.62); color: var(--ivory); } /* "Illustrative photo" on images */
+
+/* =====================================================================
+   CARDS
+   ===================================================================== */
+.card { background: var(--surface-raised); border-radius: var(--r-lg); box-shadow: var(--e-2);
+  border: 1px solid rgba(216,183,129,.35); overflow: hidden; }
+.card--interactive { transition: transform var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out); cursor: pointer; }
+.card--interactive:hover { transform: translateY(-2px); box-shadow: var(--e-3); }
+.card--interactive:active { transform: translateY(0) scale(.99); }
+
+.media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-sunken); }
+.media--wide { aspect-ratio: 16 / 9; }
+.media img { width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; transition: opacity var(--dur-3) var(--ease-out), transform var(--dur-4) var(--ease-out); }
+.media img.is-loaded { opacity: 1; }
+.card--interactive:hover .media img { transform: scale(1.03); }
+.media__credit { position: absolute; right: 8px; bottom: 8px; }
+
+/* Branded fallback — never a blank or broken image */
+.media--fallback { display: grid; place-items: center; text-align: center; color: var(--burgundy-800);
+  background:
+    radial-gradient(60% 60% at 50% 40%, rgba(216,183,129,.35), transparent 70%),
+    repeating-linear-gradient(45deg, rgba(107,13,36,.04) 0 2px, transparent 2px 12px),
+    var(--gold-100); }
+.media--fallback span { font: 600 var(--fs-caption)/1.3 var(--font-ui); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; }
+
+/* Skeleton */
+.skeleton { background: linear-gradient(90deg, var(--surface-sunken) 0%, var(--gold-100) 50%, var(--surface-sunken) 100%);
+  background-size: 200% 100%; animation: dc-shimmer 1.4s linear infinite; border-radius: var(--r-sm); }
+@keyframes dc-shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+
+/* =====================================================================
+   TYPE HELPERS
+   ===================================================================== */
+.eyebrow { font: 600 var(--fs-caption)/1.2 var(--font-ui); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--gold-700); }
+.on-dark .eyebrow { color: var(--champagne); }
+.h-display { font: 600 var(--fs-display)/var(--lh-tight) var(--font-display); color: var(--burgundy-900); letter-spacing: -.01em; }
+.h1 { font: 600 var(--fs-h1)/var(--lh-tight) var(--font-display); color: var(--burgundy-900); }
+.h2 { font: 600 var(--fs-h2)/1.2 var(--font-display); color: var(--burgundy-900); }
+.wordmark { font: 400 2rem/1 var(--font-script); color: var(--champagne);
+  background: var(--grad-gold-foil); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.body { font: 400 var(--fs-body)/var(--lh-body) var(--font-ui); color: var(--ink); }
+.muted { color: var(--ink-muted); }
+
+/* Extra-readable mode (existing feature — keep): bigger, looser, no script in UI */
+html.readable { --fs-body: 1.125rem; --fs-label: 1rem; --lh-body: 1.65; letter-spacing: .02em; word-spacing: .08em; }
+html.readable .h-display, html.readable .h1, html.readable .h2 { font-family: var(--font-ui); letter-spacing: 0; }
+
+/* =====================================================================
+   TIMELINE (Build / plan detail)
+   ===================================================================== */
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 21px; top: 22px; bottom: 22px; width: 2px;
+  background: linear-gradient(var(--champagne), var(--burgundy-500)); border-radius: 2px; }
+.timeline__stop { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: var(--s-3); padding: var(--s-3) 0; }
+.timeline__dot { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; z-index: 1;
+  background: var(--burgundy); color: var(--ivory); font: 700 var(--fs-label)/1 var(--font-ui); box-shadow: 0 0 0 4px var(--surface), var(--e-gold-hairline); }
+.timeline__gap { margin-left: 56px; color: var(--ink-muted); font: 500 var(--fs-caption)/1.3 var(--font-ui); }
+
+/* =====================================================================
+   BOTTOM SHEET + TAB BAR + TOAST
+   ===================================================================== */
+.sheet { position: fixed; inset: auto 0 0 0; max-height: 90dvh; overflow: auto; z-index: 50;
+  background: var(--surface-raised); border-radius: var(--r-xl) var(--r-xl) 0 0; box-shadow: var(--e-4);
+  padding: var(--s-3) var(--s-4) calc(var(--s-6) + var(--safe-b));
+  transform: translateY(105%); transition: transform var(--dur-3) var(--ease-out); }
+.sheet[open], .sheet.is-open { transform: translateY(0); }
+.sheet__handle { width: 40px; height: 5px; border-radius: 3px; background: var(--line-strong); margin: 0 auto var(--s-3); }
+.scrim { position: fixed; inset: 0; background: rgba(46,4,16,.45); opacity: 0; pointer-events: none; transition: opacity var(--dur-3); z-index: 40; }
+.scrim.is-open { opacity: 1; pointer-events: auto; }
+
+.tabbar { position: sticky; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr);
+  padding: 6px 8px calc(6px + var(--safe-b)); background: rgba(255,253,249,.88);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4);
+  border-top: 1px solid var(--line); }
+.tabbar a { display: grid; justify-items: center; gap: 2px; min-height: 52px; padding-top: 6px; border-radius: var(--r-md);
+  color: var(--ink-muted); text-decoration: none; font: 600 11px/1 var(--font-ui); }
+.tabbar a[aria-current="page"] { color: var(--burgundy); background: var(--burgundy-100); }
+.tabbar svg { width: 24px; height: 24px; }
+
+.toast { position: fixed; left: 50%; bottom: calc(84px + var(--safe-b)); transform: translate(-50%, 16px); opacity: 0;
+  display: flex; align-items: center; gap: var(--s-3); padding: 10px 10px 10px 16px; border-radius: var(--r-md);
+  background: var(--charcoal); color: var(--ivory); box-shadow: var(--e-4); font: 500 var(--fs-label)/1.3 var(--font-ui);
+  transition: transform var(--dur-3) var(--ease-spring), opacity var(--dur-2); z-index: 60; }
+.toast.is-open { transform: translate(-50%, 0); opacity: 1; }
+.toast .btn--text { color: var(--champagne); }
+
+/* =====================================================================
+   DEPTH FX (CSS-only "WebGL-like" polish). Decorative, progressive, off when reduced.
+   ===================================================================== */
+.royal-surface { background: var(--grad-royal); color: var(--ink-on-dark); position: relative; isolation: isolate; }
+.royal-surface::before { /* soft gold bloom */ content: ""; position: absolute; inset: -20% -10% auto; height: 70%; z-index: -1;
+  background: radial-gradient(50% 50% at 50% 50%, rgba(216,183,129,.28), transparent 70%); }
+.royal-surface::after { /* fine filigree grain */ content: ""; position: absolute; inset: 0; z-index: -1; opacity: .18;
+  background-image: radial-gradient(rgba(255,244,218,.6) .6px, transparent .6px); background-size: 14px 14px;
+  -webkit-mask-image: linear-gradient(#000, transparent 75%); mask-image: linear-gradient(#000, transparent 75%); }
+.gold-rule { height: 1px; border: 0; background: linear-gradient(90deg, transparent, var(--champagne), transparent); }
+.crest-glow { filter: drop-shadow(0 6px 18px rgba(216,183,129,.35)) drop-shadow(0 2px 4px rgba(46,4,16,.5)); }
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="off"]) .crest-glow { animation: dc-breathe 8s var(--ease-in-out) infinite; }
+  html:not([data-motion="off"]) .rise { animation: dc-rise var(--dur-4) var(--ease-out) both; }
+}
+@keyframes dc-breathe { 50% { filter: drop-shadow(0 8px 26px rgba(216,183,129,.55)) drop-shadow(0 2px 4px rgba(46,4,16,.5)); } }
+@keyframes dc-rise { from { opacity: 0; transform: translateY(12px); } }
+
+@media (prefers-reduced-transparency: reduce) {
+  .tabbar, .btn--glass, .icon-btn--on-photo { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface-raised); }
+}
+
+/* =====================================================================
+   CONTRAST LEDGER (WCAG 2.2, normal text needs 4.5:1, large 3:1)
+   ivory text on burgundy #6B0D24 ............ 11.1:1  ✓
+   burgundy on ivory ......................... 11.1:1  ✓
+   charcoal on ivory ......................... 12.8:1  ✓
+   ink-muted #5E5552 on ivory ................  6.6:1  ✓
+   gold-700 #8A6A33 on ivory .................  4.53:1 ✓ (just passes; eyebrows only)
+   champagne #D8B781 on burgundy ............. 6.45:1  ✓
+   champagne #D8B781 on ivory ................ 1.72:1  ✗ ornament ONLY — never text
+   burgundy-900 on champagne (gold button) ... 8.78:1  ✓
+   badge text on badge fills ................. ≥5.2:1  ✓
+   Re-verify with an automated checker (axe) after integration.
+   ===================================================================== */
