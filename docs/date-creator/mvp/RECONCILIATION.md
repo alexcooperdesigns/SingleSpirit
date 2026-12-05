@@ -55,9 +55,9 @@
 8. Verification tranche 0 ("Hero 15").
 
 **In (P1, MVP if time allows; Vibes ships after the Core gates pass)**
-- Vibes layer (removable): aurora mesh, grain, foil shimmer, crest breathing, canvas sparkles, View Transitions, route-line draw, wax-seal save, swipe stack with buttons, header compress, scroll-driven reveals; Motion Full/Subtle/Off.
+- Vibes layer (removable): aurora mesh, grain, foil shimmer, crest breathing, canvas sparkles, View Transitions, route-line draw, wax-seal save, header compress, scroll-driven reveals; Motion Full/Subtle/Off.
 - Filters bottom sheet + active chips (Explore, Dates). Preferences sheet (region incl. "Any", budget, time, mood).
-- Share by link (`#builder?plan=…`, confirm before replacing). Google Maps secondary hand-off.
+- Google Maps secondary hand-off. (Share by link moves to S4, per the control protocol; see §7.)
 - 10 Wikimedia Commons venue photos. Labelled illustrative stock on category tiles.
 - Brand assets (favicons, monogram, wax-seal SVG, OG image). Local pilot counters + "We went".
 
@@ -83,3 +83,28 @@ Verification (tranche 0 = Hero 15, then tranche 1) runs in parallel from M1. It 
 - **D4** Dark mode default: **Auto (follow the phone)** / Light.
 - **D5** Packaging: allow an `assets/brand/` folder beside `index.html` for icons and the OG image: **yes, documented**.
 - **D6** Couples in mood/hero stock photos: **only from behind or in silhouette; never on venue or food cards.**
+
+## 7. Alignment with the owner's control protocol (DC-INTEGRATION-01, 2026-12-05)
+
+The owner's control protocol sets the order: reconcile → combined PR → independent QA/QC → owner approval → execute. Releases are staged S2 → S3 → S4. Where it differs from this plan, the protocol wins. Changes made to this plan:
+
+| # | Founder rule | Was in this plan | Now |
+|---|---|---|---|
+| F1 | Keep the current pairing/ranking as the pilot baseline; any change must be controlled, measurable and reversible | Ready-pool `recommend()` replaced the order | T21 runs behind a flag; off = the `date-creator` order. Local counters (T38) measure it |
+| F2 | Don't encourage swipe-style rerolling | Vibes had a swipe card stack | Removed (T35, §4, `GOD_PROMPT.md`). "Show another" stays a button |
+| F3 | No arbitrary regeneration cap | Bounded "Show another" with exhaustion | Compatible: no cap. No repeats until the pool is exhausted, then the user picks Start over or Browse |
+| F4 | Share-by-link is S4: read-only, validated, size-limited | P1 in M3 | T31 moved to S4 / P2 |
+| F5 | Apple Maps tests for 1/2/3/8 stops in Build, Saved and share text | 1/2/3 stops | T28 acceptance now covers 1/2/3/8 |
+| F6 | S2 needs parking/access and recent-review fields for all 547, tranche of 100 first | Not in scope | New D05 |
+| F7 | `tender-thompson` audit = raw evidence; triage closures and duplicates | Not covered | New D06 |
+| F8 | Proposed CLS < 0.1 | CLS ≤ 0.05 | Kept the stricter target; both pass it |
+
+### Crosswalk: milestone tasks → release stage
+| Stage | Tasks |
+|---|---|
+| **S2 Signature Verified** | T01–T07 (safety net, R2 label, copy), T16 (honest panel, QA1 by stable ID), T20 (stable pair key, legacy tolerance), D00 Hero 15, D01 tranche 1, D05 parking/reviews, D06 audit triage, T40 (release QA, run per stage) |
+| **S3 Royal Romance Premium** | T08–T15, T17 (design system, dark, icons, buttons, components, `dc-art`, rights gating, food rule, credits), T18–T19 (routes, Back), T21–T27 (recommended date, targeted lock/swap, Show another, Undo, timeline), T29–T30 (filter and preference sheets), T32–T37 (removable Vibes, motion levels, brand assets), D02–D03 (photos, rights triage) |
+| **S4 Intelligent Planning** | T28 (Google secondary; the Apple route tests belong in S2), T31 share link, T39 `.ics`, X01 (weather, travel time, totals, hours) |
+| **S5 Pilot** | T38 local counters + "We went", D04 pilot protocol |
+
+M0–M4 still describe the build order inside S2–S3. They don't override the stage gates.

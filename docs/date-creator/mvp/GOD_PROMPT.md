@@ -186,7 +186,8 @@ STOP: before/after screenshots of every screen at 390×844 and 1440×900, light 
 - Micro-interactions: button press, gold sheen sweep on the Gold CTA, favorite heart burst (6 hearts, 400ms), chip
   select morph, tab pill glide, count-up totals, toast slide with spring.
 - Build: animated SVG route line that draws between stops (stroke-dashoffset); stops rise in sequence.
-- Shuffle: swipeable card stack (right = keep, left = next), always with button equivalents.
+- Shuffle: no swipeable card stack (founder rule: don't encourage swipe-style rerolling). "Show another" is a
+  button; the new card cross-fades in.
 - Save moment: gold wax seal (DC + crown) drops, presses, settles; "Sealed ♡" toast with Undo.
 - Scroll: header compresses so the crest shrinks into a compact mark; section eyebrows fade up via
   `animation-timeline: view()`; static fallback.

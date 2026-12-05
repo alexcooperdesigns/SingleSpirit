@@ -5,6 +5,26 @@ Evidence levels: **source** (read in code) · **headless** (Playwright/Chromium 
 
 ---
 
+## 2026-12-05 — Stage A handoff (control protocol DC-INTEGRATION-01)
+
+**Type:** docs only. No app change, no PR, no merge.
+
+### Done
+- Reconciled this branch against `date-creator` @ `0d95f548`. Only `docs/date-creator/mvp/**` changes. The two commits cherry-pick cleanly; the branch descends from `main`, so the integration method is cherry-pick, not merge.
+- Aligned the plan with the founder rules (`RECONCILIATION.md` §7, F1–F8). The swipe stack is removed. `recommend()` sits behind a flag with the current ranking as baseline. Share-by-link moves to S4. Maps tests cover 1/2/3/8 stops. Added D05 (parking/reviews) and D06 (`tender-thompson` audit triage). `TASKS.md` now has 48 rows.
+- Added `handoff/`: HANDOFF.md, DIFF_SUMMARY.md, TEST_EVIDENCE.md, branch-manifest.json.
+
+### Observed
+- Concept checks re-run: 0 errors, 0 overflow, 0 targets < 44px; deep-link, Back, Escape, undo, exhaustion and Maps-href paths pass (headless).
+
+### Not done / not verified
+- No device testing. The UX-flow audit is still running and follows separately.
+
+### Next
+The integration controller (stage B) cherry-picks this branch into the combined draft PR.
+
+---
+
 ## 2026-12-05 — MVP plan "Signature S3": three-plan reconciliation + design materials
 
 **Type:** planning, design materials and a working concept. **No change to the app (`index.html`), the pinned release or the Notion embed.**
@@ -14,7 +34,7 @@ Evidence levels: **source** (read in code) · **headless** (Playwright/Chromium 
 - Ran three independent plans: A (lead), plus mirror sub-agents B and C on an identical brief. Also folded in the S3 design package (branch `claude/funny-johnson-pvubgs`), Build Kit v2 (Notion) and the owner's "Royal Romance in Motion" god prompt.
 - Reconciled everything into one MVP plan (`RECONCILIATION.md`): 7 locked agreements, 12 resolved conflicts, scope, milestones M0–M4, owner decisions D1–D6.
 - Canonical god prompt (`GOD_PROMPT.md`): the owner's draft with 12 corrections, each backed by evidence.
-- `PRD.md`, `MRD.md`, `SUCCESS.md`, `TASKS.md` (46 rows), `LOOKALIKES.md`, `PHOTOS.md`.
+- `PRD.md`, `MRD.md`, `SUCCESS.md`, `TASKS.md` (46 rows at the time), `LOOKALIKES.md`, `PHOTOS.md`.
 - `design/tokens.css`: light + "Midnight Royal" dark tokens, 6-type button system with all states, chips, badges, cards, `dc-art`, timeline, sheet, tab bar, toast, CSS depth FX, motion levels. Contrast ratios computed, not estimated.
 - `design/mvp-concept.html`: a working, self-contained concept. It has the Home hero from real Ready pairs, lock/swap with bounded no-repeat and exhaustion, Undo, plan timeline, honest place detail, wax-seal save, Saved, dark mode, motion levels, extra-readable, deep links and depth-aware Back/Escape.
 
