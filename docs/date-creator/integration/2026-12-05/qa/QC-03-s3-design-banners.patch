@@ -1,0 +1,72 @@
+diff --git a/docs/date-creator/s3-design/LOOKALIKES.md b/docs/date-creator/s3-design/LOOKALIKES.md
+index 8919cdb..b201ede 100644
+--- a/docs/date-creator/s3-design/LOOKALIKES.md
++++ b/docs/date-creator/s3-design/LOOKALIKES.md
+@@ -1,5 +1,7 @@
+ # Lookalike examples — what "professional" should look like
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ **Primary reference:** `brand-board-reference.png` (approved Royal Romance board). Everything below is **inspiration for patterns and polish, not something to copy**. Never reproduce another product's logos, illustrations, proprietary icons, copy or exact layouts. Study a pattern, then express it in Royal Romance.
+ 
+ > Before relying on a specific detail, open the current product: apps redesign often. Pattern galleries like **Mobbin** (mobbin.com), **Dribbble**, **Behance**, **Awwwards** and **Godly** are good for current screenshots.
+diff --git a/docs/date-creator/s3-design/MRD.md b/docs/date-creator/s3-design/MRD.md
+index 683286c..ede2ce9 100644
+--- a/docs/date-creator/s3-design/MRD.md
++++ b/docs/date-creator/s3-design/MRD.md
+@@ -1,5 +1,7 @@
+ # MRD — Date Creator (market requirements for the S3 premium experience)
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ > Status: draft · 2026-12-05. Market statements are **hypotheses to validate**, not measured facts. No sizing figures are asserted here. Gather them from cited sources before using them in any pitch.
+ 
+ ## 1. Market problem
+diff --git a/docs/date-creator/s3-design/PRD.md b/docs/date-creator/s3-design/PRD.md
+index f8c1f79..3d23b8a 100644
+--- a/docs/date-creator/s3-design/PRD.md
++++ b/docs/date-creator/s3-design/PRD.md
+@@ -1,5 +1,7 @@
+ # PRD — Date Creator S3 "Royal Romance Premium"
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ | | |
+ | --- | --- |
+ | Product | Date Creator — SoCal (web app, single-file `index.html`, branch `date-creator`) |
+diff --git a/docs/date-creator/s3-design/SUCCESS.md b/docs/date-creator/s3-design/SUCCESS.md
+index ad683c1..aa0814e 100644
+--- a/docs/date-creator/s3-design/SUCCESS.md
++++ b/docs/date-creator/s3-design/SUCCESS.md
+@@ -1,5 +1,7 @@
+ # What success looks like — S3 "Royal Romance Premium"
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ ## 1. The one-sentence test
+ 
+ > Put the S3 Home screen next to the brand board and a stranger says *"that's the same product, and it looks like a real app I'd download."*
+diff --git a/docs/date-creator/s3-design/TASKS.md b/docs/date-creator/s3-design/TASKS.md
+index 9b0632b..a8aad09 100644
+--- a/docs/date-creator/s3-design/TASKS.md
++++ b/docs/date-creator/s3-design/TASKS.md
+@@ -1,5 +1,7 @@
+ # Task list — S3 "Royal Romance Premium"
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ Status key: `[ ]` todo · `[~]` in progress · `[x]` done · `[!]` blocked (write the reason)
+ Each task lists its PRD reference and acceptance criteria. Work top to bottom; P0 first.
+ 
+diff --git a/docs/date-creator/s3-design/UPDATE_LOG.md b/docs/date-creator/s3-design/UPDATE_LOG.md
+index 7ea78e6..e638af7 100644
+--- a/docs/date-creator/s3-design/UPDATE_LOG.md
++++ b/docs/date-creator/s3-design/UPDATE_LOG.md
+@@ -1,5 +1,7 @@
+ # Update log — Date Creator
+ 
++> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
++
+ Newest first. Each entry: date · what changed · commit · evidence level · next. Append; never rewrite history.
+ 
+ ## 2026-12-05 · S3 design planning package (docs only)

@@ -1,0 +1,135 @@
+{
+ "label": "head",
+ "browser": "158.0.8127.88",
+ "viewports": {
+  "390x844": {
+   "errors": [
+    "homeSearch is not a function"
+   ],
+   "views": {
+    "home": {
+     "h": "Make timefor each other.",
+     "hOverflowPx": 0,
+     "sub44": 11
+    },
+    "discover": {
+     "h": "Find a place",
+     "hOverflowPx": 0,
+     "sub44": 17
+    },
+    "dates": {
+     "h": "Two-stop dates",
+     "hOverflowPx": 0,
+     "sub44": 3
+    },
+    "builder": {
+     "h": "Build your date",
+     "hOverflowPx": 0,
+     "sub44": 16
+    },
+    "beach": {
+     "h": "Beach day",
+     "hOverflowPx": 0,
+     "sub44": 34
+    },
+    "saved": {
+     "h": "Saved dates & memories",
+     "hOverflowPx": 0,
+     "sub44": 4
+    },
+    "trends": {
+     "h": "From the feed",
+     "hOverflowPx": 0,
+     "sub44": 56
+    }
+   },
+   "counts": {
+    "places": 547,
+    "regions": {
+     "OC": 219,
+     "LA": 86,
+     "IE": 107,
+     "SD": 135
+    },
+    "dupIds": 0,
+    "pairs": 525,
+    "pairsByRegion": {
+     "OC": 153,
+     "LA": 94,
+     "IE": 114,
+     "SD": 164
+    },
+    "unresolvedPairRefs": [],
+    "samePairRole": 0,
+    "routes": 118,
+    "unresolvedRouteRefs": [],
+    "trends": 19,
+    "visibleDefault": 545,
+    "IESN01": "{\"id\":\"IESN01\",\"region\":\"IE\",\"cluster\":\"Bloomington\",\"city\":\"Bloomington\",\"name\":\"Punto Culichi Snacks\",\"cat\":\"Mexican snacks\",\"band\":\"Unknown\",\"duration\":30,\"desc\":\"Cacahuatadas, tostilocos, esquites, fresas con crema, raspados, nachos and seafood. Made to order; call to confirm pickup, hours and vending format. Cash or Zelle.\",\"addr\":\"18601 7th St, Bloomington, CA 92316\",\"extra\":true,\"website\":\"https://punto-culichi-snacks.netlify.app/\",\"instagram\":\"https://www.instagram.com/puntoculichisnacks/\",\"phone\":\"9092787963\",\"hours\":\"Friday hours unverified; confirm pickup before travel.\"}",
+    "storageKeyPresent": true
+   },
+   "homeSearch": {
+    "url": "head_index.html?query=tacos#home",
+    "view": "home",
+    "query": "",
+    "newErrors": [
+     "homeSearch is not a function"
+    ],
+    "navigations": 1
+   },
+   "blockedRequests": 96
+  },
+  "1440x900": {
+   "errors": [
+    "homeSearch is not a function"
+   ],
+   "views": {
+    "home": {
+     "h": "Make timefor each other.",
+     "hOverflowPx": 0,
+     "sub44": 11
+    },
+    "discover": {
+     "h": "Find a place",
+     "hOverflowPx": 0,
+     "sub44": 16
+    },
+    "dates": {
+     "h": "Two-stop dates",
+     "hOverflowPx": 0,
+     "sub44": 3
+    },
+    "builder": {
+     "h": "Build your date",
+     "hOverflowPx": 0,
+     "sub44": 16
+    },
+    "beach": {
+     "h": "Beach day",
+     "hOverflowPx": 0,
+     "sub44": 34
+    },
+    "saved": {
+     "h": "Saved dates & memories",
+     "hOverflowPx": 0,
+     "sub44": 4
+    },
+    "trends": {
+     "h": "From the feed",
+     "hOverflowPx": 0,
+     "sub44": 56
+    }
+   },
+   "homeSearch": {
+    "url": "head_index.html?query=tacos#home",
+    "view": "home",
+    "query": "",
+    "newErrors": [
+     "homeSearch is not a function"
+    ],
+    "navigations": 1
+   },
+   "blockedRequests": 161
+  }
+ }
+}
