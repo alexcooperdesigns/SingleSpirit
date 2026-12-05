@@ -1,0 +1,61 @@
+{
+  "favorites": ["OC13", "OC06", "LA52", "OC02"],
+  "ratings": { "OC01": 5, "SD01": 4, "OC13": 3 },
+  "saved": [
+    {
+      "id": "1764950400000k3x9q",
+      "notes": "Book the late show.",
+      "memory": "Patio was perfect.",
+      "rating": 5,
+      "created": "2026-10-11T02:15:00.000Z",
+      "title": "Spectrum dinner and comedy",
+      "ids": ["OC01", "OC03"],
+      "timing": { "at": 1080, "items": { "OC03": { "gap": 30 } } },
+      "mode": "driving"
+    },
+    {
+      "id": "1759000000000",
+      "notes": "",
+      "memory": "",
+      "rating": 0,
+      "created": "2026-09-27T19:06:40.000Z",
+      "title": "North Park matcha morning",
+      "ids": ["SD01", "SD02"]
+    },
+    {
+      "id": "1762300000000a1b2c",
+      "notes": "Bring layers for sunset.",
+      "memory": "",
+      "rating": 4,
+      "created": "2026-11-04T23:46:40.000Z",
+      "title": "Savory breakfast, Laguna sunset & ramen",
+      "ids": ["X117", "X118", "OC13", "OC14", "X119"],
+      "timing": {
+        "at": 660,
+        "items": {
+          "X117": { "dur": 60, "gap": 15 },
+          "X118": { "dur": 55, "gap": 0 },
+          "OC13": { "dur": 35, "gap": 75 },
+          "OC14": { "dur": 100, "gap": 0 },
+          "X119": { "dur": 75, "gap": 95 }
+        }
+      },
+      "mode": "driving"
+    }
+  ],
+  "plan": ["OC05", "OC06"],
+  "draftTitle": "South Coast afternoon",
+  "timing": { "at": 690, "items": { "OC06": { "gap": 30 } } },
+  "editing": null,
+  "videos": { "IE01": { "id": "7668966027425860885", "url": "https://www.tiktok.com/@privet.society/video/7668966027425860885" } },
+  "notes": { "OC01": "Ask for a patio table.", "OC13": "Tide pools at low tide." },
+  "packing": { "Water": true, "Sunscreen": true, "Towels": false },
+  "trends": [
+    { "title": "Sunset picnic idea", "url": "https://www.tiktok.com/search?q=sunset%20picnic%20Laguna%20Beach", "source": "Manual", "date": "2026-11-20" }
+  ],
+  "trendURL": "",
+  "readable": false,
+  "adult": false,
+  "region": "OC",
+  "mode": "driving"
+}

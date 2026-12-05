@@ -1,0 +1,12 @@
+{
+  "name": "date-creator-qa",
+  "private": true,
+  "description": "Date Creator S2 safety-net QA toolkit (T02-T05). Not part of the app; index.html stays a single static file.",
+  "scripts": {
+    "qa": "bash run-all.sh"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.63.0"
+  }
+}
