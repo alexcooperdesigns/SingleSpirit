@@ -1,0 +1,8 @@
+=== Summary (qa/tmp/index.html)
+  extract    PASS
+  integrity  PASS
+  smoke      FAIL (exit 1)
+  handlers   FAIL (exit 1)
+  a11y       PASS
+QA RESULT: FAIL
+Date Creator QA | target: qa/tmp/index.html | sha256: cb7345bb768bf0c7 | repo HEAD: 9ca8c9d | node v22.23.5
