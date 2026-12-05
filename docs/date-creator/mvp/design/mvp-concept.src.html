@@ -632,7 +632,8 @@ let tt; function toast(msg, action) {
 
 /* ---------------- Settings ---------------- */
 const KEY = 'dateCreator.prefs'; /* separate additive key: never touches dateCreatorSoCal.v1 */
-let ui = Object.assign({theme:'auto', motion:'full', readable:'std'}, JSON.parse(localStorage.getItem(KEY) || '{}'));
+let ui = {theme:'auto', motion:'full', readable:'std'};
+try { Object.assign(ui, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch(e) { /* storage blocked or corrupt: use defaults */ }
 function applyUI() {
   const dark = ui.theme==='dark' || (ui.theme==='auto' && matchMedia('(prefers-color-scheme: dark)').matches);
   const h = document.documentElement; h.dataset.theme = dark?'dark':'light'; h.dataset.motion = ui.motion; h.classList.toggle('readable', ui.readable==='readable');
