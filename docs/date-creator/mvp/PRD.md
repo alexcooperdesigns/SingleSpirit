@@ -37,10 +37,10 @@ Planning a date takes research: where to go, what pairs well, whether it's open,
 | P0-10 | Verification tranche 0 "Hero 15" | Ledger rows with evidence URL + date for each venue; every region has ≥10 Ready pairs |
 
 ### P1 — MVP if time allows (Vibes after Core gates)
-Removable Vibes layer · filter sheet + active chips · preferences sheet · share by link (`#builder?plan=`, confirm before replace) · Google Maps secondary hand-off · 10 Commons venue photos · labelled category stock · brand assets · local pilot counters + "We went" · `.ics` (stretch).
+Removable Vibes layer · filter sheet + active chips · preferences sheet · Google Maps secondary hand-off · 10 Commons venue photos · labelled category stock · brand assets · local pilot counters + "We went" · `.ics` (stretch).
 
 ### P2 — after MVP
-Weather (commercial-compatible source) · travel time (needs coordinates) · hours enforcement · totals · partner voting · accounts/sync · Mexican-snack generator · regions beyond SoCal.
+Share by link (S4: read-only, validated, confirm before replace) · Weather (commercial-compatible source) · travel time (needs coordinates) · hours enforcement · totals · partner voting · accounts/sync · Mexican-snack generator · regions beyond SoCal.
 
 ## 6. Key flows (target taps from cold open)
 1. **Accept a date:** open → Plan this date → Start route = **2 taps**.
