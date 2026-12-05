@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>01 Home · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hdr { padding-bottom: 76px; }
+  .hdr .appbar { position: relative; z-index: 2; }
+  .hdr .brand .wordmark { font-size: 29px; white-space: nowrap; }
+  .hdr .chip { padding: 0 12px; gap: 4px; }
+  .greet { padding: 6px 16px 0; position: relative; z-index: 2; }
+  .greet h1 { font-family: var(--f-display); font-weight: 600; font-size: 34px; line-height: 40px; color: var(--ivory); letter-spacing: -.005em; margin-top: 2px; }
+  .when-pill { position: absolute; right: 16px; bottom: 6px; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--ivory); background: rgba(255,253,248,.10); box-shadow: inset 0 0 0 1px rgba(216,183,129,.5); }
+  .when-pill .i { color: var(--champagne); }
+  .hours-note { display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 16px; color: var(--warn-700); font-weight: 600; margin: -4px 0 12px; }
+  .hours-note .i { width: 14px; height: 14px; stroke-width: 2.2; }
+  .greet h1 em { font-style: italic; font-weight: 500; color: var(--gold-300); }
+  .hdr-art { position: absolute; right: -54px; top: 54px; width: 230px; opacity: .16; -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%); mask-image: radial-gradient(closest-side, #000 55%, transparent 100%); }
+  .hdr-art img { width: 100%; display: block; }
+
+  .hero { margin: -64px 16px 0; position: relative; z-index: 3; }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; height: 108px; }
+  .duo .ph { height: 108px; }
+  .stopnum { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--ivory-0); color: var(--burgundy); font-size: 13px; font-weight: 700; box-shadow: 0 1px 4px rgba(46,4,16,.3); }
+  .hero-tag { position: absolute; left: 12px; bottom: 12px; z-index: 3; }
+  .hero-body { padding: 14px 16px 16px; }
+  .stops { position: relative; }
+  .stop { display: grid; grid-template-columns: 70px 1fr; column-gap: 8px; align-items: start; }
+  .stop .t { white-space: nowrap; font-size: 14px; font-weight: 600; color: var(--burgundy); padding-top: 2px; font-variant-numeric: tabular-nums; }
+  .stop .n { font-size: 17px; line-height: 22px; font-weight: 600; letter-spacing: -.01em; color: var(--ink-1); }
+  .stop .m { font-size: 14px; line-height: 20px; color: var(--ink-2); }
+  .gap { display: grid; grid-template-columns: 70px 1fr; column-gap: 8px; margin: 6px 0; }
+  .gap .line { margin-left: 22px; width: 0; border-left: 1.5px dashed var(--gold-600); height: 22px; }
+  .gap .txt { display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 16px; color: var(--ink-3); }
+  .gap .txt .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr 1fr; margin: 14px 0 12px; border-radius: 14px; background: var(--ivory-100); box-shadow: inset 0 0 0 1px var(--line); }
+  .stat { padding: 10px 8px 9px 10px; display: flex; flex-direction: column; gap: 2px; }
+  .stat + .stat { border-left: 1px solid var(--line); }
+  .stat .k { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ink-3); font-weight: 500; }
+  .stat .k .i { width: 15px; height: 15px; stroke-width: 2; color: var(--gold-800); }
+  .stat .s { font-size: 12px; line-height: 16px; color: var(--ink-3); white-space: nowrap; }
+  .stat .v { font-size: 14px; line-height: 18px; font-weight: 600; color: var(--ink-1); }
+  .why { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 20px; color: var(--ink-2); margin-bottom: 14px; }
+  .why .i { width: 18px; height: 18px; color: var(--gold-600); margin-top: 1px; }
+  .why b { color: var(--ink-1); font-weight: 600; }
+  .actions2 { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-top: 8px; align-items: center; }
+
+  .sec { margin-top: 24px; }
+  .sec h2 { font-family: var(--f-display); font-weight: 600; font-size: 22px; line-height: 28px; color: var(--burgundy-900); }
+  .rail { display: flex; gap: 8px; padding: 0 16px; overflow: hidden; }
+  .moods { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0 16px; }
+  .moods .mood { min-height: 112px; padding: 12px 10px; gap: 8px; }
+  .moods .mood b { font-size: 13px; line-height: 17px; }
+  .moods .mood span { font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb class="on-dark"></div>
+  <div class="content edge">
+    <section class="royal hdr" style="padding-top:47px">
+      <div class="hdr-art" data-crest aria-hidden="true"></div>
+      <header class="appbar">
+        <div class="brand">
+          <span class="crest-badge" data-crest></span>
+          <span class="wordmark" aria-label="Date Creator">Date Creator</span>
+        </div>
+        <button class="chip on-dark" aria-label="Region: Orange County. Change region"><i data-i="pin"></i>Orange County<i data-i="chevD" class="i-16"></i></button>
+      </header>
+      <div class="greet">
+        <div class="eyebrow">Saturday · December 5</div>
+        <h1>Your date <em>idea</em></h1>
+        <span class="when-pill"><i data-i="sunset" class="i-16"></i>This afternoon</span>
+      </div>
+    </section>
+
+    <!-- HERO: real OC pair OCP99 from the app data (Nick’s Laguna Beach X020 + Heisler Park OC14), default start 12:00 (timing.at 720), 30-min gap.
+         The label above is time-aware (morning / this afternoon / this evening / late night); 9:41 AM shows the afternoon idea. -->
+    <article class="card hero" aria-label="Date idea for this afternoon: Nick’s Laguna Beach, then Heisler Park">
+      <div class="duo">
+        <div class="ph ph--wine">
+          <span class="ph-tl stopnum">1</span>
+          <span class="ph-mark"><i data-i="image"></i>Photo</span>
+        </div>
+        <div class="ph ph--dusk">
+          <span class="ph-tl stopnum">2</span>
+          <span class="ph-mark"><i data-i="image"></i>Photo</span>
+        </div>
+      </div>
+      <button class="icon-btn glass" style="position:absolute;right:8px;top:8px;z-index:4" aria-label="Save this date"><i data-i="heart"></i></button>
+      <div class="hero-body">
+        <div class="stops">
+          <div class="stop"><div class="t">12:00 PM</div><div><div class="n">Nick’s Laguna Beach</div><div class="m">Restaurant · Price unknown · 55 min</div></div></div>
+          <div class="gap"><div class="line"></div><div class="txt"><i data-i="hourglass"></i>30 min buffer · drive time unknown</div></div>
+          <div class="stop"><div class="t">1:25 PM</div><div><div class="n">Heisler Park</div><div class="m">Views · Free · 45 min</div></div></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="k"><i data-i="clock"></i>Time</span><span class="v num">2 hr 10 min</span><span class="s">From 12:00 PM</span></div>
+          <div class="stat"><span class="k"><i data-i="wallet"></i>Cost</span><span class="v">Free</span><span class="s">+ 1 price unknown</span></div>
+          <div class="stat"><span class="k"><i data-i="car"></i>Travel</span><span class="v">Same area</span><span class="s">Laguna Beach</span></div>
+        </div>
+        <p class="hours-note"><i data-i="alert"></i>Hours not confirmed · check before you go</p>
+        <p class="why"><i data-i="sparkle"></i><span><b>Why this works:</b> a sit-down meal, then clifftop views close by.</span></p>
+        <button class="btn btn-primary btn-block">Let’s go<i data-i="chevR"></i></button>
+        <div class="actions2">
+          <button class="btn btn-secondary btn-sm" style="width:100%"><i data-i="swap"></i>Swap a stop</button>
+          <button class="btn btn-tertiary"><i data-i="shuffle" class="i-18"></i>Show me another</button>
+        </div>
+      </div>
+    </article>
+
+    <section class="sec">
+      <div class="section-h"><h2>Plan for an occasion</h2></div>
+      <div class="rail">
+        <button class="chip"><i data-i="coffee"></i>First date</button>
+        <button class="chip"><i data-i="gem"></i>Anniversary</button>
+        <button class="chip"><i data-i="wallet"></i>Under $30</button>
+        <button class="chip"><i data-i="rain"></i>Rainy day</button>
+        <button class="chip"><i data-i="moon"></i>Late night</button>
+        <button class="chip"><i data-i="tree"></i>Outdoors</button>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-bottom:112px">
+      <div class="section-h"><h2>Explore by mood</h2><a class="link" href="#">See all</a></div>
+      <div class="moods">
+        <a class="mood"><i data-i="sunset"></i><div><b>Romantic views</b><span>27 in OC</span></div></a>
+        <a class="mood"><i data-i="mountain"></i><div><b>Adventure</b><span>29 in OC</span></div></a>
+        <a class="mood"><i data-i="utensils"></i><div><b>Food &amp; drink</b><span>40 in OC</span></div></a>
+        <a class="mood"><i data-i="sparkle"></i><div><b>Shows &amp; culture</b><span>24 in OC</span></div></a>
+      </div>
+    </section>
+  </div>
+  <nav data-tabbar="home"></nav>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>
