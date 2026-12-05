@@ -50,4 +50,4 @@ See `TEST_EVIDENCE.md`. In short: the concept passes headless checks (0 page err
 D1–D6 in `RECONCILIATION.md` §6 (Ready-pool hero, hotlinked images, stock API key, dark default, `assets/brand/`, couples in mood photos).
 
 ## 8. Not done
-No PR opened, no merge, no deploy, no app change. The UX-flow audit (tap counts, dead-end inventory) was still running when this handoff was written; its results follow as a separate docs commit.
+No PR opened, no merge, no deploy, no app change. The UX-flow audit (tap counts, dead-end inventory) was still running when this handoff was written; its results were added afterwards in `ux/` (see `UPDATE_LOG.md`).
