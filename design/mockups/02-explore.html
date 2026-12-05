@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>02 Explore · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .titlebar { display: flex; align-items: center; justify-content: space-between; padding: 6px 16px 12px; }
+  .sticky { position: relative; z-index: 5; background: rgba(248,243,232,.96); padding: 12px 0 10px; box-shadow: 0 1px 0 var(--line); }
+  .filters { display: flex; gap: 8px; align-items: center; padding: 0 16px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent); mask-image: linear-gradient(90deg, #000 86%, transparent); }
+  .fbtn { height: 44px; padding: 0 14px 0 12px; border-radius: 12px; border: 0; display: inline-flex; align-items: center; gap: 8px; background: var(--ivory-0); color: var(--burgundy); font-size: 15px; font-weight: 600; box-shadow: inset 0 0 0 1.5px var(--burgundy); white-space: nowrap; flex: none; }
+  .fbtn .count { min-width: 20px; height: 20px; border-radius: 10px; padding: 0 6px; display: grid; place-items: center; background: var(--burgundy); color: var(--ivory); font-size: 12px; font-weight: 700; }
+  .vsep { width: 1px; height: 24px; background: var(--line-strong); flex: none; }
+  .meta { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px 10px; }
+  .meta .count { font-size: 14px; color: var(--ink-2); }
+  .meta .count b { color: var(--ink-1); }
+  .sort { display: inline-flex; align-items: center; gap: 4px; height: 44px; font-size: 14px; font-weight: 600; color: var(--burgundy); }
+  .list { display: flex; flex-direction: column; gap: 16px; padding: 0 16px 112px; }
+  .vcard .ph { height: 168px; }
+  .vbody { padding: 12px 16px 14px; }
+  .kick { font-size: 14px; line-height: 20px; color: var(--ink-2); display: flex; align-items: center; gap: 4px; }
+  .kick .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .vname { font-family: var(--f-display); font-weight: 700; font-size: 24px; line-height: 28px; color: var(--burgundy-900); margin: 2px 0 6px; letter-spacing: -.005em; }
+  .vfoot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+  .cost { font-size: 14px; font-weight: 600; color: var(--ink-1); }
+  .cost.unknown { font-weight: 500; color: var(--ink-2); font-style: normal; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb></div>
+  <div class="content">
+    <div class="titlebar">
+      <h1 class="display-34">Explore</h1>
+      <button class="icon-btn filled" aria-label="Show results on a map"><i data-i="map"></i></button>
+    </div>
+    <div class="pad"><div class="search" role="search"><i data-i="search" class="i-20"></i><span>Search places, dishes or cities</span></div></div>
+
+    <div class="sticky" style="margin-top:12px">
+      <div class="filters">
+        <button class="fbtn" aria-label="Filters, 2 active"><i data-i="sliders" class="i-20"></i>Filters<span class="count">2</span></button>
+        <span class="vsep"></span>
+        <button class="chip is-selected" aria-label="Remove filter: Orange County">Orange County<span class="x"><i data-i="x"></i></span></button>
+        <button class="chip is-selected" aria-label="Remove filter: Restaurants">Restaurants<span class="x"><i data-i="x"></i></span></button>
+      </div>
+    </div>
+
+    <div class="meta">
+      <span class="count"><b>40 places</b> in Orange County</span>
+      <button class="sort" style="border:0;background:none">Best reviewed<i data-i="chevD" class="i-16"></i></button>
+    </div>
+
+    <div class="list">
+      <!-- X163 Marché Moderne: rating 4.9 / 5,974 / OpenTable / service 4.9 / snapshot Dec 5; band Unknown -->
+      <article class="card vcard">
+        <div class="ph ph--wine"><span class="ph-mark"><i data-i="image"></i>Photo</span></div>
+        <button class="icon-btn glass ph-tr" aria-label="Save Marché Moderne" style="position:absolute;right:8px;top:8px"><i data-i="heart"></i></button>
+        <div class="vbody">
+          <div class="kick"><i data-i="pin"></i>Newport Coast · Restaurant</div>
+          <h2 class="vname">Marché Moderne</h2>
+          <div class="rating"><i data-i="star" class="star"></i><b>4.9</b><span>5,974 reviews</span><span class="dot-sep">OpenTable</span></div>
+          <div class="vfoot"><span>Service 4.9 · rating checked Dec 5</span><span class="cost unknown">Price unknown</span></div>
+        </div>
+      </article>
+
+      <!-- X020 Nick's Laguna Beach: 4.8 / 3,916 / OpenTable / service 4.8 / Dec 5; band Unknown -->
+      <article class="card vcard">
+        <div class="ph ph--dusk"><span class="ph-mark"><i data-i="image"></i>Photo</span></div>
+        <button class="icon-btn glass is-on" aria-label="Remove Nick’s Laguna Beach from saved" aria-pressed="true" style="position:absolute;right:8px;top:8px"><i data-i="heart" class="i-fill"></i></button>
+        <div class="vbody">
+          <div class="kick"><i data-i="pin"></i>Laguna Beach · Restaurant</div>
+          <h2 class="vname">Nick’s Laguna Beach</h2>
+          <div class="rating"><i data-i="star" class="star"></i><b>4.8</b><span>3,916 reviews</span><span class="dot-sep">OpenTable</span></div>
+          <div class="vfoot"><span>Service 4.8 · rating checked Dec 5</span><span class="cost unknown">Price unknown</span></div>
+        </div>
+      </article>
+
+      <!-- X119 HiroNori Craft Ramen: 4.8 / 63 / Tripadvisor / Nov 27; no service score; band Unknown -->
+      <article class="card vcard">
+        <div class="ph ph--rose">
+          <span class="ph-tl badge badge-illustrative"><i data-i="sparkle"></i>Illustrative photo</span>
+          <span class="ph-mark"><i data-i="image"></i>Photo</span>
+        </div>
+        <button class="icon-btn glass" aria-label="Save HiroNori Craft Ramen" style="position:absolute;right:8px;top:8px"><i data-i="heart"></i></button>
+        <div class="vbody">
+          <div class="kick"><i data-i="pin"></i>Irvine · Restaurant</div>
+          <h2 class="vname">HiroNori Craft Ramen</h2>
+          <div class="rating"><i data-i="star" class="star"></i><b>4.8</b><span>63 reviews</span><span class="dot-sep">Tripadvisor</span></div>
+          <div class="vfoot"><span>No service score · checked Nov 27</span><span class="cost unknown">Price unknown</span></div>
+        </div>
+      </article>
+
+      <!-- OC01 Habana (Irvine): 4.7 / 5,322 / OpenTable / service 4.6 / Dec 5; band Treat -->
+      <article class="card vcard">
+        <div class="ph ph--gold"><span class="ph-mark"><i data-i="image"></i>Photo</span></div>
+        <button class="icon-btn glass" aria-label="Save Habana" style="position:absolute;right:8px;top:8px"><i data-i="heart"></i></button>
+        <div class="vbody">
+          <div class="kick"><i data-i="pin"></i>Irvine · Restaurant</div>
+          <h2 class="vname">Habana</h2>
+          <div class="rating"><i data-i="star" class="star"></i><b>4.7</b><span>5,322 reviews</span><span class="dot-sep">OpenTable</span></div>
+          <div class="vfoot"><span>Service 4.6 · rating checked Dec 5</span><span class="cost" aria-label="Price band: treat">$$$ · Treat</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <nav data-tabbar="explore"></nav>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

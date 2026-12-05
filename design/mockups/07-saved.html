@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>07 Saved · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .titlebar { display: flex; align-items: center; justify-content: space-between; padding: 6px 16px 14px; }
+  .seg { padding: 0 16px; }
+  .seg .segmented button .c { font-weight: 500; color: var(--ink-3); margin-left: 4px; }
+  .seg .segmented button.is-selected .c { color: var(--burgundy-400); }
+  h2.sec { font-size: 13px; line-height: 18px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-800); padding: 20px 16px 10px; }
+  .up { margin: 0 16px; }
+  .up-top { display: grid; grid-template-columns: 64px 1fr; gap: 14px; padding: 16px 16px 12px; }
+  .datebox { width: 64px; height: 72px; border-radius: 14px; text-align: center; color: var(--ivory); display: flex; flex-direction: column; justify-content: center;
+    background: linear-gradient(170deg, #7A1830, var(--burgundy-900)); box-shadow: inset 0 0 0 1px rgba(216,183,129,.5); }
+  .datebox .mo { font-size: 12px; font-weight: 700; letter-spacing: .14em; color: var(--gold-300); }
+  .datebox .d { font-variant-numeric: lining-nums; font-family: var(--f-display); font-size: 32px; line-height: 30px; font-weight: 700; }
+  .datebox .w { font-size: 12px; color: rgba(248,243,232,.8); }
+  .up h3 { font-family: var(--f-display); font-weight: 700; font-size: 24px; line-height: 28px; color: var(--burgundy-900); }
+  .up .sub { font-size: 14px; line-height: 20px; color: var(--ink-2); margin-top: 2px; }
+  .route { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; font-size: 13px; line-height: 18px; color: var(--ink-1); padding: 0 16px 12px; }
+  .route .i { width: 14px; height: 14px; color: var(--gold-600); }
+  .up-foot { display: flex; align-items: center; gap: 8px; padding: 12px 16px 14px; border-top: 1px solid var(--line); }
+  .past { margin: 0 16px; padding: 16px; }
+  .past-top { display: flex; gap: 12px; align-items: center; }
+  .past-top .thumb { width: 52px; height: 52px; border-radius: 14px; flex: none; }
+  .past-top b { display: block; font-size: 16px; line-height: 22px; font-weight: 600; }
+  .past-top span { font-size: 13px; line-height: 18px; color: var(--ink-2); }
+  .how { margin-top: 14px; padding: 12px 12px 6px; border-radius: 14px; background: var(--blush-100); box-shadow: inset 0 0 0 1px rgba(154,74,91,.14); }
+  .how p { font-family: var(--f-display); font-size: 20px; font-weight: 700; color: var(--burgundy-900); line-height: 24px; text-align: center; }
+  .hearts { display: flex; justify-content: center; gap: 4px; margin-top: 4px; }
+  .hearts .icon-btn { color: var(--burgundy); }
+  .hearts .icon-btn .i { width: 28px; height: 28px; stroke-width: 1.6; }
+  .how .btn-tertiary { display: flex; margin: 0 auto; font-size: 15px; }
+  .local { display: flex; gap: 8px; align-items: flex-start; margin: 16px 16px 0; font-size: 13px; line-height: 18px; color: var(--ink-2); padding-bottom: 110px; }
+  .local .i { width: 16px; height: 16px; color: var(--gold-800); margin-top: 1px; }
+  .local a { color: var(--burgundy); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb></div>
+  <div class="content">
+    <div class="titlebar">
+      <h1 class="display-34">Saved</h1>
+      <button class="icon-btn filled" aria-label="Backup and export options"><i data-i="more"></i></button>
+    </div>
+    <div class="seg">
+      <div class="segmented" role="tablist" aria-label="Saved dates">
+        <button class="is-selected" role="tab" aria-selected="true">Upcoming<span class="c">1</span></button>
+        <button role="tab">Past<span class="c">1</span></button>
+        <button role="tab">Favorites<span class="c">0</span></button>
+      </div>
+    </div>
+
+    <h2 class="sec">Coming up</h2>
+    <article class="card up" aria-label="Laguna evening, Saturday December 12">
+      <div class="up-top">
+        <div class="datebox" aria-hidden="true"><span class="mo">DEC</span><span class="d">12</span><span class="w">Sat</span></div>
+        <div>
+          <span class="badge badge-gold"><i data-i="clock"></i>In 7 days</span>
+          <h3 style="margin-top:6px">Laguna evening</h3>
+          <div class="sub">5:00–8:00 PM · 3 stops</div>
+        </div>
+      </div>
+      <div class="route" aria-label="Stops: Heisler Park, The Cliff Restaurant, Gelato Paradiso">
+        Heisler Park<i data-i="chevR"></i>The Cliff Restaurant<i data-i="chevR"></i>Gelato Paradiso
+      </div>
+      <div class="up-foot">
+        <button class="btn btn-secondary btn-sm" style="flex:1">Open plan</button>
+        <button class="icon-btn filled" aria-label="Share Laguna evening"><i data-i="share"></i></button>
+        <button class="icon-btn filled" aria-label="Open in Maps"><i data-i="navigation"></i></button>
+      </div>
+    </article>
+
+    <div style="height:16px"></div>
+    <!-- Past plan built from real OC pair OCP4: Balboa Pier (OC17) + Balboa Fun Zone (OC18). The date itself is example user data. -->
+    <article class="card past" aria-label="Past date: Balboa Pier and Balboa Fun Zone">
+      <div class="past-top">
+        <span class="thumb ph ph--gold"></span>
+        <div><b>Balboa Pier + Balboa Fun Zone</b><span>Sat, Nov 28 · Newport Beach</span></div>
+      </div>
+      <div class="how">
+        <p>How was it?</p>
+        <div class="hearts" role="radiogroup" aria-label="Rate this date from 1 to 5 hearts">
+          <button class="icon-btn" role="radio" aria-label="1 heart"><i data-i="heart"></i></button>
+          <button class="icon-btn" role="radio" aria-label="2 hearts"><i data-i="heart"></i></button>
+          <button class="icon-btn" role="radio" aria-label="3 hearts"><i data-i="heart"></i></button>
+          <button class="icon-btn" role="radio" aria-label="4 hearts"><i data-i="heart"></i></button>
+          <button class="icon-btn" role="radio" aria-label="5 hearts"><i data-i="heart"></i></button>
+        </div>
+        <button class="btn btn-tertiary"><i data-i="camera" class="i-18"></i>Add a note or memory</button>
+      </div>
+    </article>
+
+    <p class="local"><i data-i="info"></i><span>Plans are saved on this device only. <a>Export a backup</a> to keep them safe.</span></p>
+  </div>
+  <nav data-tabbar="saved"></nav>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

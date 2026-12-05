@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Creator v2 · design mockups</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { padding: 40px 32px 64px; }
+  header { max-width: 1240px; margin: 0 auto 28px; display: flex; align-items: center; gap: 20px; }
+  header .crest-badge { width: 64px; height: 64px; }
+  header .wordmark { font-size: 52px; }
+  header p { color: var(--ink-2); margin-top: 4px; }
+  .grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 28px 24px; }
+  a.tile { display: block; text-decoration: none; color: inherit; border-radius: 20px; padding: 12px; background: var(--ivory-0); box-shadow: var(--e-2), inset 0 0 0 1px var(--line); }
+  a.tile:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+  a.tile img { display: block; width: 100%; border-radius: 14px; background: var(--ivory-200); }
+  a.tile b { display: block; margin-top: 10px; font-size: 16px; }
+  a.tile span { font-size: 13px; color: var(--ink-2); }
+  a.wide { grid-column: 1 / -1; }
+  a.wide img { max-height: 420px; object-fit: cover; object-position: top; }
+  .note { max-width: 1240px; margin: 0 auto 24px; font-size: 14px; color: var(--ink-2); }
+</style>
+</head>
+<body>
+<header>
+  <span class="crest-badge" data-crest></span>
+  <div><div class="wordmark">Date Creator</div><p>SoCal · v2 design mockups (static). The live app is unchanged. See <code>../README.md</code> for decisions, data gaps and font notes.</p></div>
+</header>
+<p class="note">Every phone screen is 390 × 844 CSS px. Venue names, categories, price bands, durations and rating snapshots come from the app’s embedded data; anything not in the data is shown as unknown. Photo areas are designed placeholders, never venue photos.</p>
+<div class="grid">
+  <a class="tile wide" href="00-design-system.html"><img src="../screens/00-design-system.png" alt="Design system sheet"><b>00 · Design system</b><span>Tokens, buttons and states, chips, badges, cards, icons, tab bar, sheet</span></a>
+  <a class="tile" href="01-home.html"><img src="../screens/01-home.png" alt="Home"><b>01 · Home</b><span>Time-aware date idea, occasions, moods</span></a>
+  <a class="tile" href="02-explore.html"><img src="../screens/02-explore.png" alt="Explore"><b>02 · Explore</b><span>Results first, active filters</span></a>
+  <a class="tile" href="03-filter-sheet.html"><img src="../screens/03-filter-sheet.png" alt="Filter sheet"><b>03 · Filter sheet</b><span>Area, category, spend, rating</span></a>
+  <a class="tile" href="04-venue-detail.html"><img src="../screens/04-venue-detail.png" alt="Venue detail"><b>04 · Venue detail</b><span>Honest unknown states, Pair it</span></a>
+  <a class="tile" href="05-build-timeline.html"><img src="../screens/05-build-timeline.png" alt="Build timeline"><b>05 · Build</b><span>Timeline, lock, buffers, summary</span></a>
+  <a class="tile" href="06-share-preview.html"><img src="../screens/06-share-preview.png" alt="Shared plan preview"><b>06 · Shared plan</b><span>What a partner sees</span></a>
+  <a class="tile" href="07-saved.html"><img src="../screens/07-saved.png" alt="Saved, upcoming"><b>07 · Saved</b><span>Upcoming + How was it?</span></a>
+  <a class="tile" href="07b-saved-empty.html"><img src="../screens/07b-saved-empty.png" alt="Saved, empty favorites"><b>07b · Saved, empty</b><span>Empty-state pattern</span></a>
+  <a class="tile" href="08-onboarding.html"><img src="../screens/08-onboarding.png" alt="Onboarding step 2"><b>08 · Onboarding</b><span>Optional step 2 of 3</span></a>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

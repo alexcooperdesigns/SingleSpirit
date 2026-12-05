@@ -1,0 +1,49 @@
+{
+  "viewport": "390x844",
+  "home": {
+    "title": "Date Creator — Royal Romance R2",
+    "release": "royal-romance-r2-20261205",
+    "overflowX": false,
+    "imgsNoAlt": 0,
+    "unnamedButtons": 0,
+    "under44": 11
+  },
+  "views": {
+    "home": {
+      "height": 3819,
+      "overflowX": false,
+      "firstLine": null
+    },
+    "discover": {
+      "height": 6778,
+      "overflowX": false,
+      "firstLine": "545 places · 116 rated · Page 1 of 46"
+    },
+    "dates": {
+      "height": 4276,
+      "overflowX": false,
+      "firstLine": "153 dates · page 1 of 17"
+    },
+    "builder": {
+      "height": 7059,
+      "overflowX": false,
+      "firstLine": "545 places · 116 rated · Page 1 of 46"
+    },
+    "beach": {
+      "height": 11483,
+      "overflowX": false,
+      "firstLine": null
+    },
+    "saved": {
+      "height": 858,
+      "overflowX": false,
+      "firstLine": null
+    },
+    "trends": {
+      "height": 10070,
+      "overflowX": false,
+      "firstLine": null
+    }
+  },
+  "pageErrors": []
+}

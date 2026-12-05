@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>08 Onboarding step 2 of 3 · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hdr { height: 252px; padding-top: 47px; overflow: hidden; }
+  .nav { display: flex; justify-content: space-between; align-items: center; padding: 0 8px; height: 52px; position: relative; z-index: 2; }
+  .skip { color: var(--ivory); text-decoration-color: rgba(216,183,129,.6); font-size: 16px; }
+  .crest-hero { width: 122px; height: 98px; margin: -10px auto 0; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
+  .crest-hero img { width: 100%; height: 100%; display: block; }
+  .dots { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 8px; }
+  .dots span { width: 8px; height: 8px; border-radius: 4px; background: rgba(248,243,232,.35); }
+  .dots span.on { width: 28px; background: var(--champagne); }
+  .dots span.done { background: rgba(216,183,129,.75); }
+  .sheet-in { position: absolute; left: 0; right: 0; top: 226px; bottom: 0; background: var(--ivory-100); border-radius: 28px 28px 0 0; padding: 28px 20px 0; box-shadow: 0 -12px 30px -16px rgba(46,4,16,.45); }
+  .sheet-in p.lead { font-size: 16px; line-height: 24px; color: var(--ink-2); margin-top: 8px; }
+  .opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 18px; }
+  .opt { position: relative; height: 84px; border: 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0 6px;
+    background: var(--ivory-0); color: var(--ink-1); font-size: 14px; line-height: 17px; font-weight: 500; text-align: center; box-shadow: inset 0 0 0 1px var(--line-strong); }
+  .opt .i { width: 26px; height: 26px; stroke-width: 1.6; color: var(--burgundy); }
+  .opt.is-selected { background: linear-gradient(170deg, #7A1830, var(--burgundy)); color: var(--ivory); box-shadow: 0 6px 14px -8px rgba(107,13,36,.7); }
+  .opt.is-selected .i { color: var(--champagne); }
+  .opt .ck { position: absolute; right: 6px; top: 6px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; background: var(--champagne); color: var(--burgundy-900); }
+  .opt .ck .i { width: 13px; height: 13px; stroke-width: 2.6; color: var(--burgundy-900); }
+  .foot { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 34px; background: linear-gradient(180deg, rgba(248,243,232,0), var(--ivory-100) 24%); }
+  .foot .cap { text-align: center; font-size: 13px; color: var(--ink-3); margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div data-sb class="on-dark"></div>
+  <div class="content edge">
+    <section class="royal hdr">
+      <div class="nav">
+        <button class="icon-btn on-dark" aria-label="Back to step 1" style="box-shadow:none;background:transparent"><i data-i="chevL"></i></button>
+        <button class="btn btn-tertiary skip">Skip</button>
+      </div>
+      <div class="crest-hero" data-crest aria-hidden="true"></div>
+      <div class="dots" role="img" aria-label="Step 2 of 3"><span class="done"></span><span class="on"></span><span></span></div>
+    </section>
+
+    <section class="sheet-in" aria-labelledby="oh">
+      <div class="eyebrow">Step 2 of 3 · Optional</div>
+      <h1 id="oh" class="display-34" style="margin-top:6px">What do you enjoy together?</h1>
+      <p class="lead">Pick a few and we’ll suggest dates that fit. You can change this anytime.</p>
+      <div class="opts" role="group" aria-label="Interests">
+        <button class="opt is-selected" aria-pressed="true"><span class="ck"><i data-i="check"></i></span><i data-i="sunset"></i>Coastal views</button>
+        <button class="opt is-selected" aria-pressed="true"><span class="ck"><i data-i="check"></i></span><i data-i="utensils"></i>Food &amp; drink</button>
+        <button class="opt" aria-pressed="false"><i data-i="waves"></i>Beaches</button>
+        <button class="opt is-selected" aria-pressed="true"><span class="ck"><i data-i="check"></i></span><i data-i="palette"></i>Art &amp; museums</button>
+        <button class="opt" aria-pressed="false"><i data-i="ticket"></i>Shows &amp; culture</button>
+        <button class="opt is-selected" aria-pressed="true"><span class="ck"><i data-i="check"></i></span><i data-i="tree"></i>Parks &amp; walks</button>
+        <button class="opt" aria-pressed="false"><i data-i="coffee"></i>Cafés &amp; bookshops</button>
+        <button class="opt" aria-pressed="false"><i data-i="iceCream"></i>Mexican snacks</button>
+        <button class="opt" aria-pressed="false"><i data-i="bag"></i>Shops &amp; markets</button>
+      </div>
+    </section>
+  </div>
+  <div class="foot">
+    <p class="cap">4 selected</p>
+    <button class="btn btn-primary btn-block">Continue<i data-i="chevR"></i></button>
+  </div>
+  <div class="home-indicator"></div>
+</div>
+<script src="kit.js"></script>
+</body>
+</html>

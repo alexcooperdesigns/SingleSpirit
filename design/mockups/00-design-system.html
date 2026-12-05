@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>00 Design system · Date Creator v2 mockup</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { background: var(--ivory-100); }
+  .ds { width: 1200px; padding: 0 0 56px; }
+  .ds-head { display: flex; align-items: center; gap: 28px; padding: 40px 56px 36px; }
+  .ds-head .crest-lg { width: 150px; height: 120px; border-radius: 28px; overflow: hidden; flex: none; box-shadow: var(--e-3), 0 0 0 2px var(--champagne); }
+  .ds-head .crest-lg img { width: 100%; height: 100%; display: block; }
+  .ds-head .wordmark { font-size: 64px; line-height: 1.25; margin-top: 4px; }
+  .ds-head p { font-size: 18px; color: var(--ink-2); margin-top: 6px; }
+  .ds-head .heart-rule { width: 360px; margin-top: 14px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 0 56px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; padding: 0 56px; }
+  .full { padding: 0 56px; margin-top: 24px; }
+  .panel { background: var(--ivory-0); border-radius: 24px; padding: 24px 28px 28px; box-shadow: var(--e-1), inset 0 0 0 1px var(--line); }
+  .panel + .panel { margin-top: 0; }
+  .ph-title { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px; }
+  .ph-title h2 { font-family: var(--f-display); font-weight: 700; font-size: 28px; line-height: 32px; color: var(--burgundy-900); }
+  .ph-title span { font-size: 13px; color: var(--ink-3); }
+  .lbl { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 18px 0 10px; }
+  .lbl:first-of-type { margin-top: 0; }
+  /* colour */
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .sw { border-radius: 16px; overflow: hidden; box-shadow: inset 0 0 0 1px var(--line); }
+  .sw .chip-c { height: 84px; }
+  .sw .meta { padding: 10px 10px 12px; font-size: 13px; line-height: 18px; }
+  .sw .meta b { display: block; font-size: 13px; }
+  .sw .meta code { font-family: ui-monospace, "JetBrains Mono", monospace; font-size: 12px; color: var(--ink-2); }
+  .ramp { display: grid; grid-template-columns: 110px repeat(7, 1fr); gap: 6px; align-items: center; margin-top: 8px; font-size: 12px; color: var(--ink-2); }
+  .ramp .c { height: 36px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); display: flex; align-items: flex-end; padding: 3px 5px; font-family: ui-monospace, "JetBrains Mono", monospace; font-size: 10px; }
+  .contrast { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 6px; }
+  .contrast td { padding: 7px 6px; border-top: 1px solid var(--line); vertical-align: middle; }
+  .contrast .sample { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 8px; font-weight: 600; }
+  .contrast .ratio { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; }
+  .pass { color: var(--success-700); font-weight: 700; font-size: 12px; }
+  /* type */
+  .type-row { display: grid; grid-template-columns: 74px 1fr 170px; gap: 16px; align-items: baseline; padding: 10px 0; border-top: 1px solid var(--line); }
+  .type-row:first-of-type { border-top: 0; }
+  .type-row .k { font-size: 12px; font-weight: 600; color: var(--gold-800); font-variant-numeric: tabular-nums; }
+  .type-row .d { font-size: 12px; line-height: 16px; color: var(--ink-3); }
+  /* tokens */
+  .space { display: flex; align-items: flex-end; gap: 14px; }
+  .space div { background: var(--blush-500); border-radius: 3px; }
+  .space figure { margin: 0; text-align: center; font-size: 12px; color: var(--ink-2); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .radii, .elev { display: flex; gap: 16px; }
+  .radii figure, .elev figure { margin: 0; text-align: center; font-size: 12px; color: var(--ink-2); }
+  .radii .r { width: 92px; height: 64px; background: var(--ivory-200); box-shadow: inset 0 0 0 1.5px var(--burgundy-400); margin-bottom: 6px; }
+  .elev .e { width: 120px; height: 72px; border-radius: 16px; background: var(--ivory-0); margin-bottom: 10px; }
+  /* buttons matrix */
+  .matrix { display: grid; grid-template-columns: 110px repeat(5, 1fr); gap: 14px 14px; align-items: center; }
+  .matrix .h { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); text-align: center; }
+  .matrix .rh { font-size: 14px; font-weight: 600; color: var(--ink-1); }
+  .matrix .cell { display: flex; justify-content: center; }
+  .matrix .btn { width: 100%; padding: 0 12px; }
+  .icons { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; }
+  .icons figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 2px 8px; border-radius: 12px; color: var(--burgundy); font-size: 10.5px; }
+  .icons figure span { color: var(--ink-3); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .row-wrap { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .note { font-size: 13px; line-height: 18px; color: var(--ink-2); margin-top: 12px; display: flex; gap: 6px; }
+  .note .i { width: 16px; height: 16px; color: var(--gold-800); flex: none; margin-top: 1px; }
+  /* photo treatments */
+  .phs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .phs .ph { height: 190px; border-radius: 16px; }
+  .phs figcaption { font-size: 12px; color: var(--ink-2); margin-top: 8px; line-height: 16px; }
+  .phs figure { margin: 0; }
+  /* mini device for tab bar + sheet */
+  .mini { position: relative; width: 390px; height: 330px; border-radius: 28px; overflow: hidden; background: var(--ivory-100); box-shadow: inset 0 0 0 1px var(--line); }
+  .mini .tabbar { position: absolute; }
+  .mini-sheet { position: absolute; left: 0; right: 0; bottom: 0; top: 40px; }
+  .vc { width: 340px; }
+  .vc .ph { height: 140px; }
+  .vbody { padding: 12px 16px 14px; }
+  .kick { font-size: 14px; line-height: 20px; color: var(--ink-2); display: flex; align-items: center; gap: 4px; }
+  .kick .i { width: 16px; height: 16px; color: var(--gold-800); }
+  .vname { font-family: var(--f-display); font-weight: 700; font-size: 24px; line-height: 28px; color: var(--burgundy-900); margin: 2px 0 6px; }
+  .vfoot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+</style>
+</head>
+<body>
+<div class="ds">
+  <header class="ds-head">
+    <div class="crest-lg" data-crest role="img" aria-label="Approved Date Creator crest"></div>
+    <div>
+      <div class="eyebrow">Design system · v2 proposal</div>
+      <div class="wordmark">Date Creator</div>
+      <p>Royal Romance Signature tokens and components for the SoCal mobile app. Mockups only; the live app is unchanged.</p>
+      <div class="heart-rule"><i data-i="heart"></i></div>
+    </div>
+  </header>
+
+  <!-- Colour + contrast -->
+  <div class="grid2">
+    <section class="panel">
+      <div class="ph-title"><h2>Colour</h2><span>Approved core + derived tints</span></div>
+      <div class="swatches">
+        <div class="sw"><div class="chip-c" style="background:#6B0D24"></div><div class="meta"><b>Burgundy</b><code>#6B0D24</code><br>Primary actions, headings</div></div>
+        <div class="sw"><div class="chip-c" style="background:#D8B781"></div><div class="meta"><b>Champagne</b><code>#D8B781</code><br>Accents, focus ring</div></div>
+        <div class="sw"><div class="chip-c" style="background:#F8F3E8"></div><div class="meta"><b>Ivory</b><code>#F8F3E8</code><br>App background</div></div>
+        <div class="sw"><div class="chip-c" style="background:#E7C2C7"></div><div class="meta"><b>Blush</b><code>#E7C2C7</code><br>Soft tiles, moods</div></div>
+        <div class="sw"><div class="chip-c" style="background:#2B2B2B"></div><div class="meta"><b>Charcoal</b><code>#2B2B2B</code><br>Body text</div></div>
+      </div>
+      <div class="lbl" style="margin-top:20px">Derived ramps</div>
+      <div class="ramp"><span>Burgundy</span>
+        <div class="c" style="background:#2E0410;color:#fff">950</div><div class="c" style="background:#3F0716;color:#fff">900</div><div class="c" style="background:#530A1D;color:#fff">800</div><div class="c" style="background:#6B0D24;color:#fff">700</div><div class="c" style="background:#86223B;color:#fff">600</div><div class="c" style="background:#B8687A;color:#fff">400</div><div class="c" style="background:#F4E3E5">100</div></div>
+      <div class="ramp"><span>Gold</span>
+        <div class="c" style="background:#6E5223;color:#fff">800</div><div class="c" style="background:#A9864B;color:#fff">600</div><div class="c" style="background:#D8B781">500</div><div class="c" style="background:#E8D3AC">300</div><div class="c" style="background:#F4EAD6">100</div><div></div><div></div></div>
+      <div class="ramp"><span>Ivory / ink</span>
+        <div class="c" style="background:#FFFDF8">0</div><div class="c" style="background:#F8F3E8">100</div><div class="c" style="background:#F0E8D8">200</div><div class="c" style="background:#E4D9C4">300</div><div class="c" style="background:#6F6460;color:#fff">ink-3</div><div class="c" style="background:#5A504D;color:#fff">ink-2</div><div class="c" style="background:#2B2B2B;color:#fff">ink-1</div></div>
+      <div class="ramp"><span>Status</span>
+        <div class="c" style="background:#E6F1EA">ok-50</div><div class="c" style="background:#2D6A4F;color:#fff">ok-700</div><div class="c" style="background:#FBEFD9">warn-50</div><div class="c" style="background:#7A4E0E;color:#fff">warn-700</div><div class="c" style="background:#F9EEEF">blush-100</div><div class="c" style="background:#9A4A5B;color:#fff">blush-700</div><div></div></div>
+    </section>
+
+    <section class="panel">
+      <div class="ph-title"><h2>Contrast (WCAG 2.x)</h2><span>Computed live from the tokens</span></div>
+      <table class="contrast" id="contrast"></table>
+      <p class="note"><i data-i="info"></i><span>Champagne is decorative on light surfaces (under 2:1 on ivory); it is never used for text there. Gold text uses gold-800. The focus ring pairs champagne with a 1px burgundy edge.</span></p>
+    </section>
+  </div>
+
+  <!-- Type + tokens -->
+  <div class="grid2" style="margin-top:24px">
+    <section class="panel">
+      <div class="ph-title"><h2>Type scale</h2><span>Body never below 16px</span></div>
+      <div class="type-row"><span class="k">Wordmark</span><span class="wordmark" style="font-size:40px">Date Creator</span><span class="d">Great Vibes · wordmark only, never UI</span></div>
+      <div class="type-row"><span class="k">34</span><span class="display-34">Your date idea</span><span class="d">Cormorant Garamond 600 / 40 · screen titles</span></div>
+      <div class="type-row"><span class="k">28</span><span class="display-28">Laguna evening</span><span class="d">Cormorant 600 / 32 · sheet + plan titles</span></div>
+      <div class="type-row"><span class="k">22</span><span class="display-22">Plan for an occasion</span><span class="d">Cormorant 700 / 28 · section heads</span></div>
+      <div class="type-row"><span class="k">18</span><span class="title-18">Heisler Park</span><span class="d">UI sans 600 / 24 · list titles</span></div>
+      <div class="type-row"><span class="k">16</span><span class="body-16">Clifftop paths and coastal viewpoints</span><span class="d">UI sans 400 / 24 · body, buttons</span></div>
+      <div class="type-row"><span class="k">14</span><span class="body-14 muted">Views · Free · 45 min</span><span class="d">UI sans 400 / 20 · metadata</span></div>
+      <div class="type-row"><span class="k">12</span><span class="cap-12 subtle">Rating checked Dec 5 · OpenTable</span><span class="d">UI sans 500 / 16 · captions, tab labels</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="ph-title"><h2>Spacing, radius, elevation</h2><span>4-pt rhythm</span></div>
+      <div class="lbl">Spacing</div>
+      <div class="space">
+        <figure><div style="width:4px;height:4px"></div>4</figure><figure><div style="width:8px;height:8px"></div>8</figure><figure><div style="width:12px;height:12px"></div>12</figure><figure><div style="width:16px;height:16px"></div>16</figure><figure><div style="width:24px;height:24px"></div>24</figure><figure><div style="width:32px;height:32px"></div>32</figure><figure><div style="width:48px;height:48px"></div>48</figure>
+      </div>
+      <div class="lbl">Radius</div>
+      <div class="radii">
+        <figure><div class="r" style="border-radius:12px"></div>12 · buttons, inputs</figure>
+        <figure><div class="r" style="border-radius:20px"></div>20 · cards</figure>
+        <figure><div class="r" style="border-radius:28px 28px 0 0"></div>28 · sheets</figure>
+        <figure><div class="r" style="border-radius:999px;width:110px"></div>pill · chips, badges</figure>
+      </div>
+      <div class="lbl">Elevation</div>
+      <div class="elev">
+        <figure><div class="e" style="box-shadow:var(--e-1),inset 0 0 0 1px var(--line)"></div>E1 · rows, controls</figure>
+        <figure><div class="e" style="box-shadow:var(--e-2),inset 0 0 0 1px var(--line)"></div>E2 · cards</figure>
+        <figure><div class="e" style="box-shadow:var(--e-3)"></div>E3 · sheets, dialogs</figure>
+      </div>
+      <p class="note"><i data-i="sparkle"></i><span>Motion: 160–240ms ease-out on press, sheet and card transitions; no autoplay. <code>prefers-reduced-motion</code> removes all transitions.</span></p>
+    </section>
+  </div>
+
+  <!-- Buttons -->
+  <div class="full">
+    <section class="panel">
+      <div class="ph-title"><h2>Buttons</h2><span>One primary per screen · 52px tall · ≥44px targets</span></div>
+      <div class="matrix">
+        <span></span><span class="h">Default</span><span class="h">Pressed</span><span class="h">Focus-visible</span><span class="h">Disabled</span><span class="h">Loading</span>
+        <span class="rh">Primary</span>
+        <div class="cell"><button class="btn btn-primary">Let’s go</button></div>
+        <div class="cell"><button class="btn btn-primary is-pressed">Let’s go</button></div>
+        <div class="cell"><button class="btn btn-primary is-focus">Let’s go</button></div>
+        <div class="cell"><button class="btn btn-primary" disabled>Let’s go</button></div>
+        <div class="cell"><button class="btn btn-primary is-loading" aria-busy="true"><span class="spinner"></span>Saving…</button></div>
+        <span class="rh">Secondary</span>
+        <div class="cell"><button class="btn btn-secondary"><i data-i="swap"></i>Swap a stop</button></div>
+        <div class="cell"><button class="btn btn-secondary is-pressed"><i data-i="swap"></i>Swap a stop</button></div>
+        <div class="cell"><button class="btn btn-secondary is-focus"><i data-i="swap"></i>Swap a stop</button></div>
+        <div class="cell"><button class="btn btn-secondary" disabled><i data-i="swap"></i>Swap a stop</button></div>
+        <div class="cell"><button class="btn btn-secondary is-loading" aria-busy="true"><span class="spinner"></span>Finding…</button></div>
+        <span class="rh">Tertiary</span>
+        <div class="cell"><button class="btn btn-tertiary">Show me another</button></div>
+        <div class="cell"><button class="btn btn-tertiary is-pressed">Show me another</button></div>
+        <div class="cell"><button class="btn btn-tertiary is-focus">Show me another</button></div>
+        <div class="cell"><button class="btn btn-tertiary" disabled>Show me another</button></div>
+        <div class="cell"><button class="btn btn-tertiary is-loading" aria-busy="true"><span class="spinner"></span>Shuffling…</button></div>
+        <span class="rh">Icon 44×44</span>
+        <div class="cell"><button class="icon-btn filled" aria-label="Save"><i data-i="heart"></i></button></div>
+        <div class="cell"><button class="icon-btn filled" style="background:var(--burgundy-100)" aria-label="Save"><i data-i="heart"></i></button></div>
+        <div class="cell"><button class="icon-btn filled is-focus" aria-label="Save"><i data-i="heart"></i></button></div>
+        <div class="cell"><button class="icon-btn filled" disabled style="color:var(--ink-disabled);background:var(--ivory-100)" aria-label="Save"><i data-i="heart"></i></button></div>
+        <div class="cell"><button class="icon-btn filled is-on" aria-pressed="true" aria-label="Saved"><i data-i="heart" class="i-fill"></i></button></div>
+      </div>
+      <p class="note"><i data-i="info"></i><span>Focus-visible: 2px champagne ring outside a 2px ivory gap with a 1px burgundy edge. Disabled controls keep their label and explain why nearby (e.g. “No official website on file yet”). Last icon column shows the toggled “saved” state.</span></p>
+    </section>
+  </div>
+
+  <!-- Chips, badges, forms -->
+  <div class="grid3" style="margin-top:24px">
+    <section class="panel">
+      <div class="ph-title"><h2>Chips</h2><span>36px · 44px hit area</span></div>
+      <div class="lbl">Filter</div>
+      <div class="row-wrap">
+        <button class="chip">Parks</button>
+        <button class="chip is-selected">Restaurants<span class="x"><i data-i="x"></i></span></button>
+        <button class="chip is-focus">Views</button>
+        <button class="chip is-disabled" disabled>Dispensaries</button>
+      </div>
+      <div class="lbl">Occasion (with icon)</div>
+      <div class="row-wrap">
+        <button class="chip"><i data-i="coffee"></i>First date</button>
+        <button class="chip"><i data-i="moon"></i>Late night</button>
+        <button class="chip is-selected"><i data-i="check"></i>Orange County</button>
+      </div>
+      <div class="lbl">Region on dark</div>
+      <div class="royal" style="padding:14px;border-radius:14px"><button class="chip on-dark"><i data-i="pin"></i>Orange County<i data-i="chevD" class="i-16"></i></button></div>
+    </section>
+
+    <section class="panel">
+      <div class="ph-title"><h2>Badges</h2><span>Status is always text + icon</span></div>
+      <div class="row-wrap">
+        <span class="badge badge-checked"><i data-i="checkCircle"></i>Checked Dec 2026</span>
+        <span class="badge badge-unchecked"><i data-i="alert"></i>Not yet checked</span>
+      </div>
+      <div class="row-wrap" style="margin-top:10px">
+        <span class="badge badge-neutral">Price unknown</span>
+        <span class="badge badge-neutral">Hours not confirmed</span>
+        <span class="badge badge-gold"><i data-i="clock"></i>In 7 days</span>
+      </div>
+      <div class="row-wrap" style="margin-top:10px">
+        <span class="badge badge-wine">Orange County</span>
+        <span class="ph ph--dusk" style="display:inline-flex;padding:8px;border-radius:10px"><span class="badge badge-illustrative" style="position:relative;z-index:3"><i data-i="sparkle"></i>Illustrative photo</span></span>
+      </div>
+      <p class="note"><i data-i="info"></i><span>“Checked” appears only when a venue has a verified ledger entry with a date. No venue in these mockups is shown as checked, because the separate QA work has not been merged.</span></p>
+    </section>
+
+    <section class="panel">
+      <div class="ph-title"><h2>Inputs</h2><span>48px fields</span></div>
+      <div class="search"><i data-i="search" class="i-20"></i><span>Search places, dishes or cities</span></div>
+      <div class="lbl" style="margin-top:18px">Segmented</div>
+      <div class="segmented"><button class="is-selected">Upcoming</button><button>Past</button><button>Favorites</button></div>
+      <div class="lbl">Toggle</div>
+      <div class="row-wrap" style="gap:18px"><span class="toggle on"></span><span class="toggle"></span><span class="body-14 muted">On / off · 51×31</span></div>
+      <div class="lbl">Rating, with source + date</div>
+      <div class="rating"><i data-i="star" class="star"></i><b>4.8</b><span>3,916 reviews</span><span class="dot-sep">OpenTable</span><span class="dot-sep">Dec 5</span></div>
+      <div class="rating" style="margin-top:6px"><i data-i="help" class="i-16" style="color:var(--ink-3)"></i><span>No rating on file</span></div>
+    </section>
+  </div>
+
+  <!-- Photo treatments + cards -->
+  <div class="full">
+    <section class="panel">
+      <div class="ph-title"><h2>Photo treatments</h2><span>Never imply a placeholder is the venue</span></div>
+      <div class="phs">
+        <figure><div class="ph ph--dusk"><span class="ph-mark"><i data-i="image"></i>Photo</span></div><figcaption><b>Placeholder</b> (mockups only). Gradient + champagne line pattern + “Photo” mark.</figcaption></figure>
+        <figure><div class="ph ph--rose"><span class="ph-tl badge badge-illustrative"><i data-i="sparkle"></i>Illustrative photo</span><span class="ph-mark"><i data-i="image"></i>Photo</span></div><figcaption><b>Illustrative</b>: artwork or a generic scene, not this venue.</figcaption></figure>
+        <figure><div class="ph ph--wine"><span class="ph-mark" style="top:38%"><i data-i="image"></i>Photo</span><div class="ph-credit">Photo: Author / Wikimedia Commons, CC BY-SA</div></div><figcaption><b>Credited</b>: real venue photo with author, source and licence overlay.</figcaption></figure>
+      </div>
+      <div class="lbl" style="margin-top:22px">Heart-centred divider</div>
+      <div class="heart-rule" style="width:300px"><i data-i="heart"></i></div>
+    </section>
+  </div>
+  <div class="full">
+    <section class="panel">
+      <div class="ph-title"><h2>Cards</h2><span>Radius 20 · E2</span></div>
+      <div style="display:flex;gap:20px;align-items:flex-start">
+        <!-- OCB1 Georgia’s Restaurant Irvine Spectrum: band Mid, no review snapshot in data -->
+        <article class="card vc" style="width:340px;flex:none">
+          <div class="ph ph--gold"><span class="ph-mark"><i data-i="image"></i>Photo</span></div>
+          <button class="icon-btn glass" style="position:absolute;right:8px;top:8px" aria-label="Save"><i data-i="heart"></i></button>
+          <div class="vbody">
+            <div class="kick"><i data-i="pin"></i>Irvine · Restaurant</div>
+            <h3 class="vname">Georgia’s Restaurant Irvine Spectrum</h3>
+            <div class="rating"><i data-i="help" class="i-16" style="color:var(--ink-3)"></i><span>No rating on file</span></div>
+            <div class="vfoot"><span>Southern brunch</span><span style="font-weight:600;color:var(--ink-1)">$$ · Mid</span></div>
+          </div>
+        </article>
+        <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start">
+          <div class="card-flat" style="padding:4px 14px">
+            <div class="row"><span class="row-icon"><i data-i="clock"></i></span><div><b style="display:block;font-size:16px;line-height:22px">Hours</b><span style="color:var(--warn-700);font-weight:600;font-size:14px">Hours not confirmed</span></div></div>
+          </div>
+          <div class="card-flat" style="padding:10px 14px;display:flex;gap:10px;align-items:center">
+            <span class="tl-node">1</span><div><div style="font-size:13px;font-weight:700;color:var(--burgundy)">5:00 – 5:45 PM</div><b style="font-size:16px">Heisler Park</b><div style="font-size:13px;color:var(--ink-2)">Views · Free</div></div>
+          </div>
+          <div class="mood" style="min-height:0"><i data-i="sunset"></i><div><b>Romantic views</b><span>27 in OC</span></div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Icons -->
+  <div class="full">
+    <section class="panel">
+      <div class="ph-title"><h2>Icons</h2><span>24px line · 1.75 stroke · round caps · currentColor</span></div>
+      <div class="icons" id="icons"></div>
+    </section>
+  </div>
+
+  <!-- Tab bar + sheet -->
+  <div class="grid2" style="margin-top:24px">
+    <section class="panel">
+      <div class="ph-title"><h2>Tab bar</h2><span>Build is the centre action</span></div>
+      <div class="mini" style="height:150px">
+        <nav data-tabbar="home"></nav>
+      </div>
+      <p class="note"><i data-i="info"></i><span>Labels always visible (12px). Active = burgundy icon + label + aria-current. Home indicator safe area: 34px.</span></p>
+    </section>
+    <section class="panel">
+      <div class="ph-title"><h2>Bottom sheet</h2><span>Radius 28 · E3 · scrim 52%</span></div>
+      <div class="mini">
+        <div class="scrim" style="z-index:1"></div>
+        <div class="sheet mini-sheet" style="z-index:2">
+          <div class="grabber"></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:6px 8px 0 20px"><span class="display-28">Swap a stop</span><button class="icon-btn" aria-label="Close"><i data-i="x"></i></button></div>
+          <p class="body-14 muted" style="padding:2px 20px 12px">Nearby in Laguna Beach</p>
+          <div style="padding:0 20px;display:flex;flex-direction:column;gap:2px">
+            <div class="row" style="min-height:52px"><span class="row-icon"><i data-i="palette"></i></span><div style="flex:1"><b>Laguna Art Museum</b><div class="body-14 muted">Art · $$ · 75 min</div></div><i data-i="chevR" class="subtle"></i></div>
+            <div class="row" style="min-height:52px"><span class="row-icon"><i data-i="waves"></i></span><div style="flex:1"><b>Main Beach</b><div class="body-14 muted">Beaches · Free · 45 min</div></div><i data-i="chevR" class="subtle"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<script src="kit.js"></script>
+<script>
+  // Icon catalogue
+  document.getElementById('icons').innerHTML = window.DC_ICON_NAMES.map(n => `<figure>${DCicon(n)}<span>${n}</span></figure>`).join('');
+  // Contrast table computed from token values (WCAG relative luminance)
+  const hex = h => h.replace('#', '').match(/../g).map(x => parseInt(x, 16) / 255).map(c => c <= .03928 ? c / 12.92 : Math.pow((c + .055) / 1.055, 2.4));
+  const L = h => { const [r, g, b] = hex(h); return .2126 * r + .7152 * g + .0722 * b; };
+  const ratio = (a, b) => { const x = L(a), y = L(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const pairs = [
+    ['Ivory on burgundy (primary button)', '#F8F3E8', '#6B0D24', 'normal'],
+    ['Burgundy on ivory (links, secondary)', '#6B0D24', '#F8F3E8', 'normal'],
+    ['Charcoal on ivory (body)', '#2B2B2B', '#F8F3E8', 'normal'],
+    ['Ink-2 on ivory (secondary text)', '#5A504D', '#F8F3E8', 'normal'],
+    ['Ink-3 on ivory (captions)', '#6F6460', '#F8F3E8', 'normal'],
+    ['Gold-800 on ivory (eyebrows)', '#6E5223', '#F8F3E8', 'normal'],
+    ['Champagne on burgundy-900 (wordmark, header)', '#D8B781', '#3F0716', 'normal'],
+    ['Warn-700 on warn-50 (Not yet checked)', '#7A4E0E', '#FBEFD9', 'normal'],
+    ['Ok-700 on ok-50 (Checked)', '#2D6A4F', '#E6F1EA', 'normal'],
+    ['Champagne ring vs ivory (focus, non-text)', '#D8B781', '#F8F3E8', 'ui'],
+    ['Burgundy-600 ring edge vs ivory (focus)', '#86223B', '#F8F3E8', 'ui'],
+  ];
+  document.getElementById('contrast').innerHTML = pairs.map(([name, fg, bg, kind]) => {
+    const r = ratio(fg, bg); const need = kind === 'ui' ? 3 : 4.5; const ok = r >= need;
+    return `<tr><td><span class="sample" style="color:${fg};background:${bg};box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)">Aa</span></td><td>${name}</td><td class="ratio">${r.toFixed(1)}:1</td><td>${ok ? `<span class="pass">${kind === 'ui' ? '3:1 UI' : 'AA'} pass</span>` : `<span style="color:var(--warn-700);font-weight:700;font-size:12px">decorative only</span>`}</td></tr>`;
+  }).join('');
+</script>
+</body>
+</html>
