@@ -1,0 +1,101 @@
+
+> qa
+> node qa/extract.mjs && node qa/integrity.mjs && node qa/smoke.mjs && node qa/routes.mjs && node qa/a11y.mjs
+
+PASS  syntax  — /home/user/SingleSpirit/index.html
+PASS  places = 547  — 547
+PASS  no duplicate place IDs
+PASS  places by region OC219/LA86/IE107/SD135  — {"OC":219,"LA":86,"IE":107,"SD":135}
+PASS  name/city/region/cat/desc present
+PASS  pairs = 525 (153/94/114/164)  — {"OC":153,"LA":94,"IE":114,"SD":164}
+PASS  every pair endpoint resolves
+PASS  no pair uses the same stop twice
+PASS  every pair has two different activity roles  — 0 same-role: 
+PASS  routes = 118, every stop resolves  — 118 routes; bad: 
+PASS  curated ideas = 19, every stop resolves  — 19; bad: 
+PASS  storage key = dateCreatorSoCal.v1  — dateCreatorSoCal.v1
+PASS  place ID set identical to baseline  — 32e1d9c942feee54 vs 32e1d9c942feee54
+PASS  pair endpoint set identical to baseline  — 9c3e87ac5d241a85 vs 9c3e87ac5d241a85
+PASS  route key set identical to baseline  — 4c33748e1032232b vs 4c33748e1032232b
+PASS  no page errors while loading
+
+integrity: 15/15 passed
+PASS  7 views render at 320px (heading + no overflow)
+PASS  no page errors at 320px
+PASS  7 views render at 375px (heading + no overflow)
+PASS  no page errors at 375px
+PASS  7 views render at 390px (heading + no overflow)
+PASS  no page errors at 390px
+PASS  7 views render at 430px (heading + no overflow)
+PASS  no page errors at 430px
+PASS  7 views render at 1440px (heading + no overflow)
+PASS  no page errors at 1440px
+PASS  release label is Signature (no R2)  — {"title":"Date Creator — Signature","release":"signature-s2-20261205","footer":"Date Creator · SoCal · Royal Romance — Signature edition · build signature-s2-20261205\n\nPublic ratings are snapshots. Hours and prices can change. Saved dates stay in this browser. Export a backup to keep them safe.\n\nExtra-readable text\nBack to home ↑\nMaps docs"}
+PASS  no zodiac glyphs, "Notion" or "private workspace" in rendered UI
+PASS  unknown hash shows Home
+PASS  Home search opens Explore with the query  — {"view":"discover","search":"","query":"tacos"}
+PASS  Home search raises no page errors
+PASS  Surprise me builds a 2-stop plan in Build  — LA21,LA23
+PASS  a second Surprise gives a different plan  — LA21,LA23 -> IE31,IE29
+PASS  Undo restores the previous plan  — LA21,LA23
+PASS  plan/undo raises no page errors
+PASS  saved date survives reload  — ["OC01,OC03,OC04"]
+PASS  export backup downloads JSON with the saved date  — date-creator-backup.json
+PASS  save/export raises no page errors
+PASS  import backup restores the saved date  — ["OC01,OC03,OC04"]
+PASS  import raises no page errors
+PASS  legacy save: saved dates kept, unknown IDs dropped  — [["Spectrum evening","OC01,OC03"],["Our date","SD01,SD02"]]
+PASS  legacy save: plan, region, notes kept; out-of-range rating reset  — {"saved":[["Spectrum evening","OC01,OC03"],["Our date","SD01,SD02"]],"plan":["IE01","IE02"],"region":"SD","notes":{"OC01":"Ask for the patio"},"ratings":{"OC01":5,"LA01":0}}
+PASS  legacy save: all 7 views render
+PASS  legacy save: no page errors
+PASS  damaged save: app renders, repairs types, keeps valid dates  — {"bad":[],"errors":[],"s":{"saved":["LA01"],"plan":[],"region":"OC","mode":"driving"}}
+
+smoke: 29/29 passed
+PASS  Build link, 1 stop (driving)
+PASS  Saved link, 1 stop (driving)
+PASS  share text link, 1 stop (driving)
+PASS  Build link, 2 stops (driving)
+PASS  Saved link, 2 stops (driving)
+PASS  share text link, 2 stops (driving)
+PASS  Build link, 3 stops (driving)
+PASS  Saved link, 3 stops (driving)
+PASS  share text link, 3 stops (driving)
+PASS  Build link, 3 stops (walking)
+PASS  Saved link, 3 stops (walking)
+PASS  share text link, 3 stops (walking)
+PASS  Build link, 3 stops (transit)
+PASS  Saved link, 3 stops (transit)
+PASS  share text link, 3 stops (transit)
+PASS  Build link, 8 stops (driving)
+PASS  Saved link, 8 stops (driving)
+PASS  share text link, 8 stops (driving)
+PASS  no page errors
+
+routes: 19/19 passed
+| View | critical | serious | moderate | minor | under 44px | baseline (crit/ser/44px) | rules |
+|---|---:|---:|---:|---:|---:|---|---|
+| home | 0 | 2 | 0 | 0 | 13 | 0/2/13 | label-content-name-mismatch(2) |
+| discover | 0 | 13 | 0 | 0 | 17 | 0/13/17 | label-content-name-mismatch(13) |
+| dates | 0 | 1 | 0 | 0 | 3 | 0/1/3 | label-content-name-mismatch(1) |
+| builder | 0 | 13 | 0 | 0 | 17 | 0/13/17 | label-content-name-mismatch(13) |
+| beach | 1 | 24 | 0 | 0 | 34 | 1/24/34 | label-content-name-mismatch(24) select-name(1) |
+| saved | 0 | 1 | 0 | 0 | 4 | 0/1/4 | label-content-name-mismatch(1) |
+| trends | 0 | 1 | 0 | 0 | 57 | 0/1/57 | label-content-name-mismatch(1) |
+
+PASS  home: no more serious/critical axe issues than baseline  — 2 vs 2
+PASS  home: no more sub-44px targets than baseline  — 13 vs 13
+PASS  discover: no more serious/critical axe issues than baseline  — 13 vs 13
+PASS  discover: no more sub-44px targets than baseline  — 17 vs 17
+PASS  dates: no more serious/critical axe issues than baseline  — 1 vs 1
+PASS  dates: no more sub-44px targets than baseline  — 3 vs 3
+PASS  builder: no more serious/critical axe issues than baseline  — 13 vs 13
+PASS  builder: no more sub-44px targets than baseline  — 17 vs 17
+PASS  beach: no more serious/critical axe issues than baseline  — 25 vs 25
+PASS  beach: no more sub-44px targets than baseline  — 34 vs 34
+PASS  saved: no more serious/critical axe issues than baseline  — 1 vs 1
+PASS  saved: no more sub-44px targets than baseline  — 4 vs 4
+PASS  trends: no more serious/critical axe issues than baseline  — 1 vs 1
+PASS  trends: no more sub-44px targets than baseline  — 57 vs 57
+PASS  no page errors during audit
+
+a11y: 15/15 passed

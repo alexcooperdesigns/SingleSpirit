@@ -1,0 +1,31 @@
+PASS  7 views render at 320px (heading + no overflow)
+PASS  no page errors at 320px
+PASS  7 views render at 375px (heading + no overflow)
+PASS  no page errors at 375px
+PASS  7 views render at 390px (heading + no overflow)
+PASS  no page errors at 390px
+PASS  7 views render at 430px (heading + no overflow)
+PASS  no page errors at 430px
+PASS  7 views render at 1440px (heading + no overflow)
+PASS  no page errors at 1440px
+FAIL  release label is Signature (no R2)  — {"title":"Date Creator — Royal Romance R2","release":"royal-romance-r2-20261205","footer":"Date Creator · SoCal · Royal Romance — Signature edition\n\nPublic ratings are snapshots. Hours and prices can change. Saved dates are browser-local. Keep sensitive details in your private workspace.\n\nExtra-readable text\nBack to home ↑\nMaps docs"}
+FAIL  no zodiac glyphs, "Notion" or "private workspace" in rendered UI  — home: private workspace; discover: private workspace; dates: private workspace; builder: private workspace; beach: private workspace; saved: Notion private workspace; trends: private workspace; place illustration: zodiac glyph
+PASS  unknown hash shows Home
+FAIL  Home search opens Explore with the query  — {"view":"","search":"?query=tacos","query":""}
+FAIL  Home search raises no page errors  — homeSearch is not a function
+PASS  Surprise me builds a 2-stop plan in Build  — S9,IE19
+PASS  a second Surprise gives a different plan  — S9,IE19 -> X147,N4
+PASS  Undo restores the previous plan  — S9,IE19
+PASS  plan/undo raises no page errors
+PASS  saved date survives reload  — ["OC01,OC03,OC04"]
+PASS  export backup downloads JSON with the saved date  — date-creator-backup.json
+PASS  save/export raises no page errors
+PASS  import backup restores the saved date  — ["OC01,OC03,OC04"]
+PASS  import raises no page errors
+PASS  legacy save: saved dates kept, unknown IDs dropped  — [["Spectrum evening","OC01,OC03"],["Our date","SD01,SD02"]]
+PASS  legacy save: plan, region, notes kept; out-of-range rating reset  — {"saved":[["Spectrum evening","OC01,OC03"],["Our date","SD01,SD02"]],"plan":["IE01","IE02"],"region":"SD","notes":{"OC01":"Ask for the patio"},"ratings":{"OC01":5,"LA01":0}}
+PASS  legacy save: all 7 views render
+PASS  legacy save: no page errors
+FAIL  damaged save: app renders, repairs types, keeps valid dates  — app did not render (/home/user/SingleSpirit/qa/baseline/index.baseline.html). Page errors: Cannot read properties of null (reading 'filter')
+
+smoke: 24/29 passed
