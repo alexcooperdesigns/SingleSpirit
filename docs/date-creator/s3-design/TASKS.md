@@ -1,5 +1,7 @@
 # Task list — S3 "Royal Romance Premium"
 
+> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
+
 Status key: `[ ]` todo · `[~]` in progress · `[x]` done · `[!]` blocked (write the reason)
 Each task lists its PRD reference and acceptance criteria. Work top to bottom; P0 first.
 

@@ -1,5 +1,7 @@
 # MRD — Date Creator (market requirements for the S3 premium experience)
 
+> **STATUS (2026-12-05): HISTORICAL — DO NOT EXECUTE.** Superseded by the reconciled MVP v3 plan in `docs/date-creator/mvp/` and the canonical backlog `docs/date-creator/integration/2026-12-05/BACKLOG.md`. Founder decisions win where this file conflicts (e.g. no swipe card stack). See `docs/date-creator/handoffs/funny-johnson/HANDOFF.md` §5.
+
 > Status: draft · 2026-12-05. Market statements are **hypotheses to validate**, not measured facts. No sizing figures are asserted here. Gather them from cited sources before using them in any pitch.
 
 ## 1. Market problem
