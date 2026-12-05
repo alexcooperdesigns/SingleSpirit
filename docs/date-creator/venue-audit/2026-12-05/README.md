@@ -45,6 +45,19 @@ Mexican snack vendors are the weakest category. Many are mobile, unnamed or new,
 - The results were merged with the 116 ratings already in the app (`in_app_rating*`) and 224 evidence rows from the Notion research databases (`notion_research_*`).
 - `evidence_level` takes the strongest of the three sources. `best_back_link` uses the web result first, then the in-app source, then the Notion research link.
 
+## Fields added for integration (2026-12-05, reconciliation)
+
+| Field | Meaning |
+| --- | --- |
+| `best_link_kind` | `review_platform` (Yelp, TripAdvisor, OpenTable …), `aggregator_mirror` (MapQuest, Wanderlog … relaying another platform's score), `press`, `official_or_other`, `government_agency`, `social`, `delivery_listing`, `maps_search` |
+| `evidence_level_strict` | Same as `evidence_level`, except a rating with no review-type link becomes `review_unlinked` (25 rows). Strict counts: review 366 · review_unlinked 25 · press 66 · fallback 88 · none 2 |
+| `review_basis` | Where a rating came from: `web_search`, `in_app`, `notion_research` (joined with `+`) |
+| `checked_date` / `evidence_status` | `2026-12-05` / `raw_search_snapshot_unverified` for every row |
+
+Of the 366 strict reviews, 213 link to a mirror page rather than the original platform. Do not show a mirror's figure as a Yelp or Google score without re-checking it.
+
+Run `node docs/date-creator/venue-audit/2026-12-05/verify_audit.js` to re-check that the IDs, names, regions and counts still match `index.html`.
+
 ## Limits — read before using in the app
 
 - **Snapshot, not live data.** Ratings and counts are what search snippets showed on 2026-12-05.
