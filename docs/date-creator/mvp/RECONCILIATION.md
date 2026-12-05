@@ -102,7 +102,7 @@ The owner's control protocol sets the order: reconcile → combined PR → indep
 ### Crosswalk: milestone tasks → release stage
 | Stage | Tasks |
 |---|---|
-| **S2 Signature Verified** | T01–T07 (safety net, R2 label, copy), T16 (honest panel, QA1 by stable ID), T20 (stable pair key, legacy tolerance), D00 Hero 15, D01 tranche 1, D05 parking/reviews, D06 audit triage, T40 (release QA, run per stage) |
+| **S2 Signature Verified** | T01–T07 (safety net, R2 label, copy), T16 (honest panel, QA1 by stable ID), T20 (stable pair key, legacy tolerance), T41 (Home search fix), D00 Hero 15, D01 tranche 1, D05 parking/reviews, D06 audit triage, T40 (release QA, run per stage) |
 | **S3 Royal Romance Premium** | T08–T15, T17 (design system, dark, icons, buttons, components, `dc-art`, rights gating, food rule, credits), T18–T19 (routes, Back), T21–T27 (recommended date, targeted lock/swap, Show another, Undo, timeline), T29–T30 (filter and preference sheets), T32–T37 (removable Vibes, motion levels, brand assets), D02–D03 (photos, rights triage) |
 | **S4 Intelligent Planning** | T28 (Google secondary; the Apple route tests belong in S2), T31 share link, T39 `.ics`, X01 (weather, travel time, totals, hours) |
 | **S5 Pilot** | T38 local counters + "We went", D04 pilot protocol |

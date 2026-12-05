@@ -40,7 +40,8 @@
   --surface-sunken: #F1E8DA;
   --surface-dark: var(--burgundy-800);
   --line: #E6D8C4;
-  --line-strong: #CDB89A;
+  --line-strong: #CDB89A;   /* decorative dividers only: 1.74:1 on ivory */
+  --line-control: #8F7757;  /* borders of inputs, selects, chips: 3.84:1 ivory, 4.25:1 white (WCAG 1.4.11 needs 3:1) */
   --focus: #D8B781;
   --success: #2F6B4F;
   --warning: #8A5A00;
@@ -103,7 +104,7 @@
    ✗ burgundy-500 #A3324F on dark surfaces 2.4–3.0: NEVER text in dark; use champagne/blush for accents. */
 html[data-theme="dark"] {
   --surface: #170910; --surface-raised: #221018; --surface-sunken: #12060C; --surface-dark: #12060C;
-  --line: rgba(216,183,129,.22); --line-strong: rgba(216,183,129,.40);
+  --line: rgba(216,183,129,.22); --line-strong: rgba(216,183,129,.40); --line-control: rgba(216,183,129,.60); /* 4.16:1 on #221018 */
   --ink: #F8F3E8; --ink-muted: #CDBFB4;
   --burgundy-100: #3A1220; --blush-200: #3E1624; --gold-100: #2A1519; --gold-700: #D8B781;
   --e-1: 0 1px 2px rgba(0,0,0,.40); --e-2: 0 6px 16px rgba(0,0,0,.45); --e-3: 0 14px 32px rgba(0,0,0,.55);
@@ -193,7 +194,7 @@ html[data-motion="subtle"] { --dur-3: 200ms; --dur-4: 280ms; }
    CHIPS (filters / preferences) — visual 36px, hit area 44px
    ===================================================================== */
 .chip { position: relative; display: inline-flex; align-items: center; gap: 6px; height: var(--chip-h);
-  padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line-strong);
+  padding: 0 14px; border-radius: var(--r-pill); border: 1px solid var(--line-control);
   background: var(--surface-raised); color: var(--ink); font: 500 var(--fs-label)/1 var(--font-ui);
   cursor: pointer; white-space: nowrap; transition: background var(--dur-2), border-color var(--dur-2), color var(--dur-2); }
 .chip::before { content: ""; position: absolute; inset: -4px 0; } /* expands hit area to 44px */
@@ -336,6 +337,8 @@ html.readable .h-display, html.readable .h1, html.readable .h2 { font-family: va
    champagne #D8B781 on burgundy ............. 6.45:1  ✓
    champagne #D8B781 on ivory ................ 1.72:1  ✗ ornament ONLY — never text
    burgundy-900 on champagne (gold button) ... 8.78:1  ✓
+   --line-control #8F7757 on ivory (UI) ...... 3.84:1  ✓ (needs 3:1; --line-strong is 1.74:1, dividers only)
+   dark --line-control on #221018 (UI) ....... 4.16:1  ✓
    badge text on badge fills ................. ≥5.2:1  ✓
    Re-verify with an automated checker (axe) after integration.
    ===================================================================== */

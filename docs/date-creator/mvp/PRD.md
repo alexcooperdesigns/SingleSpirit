@@ -49,6 +49,8 @@ Share by link (S4: read-only, validated, confirm before replace) · Weather (com
 4. **Manual 3-stop build + save:** Build → add ×3 → Save = **≤6 taps**.
 5. **Saved date → Maps:** Saved → Start route = **2 taps**.
 
+Today's baseline (UX-flow audit at `0d95f548`, headless): (1) 1 tap, but the wrong region in most runs; (2) 5 taps + ~1,760 px scroll; (3) 6 taps, random partner; (4) 5 taps + ~3,900 px scroll; (5) 2 taps + scroll. See `ux/flow_audit.md`.
+
 ## 7. UX principles
 Content first, controls on demand · one hero action per screen · every screen has a way back · show uncertainty, never fake it · affordable looks as intentional as expensive · short words, big targets, calm motion that can be switched off.
 

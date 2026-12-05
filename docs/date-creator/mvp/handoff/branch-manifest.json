@@ -6,22 +6,65 @@
   "date": "2026-12-05",
   "repository": "alexcooperdesigns/SingleSpirit",
   "branch": "claude/wizardly-meitner-klr6o9",
-  "base": { "branch": "date-creator", "sha": "0d95f5489aafb3fe0dad1835f152de9b61553e93", "index_html_blob": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3" },
+  "base": {
+    "branch": "date-creator",
+    "sha": "0d95f5489aafb3fe0dad1835f152de9b61553e93",
+    "index_html_blob": "fd02b7ec716db7cced4aaac3eaf27b898a1a7ed3"
+  },
   "merge_base": "c2e129770fb49669d14c528fd9744c0a6ca75739",
   "behind_base": 13,
   "integration_method": "cherry-pick in order; do not merge (branch descends from main)",
   "cherry_pick": [
-    { "sha": "2cdeaf809b3854ade3f8b93e04eeedb0d93c649f", "subject": "Add Date Creator MVP plan \"Signature S3\": reconciled plans, god prompt, design system and concept" },
-    { "sha": "a91e112feae325dae22ab875608618a753401407", "subject": "Concept: tolerate blocked or corrupt localStorage when loading display prefs" },
-    { "sha": "HEAD (the commit adding this manifest)", "subject": "Date Creator stage A handoff: align plan with control protocol, add branch manifest and evidence" }
+    {
+      "sha": "2cdeaf809b3854ade3f8b93e04eeedb0d93c649f",
+      "subject": "Add Date Creator MVP plan \"Signature S3\": reconciled plans, god prompt, design system and concept"
+    },
+    {
+      "sha": "a91e112feae325dae22ab875608618a753401407",
+      "subject": "Concept: tolerate blocked or corrupt localStorage when loading display prefs"
+    },
+    {
+      "sha": "HEAD (the commit adding this manifest)",
+      "subject": "Date Creator stage A handoff: align plan with control protocol, add branch manifest and evidence"
+    },
+    {
+      "sha": "HEAD (UX-audit commit, after 44c4395e)",
+      "subject": "Date Creator: add UX-flow audit of the live app and fold its defects into the plan"
+    }
   ],
   "cherry_pick_check": "applies cleanly onto 0d95f548; index.html unchanged",
-  "paths": ["docs/date-creator/mvp/**"],
+  "paths": [
+    "docs/date-creator/mvp/**"
+  ],
   "app_code_changed": false,
   "classification": {
-    "ready_to_integrate": ["RECONCILIATION.md", "TASKS.md", "GOD_PROMPT.md", "PRD.md", "MRD.md", "SUCCESS.md", "LOOKALIKES.md", "PHOTOS.md", "UPDATE_LOG.md", "README.md", "design/tokens.css", "handoff/*"],
-    "evidence_only": ["design/mvp-concept.src.html", "design/mvp-concept.html", "design/crest.webp", "plans/A/*", "plans/B/*", "plans/C/*"],
-    "conflicting": [], "deferred": [], "rejected": [], "blocked": []
+    "ready_to_integrate": [
+      "RECONCILIATION.md",
+      "TASKS.md",
+      "GOD_PROMPT.md",
+      "PRD.md",
+      "MRD.md",
+      "SUCCESS.md",
+      "LOOKALIKES.md",
+      "PHOTOS.md",
+      "UPDATE_LOG.md",
+      "README.md",
+      "design/tokens.css",
+      "handoff/*",
+      "ux/*"
+    ],
+    "evidence_only": [
+      "design/mvp-concept.src.html",
+      "design/mvp-concept.html",
+      "design/crest.webp",
+      "plans/A/*",
+      "plans/B/*",
+      "plans/C/*"
+    ],
+    "conflicting": [],
+    "deferred": [],
+    "rejected": [],
+    "blocked": []
   },
   "overlaps": {
     "claude/funny-johnson-pvubgs@131c89b4": "same topics, different paths; no file conflict; controller picks the canonical S3 prompt (proposed: mvp/GOD_PROMPT.md); S2 QA prompt stays authoritative for S2",
@@ -29,9 +72,33 @@
     "claude/tender-thompson-819iu3@01b15b1e": "new task D06, raw evidence only",
     "date-creator-snacks-2026-12-04@0c0973a7": "none"
   },
-  "founder_alignment": ["F1 recommend() behind flag, baseline ranking kept", "F2 swipe stack removed", "F3 no regeneration cap", "F4 share link to S4", "F5 Maps tests 1/2/3/8 stops", "F6 D05 parking + reviews", "F7 D06 audit triage", "F8 CLS <= 0.05 kept"],
+  "founder_alignment": [
+    "F1 recommend() behind flag, baseline ranking kept",
+    "F2 swipe stack removed",
+    "F3 no regeneration cap",
+    "F4 share link to S4",
+    "F5 Maps tests 1/2/3/8 stops",
+    "F6 D05 parking + reviews",
+    "F7 D06 audit triage",
+    "F8 CLS <= 0.05 kept"
+  ],
   "evidence": "handoff/TEST_EVIDENCE.md",
-  "not_tested": ["real devices", "Notion embed", "Maps hand-off on device", "live external images", "Lighthouse", "axe on the app"],
-  "owner_decisions": ["D1 Ready-pool hero", "D2 hotlinked images", "D3 stock API key", "D4 dark default", "D5 assets/brand/", "D6 couples in mood photos"],
-  "pending_follow_up": "UX-flow audit results (tap counts, dead ends) as a separate docs commit"
+  "not_tested": [
+    "real devices",
+    "Notion embed",
+    "Maps hand-off on device",
+    "live external images",
+    "Lighthouse",
+    "axe on the app"
+  ],
+  "owner_decisions": [
+    "D1 Ready-pool hero",
+    "D2 hotlinked images",
+    "D3 stock API key",
+    "D4 dark default",
+    "D5 assets/brand/",
+    "D6 couples in mood photos"
+  ],
+  "pending_follow_up": null,
+  "follow_up_done": "UX-flow audit added under ux/ (defects folded into TASKS T08/T19/T26/T29/T41); --line-control contrast fix in tokens.css"
 }
