@@ -26,6 +26,7 @@ run extract   node qa/extract.cjs   "$TARGET"
 run integrity node qa/integrity.cjs "$TARGET" --out "$OUT/integrity.json" ${QA_EXPECT:+--expect "$QA_EXPECT"}
 run smoke     node qa/smoke.cjs     "$TARGET" --out "$OUT"
 run handlers  node qa/handlers.cjs  "$TARGET" --out "$OUT/handlers.json"
+run resilience node qa/resilience.cjs "$TARGET"
 run a11y      node qa/a11y.cjs      "$TARGET" --out "$OUT"
 
 echo

@@ -73,6 +73,10 @@ Outputs go to `qa/out/` (gitignored): `integrity.json`, `smoke.json`, `a11y.json
   - `under44Inline` counts links inside running text; WCAG 2.5.8 exempts these, but they are still included in `under44`.
 - Results are measured with fallback fonts because web fonts are blocked. axe results are not a certification.
 
+## Damaged saved state (T20)
+
+`qa/resilience.cjs` loads a deliberately damaged `dateCreatorSoCal.v1` state (wrong-type fields, null and partial saved dates) and requires: every view renders, no page errors, the valid saved date is kept, and the wrong-type fields are repaired. The live baseline `0d95f548` fails this check: Home and Saved crash.
+
 ## Known failures
 
 None. `KNOWN` and `KNOWN_PAGE_ERRORS` in `qa/lib.cjs` are empty, so every assertion is a hard gate.
