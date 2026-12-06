@@ -1,0 +1,45 @@
+# Q01: Date Creator safety-net QA (T02 syntax, T03 integrity, T04 smoke, inline-handler scope, T05 a11y).
+# Headless Chromium on Linux: emulated viewports, not real-device results.
+name: Date Creator QA
+
+on:
+  push:
+    branches: [date-creator]
+  pull_request:
+    branches: [date-creator]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: date-creator-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install QA tools (pinned)
+        run: npm i --prefix qa --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.14.1
+
+      - name: Install Chromium
+        run: qa/node_modules/.bin/playwright install --with-deps chromium
+
+      - name: Run QA
+        run: bash qa/run-all.sh index.html
+
+      - name: Upload QA reports and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: date-creator-qa-${{ github.sha }}
+          path: qa/out
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,144 @@
+{
+  "_note": "Recorded baseline, not a target. Regenerate deliberately with: node qa/a11y.cjs --update-baseline (and say why in the commit).",
+  "recordedFrom": {
+    "label": "pristine baseline index.html @ 0d95f5489aafb3fe0dad1835f152de9b61553e93 (identical table on s2-work index.html sha256 6a9b7044c81937a1 (73664a8))",
+    "file": "index.html via git show 0d95f548:index.html",
+    "sha256": "cb7345bb768bf0c72b51a49a59265e13581829bf9d01ef0ac914ff92e354e30f",
+    "repoHead": "fd84081a014412dd2a67abdc768c4d3b99a60814",
+    "date": "2026-12-05"
+  },
+  "tool": {
+    "playwright": "1.63.0",
+    "browser": "chromium 158.0.8127.88",
+    "axe": "4.14.1",
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa"
+    ],
+    "minTarget": 44,
+    "state": "qa/fixtures/legacy-state.json"
+  },
+  "table": {
+    "390x844": {
+      "home": {
+        "controls": 52,
+        "under44": 11,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 2
+        }
+      },
+      "discover": {
+        "controls": 93,
+        "under44": 16,
+        "under44Inline": 12,
+        "axe": {
+          "label-content-name-mismatch": 13
+        }
+      },
+      "dates": {
+        "controls": 50,
+        "under44": 3,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 1
+        }
+      },
+      "builder": {
+        "controls": 116,
+        "under44": 18,
+        "under44Inline": 12,
+        "axe": {
+          "label-content-name-mismatch": 13
+        }
+      },
+      "beach": {
+        "controls": 160,
+        "under44": 34,
+        "under44Inline": 23,
+        "axe": {
+          "label-content-name-mismatch": 24,
+          "select-name": 1
+        }
+      },
+      "saved": {
+        "controls": 61,
+        "under44": 6,
+        "under44Inline": 3,
+        "axe": {
+          "label-content-name-mismatch": 4
+        }
+      },
+      "trends": {
+        "controls": 139,
+        "under44": 58,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 1
+        }
+      }
+    },
+    "1440x900": {
+      "home": {
+        "controls": 52,
+        "under44": 11,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 2
+        }
+      },
+      "discover": {
+        "controls": 93,
+        "under44": 16,
+        "under44Inline": 12,
+        "axe": {
+          "label-content-name-mismatch": 13
+        }
+      },
+      "dates": {
+        "controls": 50,
+        "under44": 3,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 1
+        }
+      },
+      "builder": {
+        "controls": 116,
+        "under44": 18,
+        "under44Inline": 12,
+        "axe": {
+          "label-content-name-mismatch": 13
+        }
+      },
+      "beach": {
+        "controls": 160,
+        "under44": 34,
+        "under44Inline": 23,
+        "axe": {
+          "label-content-name-mismatch": 24,
+          "select-name": 1
+        }
+      },
+      "saved": {
+        "controls": 61,
+        "under44": 6,
+        "under44Inline": 3,
+        "axe": {
+          "label-content-name-mismatch": 4
+        }
+      },
+      "trends": {
+        "controls": 139,
+        "under44": 58,
+        "under44Inline": 0,
+        "axe": {
+          "label-content-name-mismatch": 1
+        }
+      }
+    }
+  }
+}

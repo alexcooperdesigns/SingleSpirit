@@ -3,7 +3,8 @@
 One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date-creator/mvp/TASKS.md`, full acceptance criteria there) plus the new IDs below. Every Build Kit v2 task (Notion "F · Task list", F1–F35), the S2 QA prompt, the S3 design package and the venue-audit triage map to one canonical ID.
 
 **Revision 2 (PR #2):** adds T41 (S2 P0) and raises T26 to P0, per QA QC-02 and the UX audit.
-**Status:** every task is *Not started*, except F33, which is already in the baseline. Execution waits for stage D: QA acceptance of this PR and owner authorisation.
+**S2 progress (development branch, not released):** done in code and covered by `qa/`: T02, T03, T04, T05, Q01, T06, T07, T41, T42. T01 is covered by the immutable live pin `0d95f548` (sha256 `cb7345bb…e30f`) instead of a duplicate baseline file. Plans ready (no venue verified yet): D06, R01–R03, D08 in `docs/date-creator/s2/`.
+**Status:** apart from the above, every task is *Not started*, except F33, which is already in the baseline. Execution waits for stage D: QA acceptance of this PR and owner authorisation.
 **Roles:** EX = execution lead (one writer owns `index.html` at a time); RS = research/data task branch; QA = independent reviewer; OW = owner.
 
 ## 1. Stage S2 — Signature Verified
@@ -21,6 +22,7 @@ One list for all Date Creator work. Canonical IDs are the MVP v3 IDs (`docs/date
 | T16 | Honest place panel + evidence badges; QA1 11 venues by stable ID | P0 | EX | T08* | MVP, F11, F24 |
 | T20 | Stable pair key + legacy tolerance | P0 | EX | T03 | MVP |
 | **T41** | **Fix Home search** (`homeSearch` handler resolves to the input element, throws, query lost). Live defect on the baseline | P0 | EX | T04 | QA QC-02, MVP UX audit (`mvp/ux/flow_audit.md`) |
+| **T42** | **Fix Shuffle matches + pagination scroll** (inline handlers called `Element.matches` / `Element.scrollTo`). Live defect on the baseline, found by the S2 smoke suite | P0 | EX | T04 | S2 QA toolkit |
 | T28a | Apple Maps URL tests, 1/2/3/8 stops in Build, Saved, share text (`route()` unchanged) | P0 | QA | T04 | MVP T28 (Apple part), protocol |
 | D00 | Verification tranche 0, "Hero 15" | P0 | RS | T03 | MVP, F25 |
 | D01 | Tranche 1: 100 pair endpoints by exposure | P0 | RS | D00 | MVP, F25 |
